@@ -1,0 +1,145 @@
+# id;name;boxes or P polygon;lean;search;flags   (painted in order, later on top)
+@c31
+walls;Plain pale walls;P 0,0 300,0 300,420 0,420;t-.7 d-.6;;bg
+ceiling;Sloped white ceiling;P 0,0 228,0 188,42 137,90 100,80 0,48;p-.6 t-.6;;bg
+floor;Bare concrete floor;P 0,268 110,270 150,270 180,292 250,340 300,345 300,420 0,420;n-.6 t-.6 d-.5;;bg
+sheer;Pale curtain at the side;P 283,0 300,0 300,346 287,346;t-.6 p-.3;sheer linen curtains natural
+cabinet;Old wood cabinet;0,175,19,277;e.6 n-.4;vintage wood cabinet small
+frame;Small framed print;0,148,18,176;d-.2;small framed print
+switch;Light switch;45,172,56,179;;
+fan;Vintage metal fan;33,238,62,275;e.5 n.3;vintage metal desk fan
+slippers;Slippers on a low stool;72,244,99,272;f-.6;small wood footstool
+cushion;Round floor cushion;0,292,51,315/136,344,232,368;f-.7 t-.5;round linen floor cushion
+mat;Woven doormat;102,274,172,291;n-.7;jute doormat
+door;Old wood door;109,98,143,269;e.6 n-.7;
+doorframe;Dark door frame;P 141,95 150,90 150,268 141,268;e.4;
+rod;Wooden curtain rod;134,41,189,97;n-.5;wood curtain rod
+curtains;Sheer linen curtains;147,58,181,287;t-.6 n-.5 d-.3;sheer linen curtains natural
+mount;Dried flowers on a wood wall mount;255,3,278,71;n-.8;wood wall vase dried flowers
+light;Woven floor lantern;201,259,258,340;n-.8 p.5 f-.5;woven rattan floor lantern
+bench;Narrow wood bench;150,240,218,327;n-.8 d-.4 e.3;rustic narrow wood bench
+table;Low dark wood table;125,346,300,420;n-.6 p.5 f-.5;low dark wood coffee table
+tray;Wood tray;224,363,295,386;n-.5;dark wood serving tray
+glass;Drinking glass;230,350,246,375;;handblown drinking glass
+carafe;Glass carafe;262,325,283,372;t-.3;glass carafe
+coaster;Round wood coaster;166,371,207,398;n-.6;wood slice coaster
+@c33
+walls;Grey walls;P 0,0 300,0 300,420 0,420;c-.6 p.3;;bg
+ceiling;Concrete ceiling;P 0,0 300,0 300,80 152,118 0,101;n-.7 e-.6;concrete effect paint;bg
+floor;Grey concrete floor;P 0,290 150,300 300,380 300,420 0,420;c-.6 t-.6;;bg
+backsplash;Metal backsplash;P 0,190 110,192 118,193 118,228 0,228;n.4 e-.6;stainless backsplash panel
+cabinets;Grey flat cabinets;P 0,101 118,114 152,118 152,232 118,232 118,192 0,190 / P 0,233 24,233 24,295 0,300;d-.6 t-.7 e-.7;flat panel cabinet doors grey
+ovens;Built-in ovens;118,186,147,231;e-.6 n.4;
+counter;Kitchen counter;P 0,226 117,226 117,231 0,234;;
+faucet;Kitchen faucet;0,207,10,229;e-.4 n.4;brushed kitchen faucet
+outlet;Power outlet;35,217,50,223;;
+track;Track spotlights;P 0,66 48,75 210,103 210,110 204,110 158,99 158,108 151,108 151,97 53,81 53,90 45,90 45,78 0,70;e-.7;black track lighting
+window;Glass balcony door;166,117,241,256;p-.4 e-.5;
+radiator;Tall radiator;252,127,290,252;e-.6;vertical radiator
+island;Green marble island;21,229,192,330;c.3 n.8 e-.4;green marble side table
+stool;Pale wood stool;68,244,114,333;e-.7 t-.5;sculptural oak counter stool
+sofa;Low modular sofa;134,250,300,394;e-.8 t-.6 f-.3;low modular sofa grey
+table;Black metal side table;121,306,194,398;e-.8 n.3;black metal c side table
+book;Large grey book;128,302,182,320;;coffee table book
+chair;Tufted black leather chair;0,368,128,420;p.6 n.5;black leather lounge chair
+@c34
+walls;Bare white walls;P 0,0 300,0 300,420 0,420;d-.6 t-.7 p-.7;;bg
+ceiling;White ceiling;P 0,0 300,0 300,102 186,128 0,90;p-.7;;bg
+floor;Pale wood floor;P 0,310 220,275 300,268 300,420 0,420;n-.2 p-.3;light oak flooring;bg
+window;Sliding glass doors;230,160,300,274;p-.7;
+rug;Cream diamond rug;9,277,297,399;t.3 c-.6 n-.5;cream diamond wool rug
+light;Black three-arm ceiling light;144,74,295,147;e-.6 n.3 d-.2;three arm ceiling light black
+vase;White vase;183,217,198,250;t-.4;white ceramic floor vase
+plant;Dried palm leaves;174,163,201,219;n-.7 c-.4;dried palm leaves
+sofa;Deep cream sectional;8,218,245,323;c-.7 p-.7 f-.4;cream linen sectional
+cushions;Cream sofa cushions;28,230,66,262/156,219,189,246;c-.6;cream linen throw pillow
+ottoman;Cream ottoman;P 136,262 172,252 214,262 230,275 229,303 200,320 140,303 140,284;c-.7 f-.4;large cream linen ottoman
+blanket;Navy throw blanket;202,254,247,309;c.1 f-.5;navy cotton throw blanket
+bowl;Carved wood bowl;172,250,210,266;n-.7;carved wood bowl large
+chairs;Leather sling chairs;43,253,141,366/207,223,267,278;n-.4 e-.5 f-.4;leather sling chair wood frame
+table;Carved wood side table;0,268,28,315;n-.7;carved wood drum side table
+@c35
+walls;Bare plaster walls;P 0,0 300,0 300,420 0,420;n-.7 t-.8;;bg
+ceiling;Plaster ceiling;P 0,0 300,0 300,52 55,86 0,84;n-.6;;bg
+floor;Dark stone floor;P 140,318 300,318 300,384 230,376;p.6;dark slate floor tile;bg
+rug;Faded grey rug;P 236,374 300,386 300,420 212,420;t.2 c-.5;faded vintage rug grey
+curtain;Pale curtain;P 0,84 7,90 7,240 0,240;;linen curtains
+cabinet;Worn painted cabinet;68,208,300,330;n-.9 e.7 p.4;distressed antique sideboard
+cabinet;Worn painted cabinet;P 70,212 134,210 134,292 118,286 84,276 72,262;n-.9 e.7 p.4;distressed antique sideboard
+sculpture;Draped torso sculpture;170,92,218,212;e.6 f.4 d-.2;classical torso sculpture decor
+vases;Old clay vases;88,172,116,210/111,181,140,211;n-.9 e.3;antique terracotta vase
+iron;Black metal sculpture;254,183,277,215;e-.5 p.3;black metal abstract sculpture
+sidetable;Small dark side table;40,249,72,272;p.4;small dark wood side table
+light;Small white lamp;38,215,68,252;d-.2 t-.4;small white ceramic lamp
+art;Framed artwork leaning on the cabinet;130,208,214,336;f-.4 d.1;large thin wood picture frame
+chair;Slipcovered armchair;0,237,84,320;f-.6 t-.6 c-.5;slipcovered linen armchair
+footstool;Slipcovered footstool;55,285,152,346;f-.6 t-.6;round slipcovered ottoman
+table;Thick wood table;0,325,240,420;n-.7 f-.4;solid wood low table rustic
+books;Stack of books;0,312,49,349/20,327,68,352/0,350,45,386;d.3;coffee table book
+bowls;Blackened clay bowls;90,342,146,382/158,346,205,381/123,380,172,411;n-.8 p.4 t-.4;black stoneware bowl handmade
+@c36
+walls;Whitewashed wood boards;P 0,0 300,0 300,420 0,420;n-.6 p-.6;shiplap wall panels white;bg
+sidewall;Pale plaster wall;P 0,0 26,0 26,336 0,404;t-.6 p-.5;;bg
+window;Floor-to-ceiling windows;P 26,90 300,90 300,336 26,336;p-.7 d-.6 e-.4;
+floor;White painted floorboards;P 0,404 26,336 300,336 300,420 0,420;p-.7 n-.5;white floor paint;bg
+sconce;White wall light;3,334,16,360;e-.5;white wall sconce modern
+chairs;Cane-back wood chairs;190,264,249,352/284,266,300,398/121,266,182,370;n-.5 f-.4 t.1;cane back dining chair teak
+table;Round stone-top table;150,272,300,398;f.1 t-.4;round stone dining table;+225,285 +197,330 +284,375
+chairs;Cane-back wood chairs;125,276,227,412/228,286,300,420;n-.5 f-.4 t.1;cane back dining chair teak
+vase;Stoneware vase;234,236,264,285;n-.6;tall stoneware vase
+branches;Yellow flowering branches;202,200,300,243;c.5 n-.3;faux yellow branches
+@c37
+walls;White walls;P 0,0 300,0 300,420 0,420;p-.8 d-.6;;bg
+ceilingplain;White ceiling;P 0,0 300,0 300,56 156,84 0,20;p-.7;;bg
+molding;Plaster crown molding;P 0,17 156,78 300,53 300,64 156,90 0,31;e.6 f.5;crown molding
+ceiling;Plaster ceiling rose;P 138,0 268,0 255,9 225,14 190,13 160,8;e.8 f.7;plaster ceiling medallion
+rug;Pale ribbed rug;P 105,420 160,368 200,344 262,338 300,352 300,420;c-.5 t-.4;ribbed wool rug ivory
+floor;Pale wood floor;P 262,334 300,344 300,356 256,342;;;bg
+window;Tall white window;199,104,274,283;p-.6;
+curtain;Golden linen curtain;155,83,200,308;c.3 p-.2;ochre linen curtains
+flowers;Vase of flowers;201,226,238,273;d.1;glass bud vase
+books;Books on the windowsill;251,256,270,278;;
+radiator;White panel heater;204,285,252,331;;
+light;Globe floor lamp;134,204,152,300;e-.6 n.4;globe floor lamp
+mirror;Round wall mirror;20,220,60,273;e-.4 d-.2 n.4;round smoked mirror
+poster;Framed poster;0,201,14,282;e-.4;framed poster black frame
+sofa;Low blue velvet sofa;0,293,201,420;c.4 e-.7 n.4;low velvet modular sofa blue
+green;Pale green cushion;0,310,51,357;c.1;sage green throw pillow
+pattern;Patterned cushion;38,300,103,354;t.6 e-.4;geometric woven throw pillow
+cushions;Checkerboard cushion;103,272,152,321;t.7 e-.5;checkerboard throw pillow
+table;Polished steel coffee table;191,322,265,384;n1 e-.9;stainless steel coffee table
+book;Open book;192,322,250,344;;
+candle;Candle holder;232,287,241,330;e-.4;wavy metal candle holder
+glass;Drinking glass;244,320,256,337;;
+@c38
+walls;Pale blue paneling;P 0,0 300,0 300,420 0,420;f.7 e.7 c-.1;picture frame wall molding kit;bg
+ceilingplain;White ceiling;P 0,0 300,0 300,130 180,135 20,120 0,125;p-.5;;bg
+molding;Carved crown molding;P 0,122 20,119 205,134 300,127 300,144 200,147 20,133 0,135;f.7 e.8;dentil crown molding
+floor;Wide plank floor;P 0,325 90,325 280,290 300,288 300,420 0,420;e.4;wide plank oak flooring;bg
+window;Tall window;P 287,150 300,150 300,272 287,272;p-.6;
+heater;Radiator cover;P 288,272 300,272 300,308 288,303;;radiator cover
+doorway;Open doorway with lamps;178,185,250,282;f.3;
+pictures;Small framed pictures;258,194,275,227;e.5;small antique framed prints
+stand;Tall wood stand;255,219,266,262;e.6;
+garland;Plaster garland on the wall;54,155,138,200;e.8 f.7;plaster wall ornament
+portrait;Oval framed picture;84,182,112,215;e.7 f.5;oval gold frame vintage
+fireplace;Carved white fireplace;52,222,144,306;f.7 e.8;carved white mantel surround
+fireplace;Carved white fireplace;P 58,224 142,224 134,290 60,290;f.7 e.8;carved white mantel surround
+candelabra;Brass candelabras;54,199,68,224/129,202,141,224;f.6 e.8;brass candelabra
+chest;Small wood chest;155,250,178,270;e.6;small antique chest of drawers
+paddle;Fire tools;137,245,149,289;e.5;fireplace tools brass
+rug;Blue patterned rug;82,306,280,366;t.4 c.1;pale blue vintage rug
+striped;White striped sofa;151,262,250,300;t.3 f.2;ticking stripe sofa
+coffee;Dark wood coffee table;100,292,125,315;e.5;dark wood coffee table
+sofa;White tufted sofa;106,281,252,352;f.5 e.5 c-.5;white tufted chesterfield sofa
+armchair;White striped armchair;0,268,92,336;t.3 f.2;ticking stripe armchair
+candles;Blue candle holders;46,259,63,290;c.2;blue glass candle holders
+sidetable;Dark wood side table;34,285,80,322;e.6;antique side table dark wood
+chair;Antique side chair;0,288,50,405/14,301,92,414;e.9 f.4;antique dining chair upholstered
+chair;Antique side chair;P 0,338 40,330 74,350 72,366 0,372;e.9 f.4;antique dining chair upholstered
+dining;Dark wood table;0,310,38,345;e.6;dark wood pedestal table
+roundrug;Round blue rug;178,368,300,420;t.2 c.1;round pale blue rug
+table;Carved pedestal table;215,310,300,399;e.9 f.5 p.3;carved wood pedestal table
+urn;White stone urn;241,258,282,318;f.6 e.7;classical stone urn
+ceiling;Plaster ceiling rose;162,13,277,68;f.7 e.9;plaster ceiling medallion
+light;Crystal chandelier;183,45,255,181;f.9 e.8 n.7;antique crystal chandelier

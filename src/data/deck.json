@@ -1,0 +1,10571 @@
+[
+ {
+  "id": "c31",
+  "archetype": "quiet_tactile",
+  "style": "Wabi-Sabi",
+  "photo": "rooms/c31.jpg",
+  "alt": "A nearly empty pale room with a wood bench, a glowing woven lantern, linen at an open door and a concrete floor",
+  "scores": {
+   "density": -0.9,
+   "color": -0.9,
+   "depth": 0.4,
+   "era": 0.2,
+   "formality": -0.5,
+   "pattern": -1,
+   "finish": -0.9
+  },
+  "photographer": "De An Sun",
+  "sourcePage": "https://unsplash.com/photos/L7kuj9mtBBo",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Plain pale walls",
+    "boxes": [
+     [
+      0,
+      0,
+      288,
+      344
+     ]
+    ],
+    "lean": {
+     "pattern": -0.7,
+     "density": -0.6
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "Sloped white ceiling",
+    "boxes": [
+     [
+      0,
+      0,
+      228,
+      90
+     ]
+    ],
+    "lean": {
+     "depth": -0.6,
+     "pattern": -0.6
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "floor",
+    "name": "Bare concrete floor",
+    "boxes": [
+     [
+      0,
+      268,
+      264,
+      420
+     ]
+    ],
+    "lean": {
+     "finish": -0.6,
+     "pattern": -0.6,
+     "density": -0.5
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "sheer",
+    "name": "Pale curtain at the side",
+    "boxes": [
+     [
+      284,
+      0,
+      300,
+      346
+     ]
+    ],
+    "lean": {
+     "pattern": -0.6,
+     "depth": -0.3
+    },
+    "search": "sheer linen curtains natural"
+   },
+   {
+    "id": "cabinet",
+    "name": "Old wood cabinet",
+    "boxes": [
+     [
+      0,
+      175,
+      19,
+      277
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "finish": -0.4
+    },
+    "search": "vintage wood cabinet small"
+   },
+   {
+    "id": "frame",
+    "name": "Small framed print",
+    "boxes": [
+     [
+      0,
+      148,
+      18,
+      176
+     ]
+    ],
+    "lean": {
+     "density": -0.2
+    },
+    "search": "small framed print"
+   },
+   {
+    "id": "switch",
+    "name": "Light switch",
+    "boxes": [
+     [
+      45,
+      172,
+      56,
+      179
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "fan",
+    "name": "Vintage metal fan",
+    "boxes": [
+     [
+      33,
+      238,
+      62,
+      275
+     ]
+    ],
+    "lean": {
+     "era": 0.5,
+     "finish": 0.3
+    },
+    "search": "vintage metal desk fan"
+   },
+   {
+    "id": "slippers",
+    "name": "Slippers on a low stool",
+    "boxes": [
+     [
+      72,
+      244,
+      99,
+      272
+     ]
+    ],
+    "lean": {
+     "formality": -0.6
+    },
+    "search": "small wood footstool"
+   },
+   {
+    "id": "cushion",
+    "name": "Round floor cushion",
+    "boxes": [
+     [
+      0,
+      292,
+      51,
+      315
+     ],
+     [
+      136,
+      344,
+      232,
+      368
+     ]
+    ],
+    "lean": {
+     "formality": -0.7,
+     "pattern": -0.5
+    },
+    "search": "round linen floor cushion"
+   },
+   {
+    "id": "mat",
+    "name": "Woven doormat",
+    "boxes": [
+     [
+      102,
+      274,
+      172,
+      291
+     ]
+    ],
+    "lean": {
+     "finish": -0.7
+    },
+    "search": "jute doormat"
+   },
+   {
+    "id": "door",
+    "name": "Old wood door",
+    "boxes": [
+     [
+      109,
+      98,
+      143,
+      269
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "finish": -0.7
+    },
+    "search": null
+   },
+   {
+    "id": "doorframe",
+    "name": "Dark door frame",
+    "boxes": [
+     [
+      140,
+      90,
+      150,
+      268
+     ]
+    ],
+    "lean": {
+     "era": 0.4
+    },
+    "search": null
+   },
+   {
+    "id": "rod",
+    "name": "Wooden curtain rod",
+    "boxes": [
+     [
+      134,
+      41,
+      189,
+      97
+     ]
+    ],
+    "lean": {
+     "finish": -0.5
+    },
+    "search": "wood curtain rod"
+   },
+   {
+    "id": "curtains",
+    "name": "Sheer linen curtains",
+    "boxes": [
+     [
+      147,
+      58,
+      181,
+      287
+     ]
+    ],
+    "lean": {
+     "pattern": -0.6,
+     "finish": -0.5,
+     "density": -0.3
+    },
+    "search": "sheer linen curtains natural"
+   },
+   {
+    "id": "mount",
+    "name": "Dried flowers on a wood wall mount",
+    "boxes": [
+     [
+      255,
+      3,
+      278,
+      71
+     ]
+    ],
+    "lean": {
+     "finish": -0.8
+    },
+    "search": "wood wall vase dried flowers"
+   },
+   {
+    "id": "light",
+    "name": "Woven floor lantern",
+    "boxes": [
+     [
+      201,
+      259,
+      258,
+      340
+     ]
+    ],
+    "lean": {
+     "finish": -0.8,
+     "depth": 0.5,
+     "formality": -0.5
+    },
+    "search": "woven rattan floor lantern"
+   },
+   {
+    "id": "bench",
+    "name": "Narrow wood bench",
+    "boxes": [
+     [
+      150,
+      240,
+      218,
+      327
+     ]
+    ],
+    "lean": {
+     "finish": -0.8,
+     "density": -0.4,
+     "era": 0.3
+    },
+    "search": "rustic narrow wood bench"
+   },
+   {
+    "id": "table",
+    "name": "Low dark wood table",
+    "boxes": [
+     [
+      125,
+      346,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "finish": -0.6,
+     "depth": 0.5,
+     "formality": -0.5
+    },
+    "search": "low dark wood coffee table"
+   },
+   {
+    "id": "tray",
+    "name": "Wood tray",
+    "boxes": [
+     [
+      224,
+      363,
+      295,
+      386
+     ]
+    ],
+    "lean": {
+     "finish": -0.5
+    },
+    "search": "dark wood serving tray"
+   },
+   {
+    "id": "glass",
+    "name": "Drinking glass",
+    "boxes": [
+     [
+      230,
+      350,
+      246,
+      375
+     ]
+    ],
+    "lean": {},
+    "search": "handblown drinking glass"
+   },
+   {
+    "id": "carafe",
+    "name": "Glass carafe",
+    "boxes": [
+     [
+      262,
+      325,
+      283,
+      372
+     ]
+    ],
+    "lean": {
+     "pattern": -0.3
+    },
+    "search": "glass carafe"
+   },
+   {
+    "id": "coaster",
+    "name": "Round wood coaster",
+    "boxes": [
+     [
+      166,
+      371,
+      207,
+      398
+     ]
+    ],
+    "lean": {
+     "finish": -0.6
+    },
+    "search": "wood slice coaster"
+   }
+  ]
+ },
+ {
+  "id": "c33",
+  "archetype": "quiet_tactile",
+  "style": "Concrete Minimalism",
+  "photo": "rooms/c33.jpg",
+  "alt": "A grey open living room and kitchen with a low sofa, a green marble island and a bare concrete ceiling",
+  "scores": {
+   "density": -0.5,
+   "color": -0.7,
+   "depth": 0.3,
+   "era": -1,
+   "formality": 0.1,
+   "pattern": -0.9,
+   "finish": 0.3
+  },
+  "photographer": "Alexey Aladashvili",
+  "sourcePage": "https://unsplash.com/photos/-E2-jiwSthQ",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Grey walls",
+    "boxes": [
+     [
+      152,
+      80,
+      300,
+      260
+     ]
+    ],
+    "lean": {
+     "color": -0.6,
+     "depth": 0.3
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "Concrete ceiling",
+    "boxes": [
+     [
+      0,
+      0,
+      300,
+      118
+     ]
+    ],
+    "lean": {
+     "finish": -0.7,
+     "era": -0.6
+    },
+    "search": "concrete effect paint",
+    "background": true
+   },
+   {
+    "id": "floor",
+    "name": "Grey concrete floor",
+    "boxes": [
+     [
+      0,
+      296,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "color": -0.6,
+     "pattern": -0.6
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "backsplash",
+    "name": "Metal backsplash",
+    "boxes": [
+     [
+      0,
+      190,
+      118,
+      226
+     ]
+    ],
+    "lean": {
+     "finish": 0.4,
+     "era": -0.6
+    },
+    "search": "stainless backsplash panel"
+   },
+   {
+    "id": "cabinets",
+    "name": "Grey flat cabinets",
+    "boxes": [
+     [
+      0,
+      102,
+      152,
+      232
+     ]
+    ],
+    "lean": {
+     "density": -0.6,
+     "pattern": -0.7,
+     "era": -0.7
+    },
+    "search": "flat panel cabinet doors grey"
+   },
+   {
+    "id": "ovens",
+    "name": "Built-in ovens",
+    "boxes": [
+     [
+      118,
+      186,
+      147,
+      231
+     ]
+    ],
+    "lean": {
+     "era": -0.6,
+     "finish": 0.4
+    },
+    "search": null
+   },
+   {
+    "id": "counter",
+    "name": "Kitchen counter",
+    "boxes": [
+     [
+      0,
+      226,
+      118,
+      234
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "faucet",
+    "name": "Kitchen faucet",
+    "boxes": [
+     [
+      0,
+      207,
+      10,
+      229
+     ]
+    ],
+    "lean": {
+     "era": -0.4,
+     "finish": 0.4
+    },
+    "search": "brushed kitchen faucet"
+   },
+   {
+    "id": "outlet",
+    "name": "Power outlet",
+    "boxes": [
+     [
+      35,
+      217,
+      50,
+      223
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "track",
+    "name": "Track spotlights",
+    "boxes": [
+     [
+      0,
+      66,
+      210,
+      110
+     ]
+    ],
+    "lean": {
+     "era": -0.7
+    },
+    "search": "black track lighting"
+   },
+   {
+    "id": "window",
+    "name": "Glass balcony door",
+    "boxes": [
+     [
+      166,
+      117,
+      241,
+      256
+     ]
+    ],
+    "lean": {
+     "depth": -0.4,
+     "era": -0.5
+    },
+    "search": null
+   },
+   {
+    "id": "radiator",
+    "name": "Tall radiator",
+    "boxes": [
+     [
+      252,
+      127,
+      290,
+      252
+     ]
+    ],
+    "lean": {
+     "era": -0.6
+    },
+    "search": "vertical radiator"
+   },
+   {
+    "id": "island",
+    "name": "Green marble island",
+    "boxes": [
+     [
+      21,
+      229,
+      192,
+      330
+     ]
+    ],
+    "lean": {
+     "color": 0.3,
+     "finish": 0.8,
+     "era": -0.4
+    },
+    "search": "green marble side table"
+   },
+   {
+    "id": "stool",
+    "name": "Pale wood stool",
+    "boxes": [
+     [
+      68,
+      244,
+      114,
+      333
+     ]
+    ],
+    "lean": {
+     "era": -0.7,
+     "pattern": -0.5
+    },
+    "search": "sculptural oak counter stool"
+   },
+   {
+    "id": "sofa",
+    "name": "Low modular sofa",
+    "boxes": [
+     [
+      134,
+      250,
+      300,
+      394
+     ]
+    ],
+    "lean": {
+     "era": -0.8,
+     "pattern": -0.6,
+     "formality": -0.3
+    },
+    "search": "low modular sofa grey"
+   },
+   {
+    "id": "table",
+    "name": "Black metal side table",
+    "boxes": [
+     [
+      121,
+      306,
+      194,
+      398
+     ]
+    ],
+    "lean": {
+     "era": -0.8,
+     "finish": 0.3
+    },
+    "search": "black metal c side table"
+   },
+   {
+    "id": "book",
+    "name": "Large grey book",
+    "boxes": [
+     [
+      128,
+      302,
+      182,
+      320
+     ]
+    ],
+    "lean": {},
+    "search": "coffee table book"
+   },
+   {
+    "id": "chair",
+    "name": "Tufted black leather chair",
+    "boxes": [
+     [
+      0,
+      368,
+      128,
+      420
+     ]
+    ],
+    "lean": {
+     "depth": 0.6,
+     "finish": 0.5
+    },
+    "search": "black leather lounge chair"
+   }
+  ]
+ },
+ {
+  "id": "c34",
+  "archetype": "quiet_tactile",
+  "style": "Warm Monochrome",
+  "photo": "rooms/c34.jpg",
+  "alt": "A cream living room with a large white sectional, two leather sling chairs, a black three-arm ceiling light and a diamond rug",
+  "scores": {
+   "density": -0.4,
+   "color": -0.8,
+   "depth": -0.9,
+   "era": -0.7,
+   "formality": -0.5,
+   "pattern": -0.2,
+   "finish": -0.3
+  },
+  "photographer": "Jakob Owens",
+  "sourcePage": "https://unsplash.com/photos/nQBc6clG3X4",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Bare white walls",
+    "boxes": [
+     [
+      0,
+      90,
+      300,
+      306
+     ]
+    ],
+    "lean": {
+     "density": -0.6,
+     "pattern": -0.7,
+     "depth": -0.7
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "White ceiling",
+    "boxes": [
+     [
+      0,
+      0,
+      300,
+      128
+     ]
+    ],
+    "lean": {
+     "depth": -0.7
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "floor",
+    "name": "Pale wood floor",
+    "boxes": [
+     [
+      0,
+      268,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "finish": -0.2,
+     "depth": -0.3
+    },
+    "search": "light oak flooring",
+    "background": true
+   },
+   {
+    "id": "window",
+    "name": "Sliding glass doors",
+    "boxes": [
+     [
+      230,
+      160,
+      300,
+      274
+     ]
+    ],
+    "lean": {
+     "depth": -0.7
+    },
+    "search": null
+   },
+   {
+    "id": "rug",
+    "name": "Cream diamond rug",
+    "boxes": [
+     [
+      9,
+      277,
+      297,
+      399
+     ]
+    ],
+    "lean": {
+     "pattern": 0.3,
+     "color": -0.6,
+     "finish": -0.5
+    },
+    "search": "cream diamond wool rug"
+   },
+   {
+    "id": "light",
+    "name": "Black three-arm ceiling light",
+    "boxes": [
+     [
+      144,
+      74,
+      295,
+      147
+     ]
+    ],
+    "lean": {
+     "era": -0.6,
+     "finish": 0.3,
+     "density": -0.2
+    },
+    "search": "three arm ceiling light black"
+   },
+   {
+    "id": "vase",
+    "name": "White vase",
+    "boxes": [
+     [
+      183,
+      217,
+      198,
+      250
+     ]
+    ],
+    "lean": {
+     "pattern": -0.4
+    },
+    "search": "white ceramic floor vase"
+   },
+   {
+    "id": "plant",
+    "name": "Dried palm leaves",
+    "boxes": [
+     [
+      174,
+      163,
+      201,
+      219
+     ]
+    ],
+    "lean": {
+     "finish": -0.7,
+     "color": -0.4
+    },
+    "search": "dried palm leaves"
+   },
+   {
+    "id": "sofa",
+    "name": "Deep cream sectional",
+    "boxes": [
+     [
+      8,
+      218,
+      245,
+      323
+     ]
+    ],
+    "lean": {
+     "color": -0.7,
+     "depth": -0.7,
+     "formality": -0.4
+    },
+    "search": "cream linen sectional"
+   },
+   {
+    "id": "cushions",
+    "name": "Cream sofa cushions",
+    "boxes": [
+     [
+      28,
+      230,
+      66,
+      262
+     ],
+     [
+      156,
+      219,
+      189,
+      246
+     ]
+    ],
+    "lean": {
+     "color": -0.6
+    },
+    "search": "cream linen throw pillow"
+   },
+   {
+    "id": "ottoman",
+    "name": "Cream ottoman",
+    "boxes": [
+     [
+      136,
+      252,
+      230,
+      320
+     ]
+    ],
+    "lean": {
+     "color": -0.7,
+     "formality": -0.4
+    },
+    "search": "large cream linen ottoman"
+   },
+   {
+    "id": "blanket",
+    "name": "Navy throw blanket",
+    "boxes": [
+     [
+      202,
+      254,
+      247,
+      309
+     ]
+    ],
+    "lean": {
+     "color": 0.1,
+     "formality": -0.5
+    },
+    "search": "navy cotton throw blanket"
+   },
+   {
+    "id": "bowl",
+    "name": "Carved wood bowl",
+    "boxes": [
+     [
+      172,
+      250,
+      210,
+      266
+     ]
+    ],
+    "lean": {
+     "finish": -0.7
+    },
+    "search": "carved wood bowl large"
+   },
+   {
+    "id": "chairs",
+    "name": "Leather sling chairs",
+    "boxes": [
+     [
+      43,
+      253,
+      141,
+      366
+     ],
+     [
+      207,
+      223,
+      267,
+      278
+     ]
+    ],
+    "lean": {
+     "finish": -0.4,
+     "era": -0.5,
+     "formality": -0.4
+    },
+    "search": "leather sling chair wood frame"
+   },
+   {
+    "id": "table",
+    "name": "Carved wood side table",
+    "boxes": [
+     [
+      0,
+      268,
+      28,
+      315
+     ]
+    ],
+    "lean": {
+     "finish": -0.7
+    },
+    "search": "carved wood drum side table"
+   }
+  ]
+ },
+ {
+  "id": "c35",
+  "archetype": "quiet_tactile",
+  "style": "Belgian Minimalism",
+  "photo": "rooms/c35.jpg",
+  "alt": "A calm plaster room with a worn dark cabinet, a draped torso sculpture, clay vases, a slipcovered chair and blackened bowls on a thick wood table",
+  "scores": {
+   "density": -0.1,
+   "color": -0.6,
+   "depth": 0.1,
+   "era": 0.3,
+   "formality": -0.2,
+   "pattern": -0.8,
+   "finish": -0.9
+  },
+  "photographer": "Christina Terzidou",
+  "sourcePage": "https://unsplash.com/photos/MlyF9_i42bY",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Bare plaster walls",
+    "boxes": [
+     [
+      0,
+      52,
+      300,
+      386
+     ]
+    ],
+    "lean": {
+     "finish": -0.7,
+     "pattern": -0.8
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "Plaster ceiling",
+    "boxes": [
+     [
+      0,
+      0,
+      300,
+      86
+     ]
+    ],
+    "lean": {
+     "finish": -0.6
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "floor",
+    "name": "Dark stone floor",
+    "boxes": [
+     [
+      148,
+      318,
+      300,
+      384
+     ]
+    ],
+    "lean": {
+     "depth": 0.6
+    },
+    "search": "dark slate floor tile",
+    "background": true
+   },
+   {
+    "id": "rug",
+    "name": "Faded grey rug",
+    "boxes": [
+     [
+      218,
+      374,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": 0.2,
+     "color": -0.5
+    },
+    "search": "faded vintage rug grey"
+   },
+   {
+    "id": "curtain",
+    "name": "Pale curtain",
+    "boxes": [
+     [
+      0,
+      84,
+      8,
+      240
+     ]
+    ],
+    "lean": {},
+    "search": "linen curtains"
+   },
+   {
+    "id": "cabinet",
+    "name": "Worn painted cabinet",
+    "boxes": [
+     [
+      70,
+      210,
+      134,
+      290
+     ],
+     [
+      212,
+      212,
+      300,
+      326
+     ]
+    ],
+    "lean": {
+     "finish": -0.9,
+     "era": 0.7,
+     "depth": 0.4
+    },
+    "search": "distressed antique sideboard"
+   },
+   {
+    "id": "sculpture",
+    "name": "Draped torso sculpture",
+    "boxes": [
+     [
+      170,
+      92,
+      218,
+      212
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "formality": 0.4,
+     "density": -0.2
+    },
+    "search": "classical torso sculpture decor"
+   },
+   {
+    "id": "vases",
+    "name": "Old clay vases",
+    "boxes": [
+     [
+      88,
+      172,
+      116,
+      210
+     ],
+     [
+      111,
+      181,
+      140,
+      211
+     ]
+    ],
+    "lean": {
+     "finish": -0.9,
+     "era": 0.3
+    },
+    "search": "antique terracotta vase"
+   },
+   {
+    "id": "iron",
+    "name": "Black metal sculpture",
+    "boxes": [
+     [
+      254,
+      183,
+      277,
+      215
+     ]
+    ],
+    "lean": {
+     "era": -0.5,
+     "depth": 0.3
+    },
+    "search": "black metal abstract sculpture"
+   },
+   {
+    "id": "sidetable",
+    "name": "Small dark side table",
+    "boxes": [
+     [
+      40,
+      249,
+      72,
+      272
+     ]
+    ],
+    "lean": {
+     "depth": 0.4
+    },
+    "search": "small dark wood side table"
+   },
+   {
+    "id": "light",
+    "name": "Small white lamp",
+    "boxes": [
+     [
+      38,
+      215,
+      68,
+      252
+     ]
+    ],
+    "lean": {
+     "density": -0.2,
+     "pattern": -0.4
+    },
+    "search": "small white ceramic lamp"
+   },
+   {
+    "id": "art",
+    "name": "Framed artwork leaning on the cabinet",
+    "boxes": [
+     [
+      130,
+      208,
+      214,
+      336
+     ]
+    ],
+    "lean": {
+     "formality": -0.4,
+     "density": 0.1
+    },
+    "search": "large thin wood picture frame"
+   },
+   {
+    "id": "chair",
+    "name": "Slipcovered armchair",
+    "boxes": [
+     [
+      0,
+      237,
+      84,
+      320
+     ]
+    ],
+    "lean": {
+     "formality": -0.6,
+     "pattern": -0.6,
+     "color": -0.5
+    },
+    "search": "slipcovered linen armchair"
+   },
+   {
+    "id": "footstool",
+    "name": "Slipcovered footstool",
+    "boxes": [
+     [
+      55,
+      285,
+      152,
+      346
+     ]
+    ],
+    "lean": {
+     "formality": -0.6,
+     "pattern": -0.6
+    },
+    "search": "round slipcovered ottoman"
+   },
+   {
+    "id": "table",
+    "name": "Thick wood table",
+    "boxes": [
+     [
+      0,
+      325,
+      240,
+      420
+     ]
+    ],
+    "lean": {
+     "finish": -0.7,
+     "formality": -0.4
+    },
+    "search": "solid wood low table rustic"
+   },
+   {
+    "id": "books",
+    "name": "Stack of books",
+    "boxes": [
+     [
+      0,
+      312,
+      49,
+      349
+     ],
+     [
+      20,
+      327,
+      68,
+      352
+     ],
+     [
+      0,
+      350,
+      45,
+      386
+     ]
+    ],
+    "lean": {
+     "density": 0.3
+    },
+    "search": "coffee table book"
+   },
+   {
+    "id": "bowls",
+    "name": "Blackened clay bowls",
+    "boxes": [
+     [
+      90,
+      342,
+      146,
+      382
+     ],
+     [
+      158,
+      346,
+      205,
+      381
+     ],
+     [
+      123,
+      380,
+      172,
+      411
+     ]
+    ],
+    "lean": {
+     "finish": -0.8,
+     "depth": 0.4,
+     "pattern": -0.4
+    },
+    "search": "black stoneware bowl handmade"
+   }
+  ]
+ },
+ {
+  "id": "c36",
+  "archetype": "quiet_tactile",
+  "style": "Modern Cabin",
+  "photo": "rooms/c36.jpg",
+  "alt": "A dining corner with cane-back chairs around a dark round table, tall windows onto bare trees and whitewashed wood boards",
+  "scores": {
+   "density": -0.7,
+   "color": -0.5,
+   "depth": -0.6,
+   "era": -0.4,
+   "formality": -0.4,
+   "pattern": -0.8,
+   "finish": -0.6
+  },
+  "photographer": "Clay Banks",
+  "sourcePage": "https://unsplash.com/photos/WW2Q0RXcLyE",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Whitewashed wood boards",
+    "boxes": [
+     [
+      26,
+      0,
+      300,
+      90
+     ]
+    ],
+    "lean": {
+     "finish": -0.6,
+     "depth": -0.6
+    },
+    "search": "shiplap wall panels white",
+    "background": true
+   },
+   {
+    "id": "sidewall",
+    "name": "Pale plaster wall",
+    "boxes": [
+     [
+      0,
+      0,
+      26,
+      402
+     ]
+    ],
+    "lean": {
+     "pattern": -0.6,
+     "depth": -0.5
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "window",
+    "name": "Floor-to-ceiling windows",
+    "boxes": [
+     [
+      26,
+      90,
+      300,
+      336
+     ]
+    ],
+    "lean": {
+     "depth": -0.7,
+     "density": -0.6,
+     "era": -0.4
+    },
+    "search": null
+   },
+   {
+    "id": "floor",
+    "name": "White painted floorboards",
+    "boxes": [
+     [
+      0,
+      336,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "depth": -0.7,
+     "finish": -0.5
+    },
+    "search": "white floor paint",
+    "background": true
+   },
+   {
+    "id": "sconce",
+    "name": "White wall light",
+    "boxes": [
+     [
+      3,
+      334,
+      16,
+      360
+     ]
+    ],
+    "lean": {
+     "era": -0.5
+    },
+    "search": "white wall sconce modern"
+   },
+   {
+    "id": "chairs",
+    "name": "Cane-back wood chairs",
+    "boxes": [
+     [
+      190,
+      264,
+      249,
+      352
+     ],
+     [
+      125,
+      276,
+      227,
+      412
+     ],
+     [
+      228,
+      286,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "finish": -0.5,
+     "formality": -0.4,
+     "pattern": 0.1
+    },
+    "search": "cane back dining chair teak"
+   },
+   {
+    "id": "table",
+    "name": "Round stone-top table",
+    "boxes": [
+     [
+      150,
+      272,
+      300,
+      398
+     ]
+    ],
+    "lean": {
+     "formality": 0.1,
+     "pattern": -0.4
+    },
+    "search": "round stone dining table"
+   },
+   {
+    "id": "vase",
+    "name": "Stoneware vase",
+    "boxes": [
+     [
+      234,
+      236,
+      264,
+      285
+     ]
+    ],
+    "lean": {
+     "finish": -0.6
+    },
+    "search": "tall stoneware vase"
+   },
+   {
+    "id": "branches",
+    "name": "Yellow flowering branches",
+    "boxes": [
+     [
+      202,
+      200,
+      300,
+      243
+     ]
+    ],
+    "lean": {
+     "color": 0.5,
+     "finish": -0.3
+    },
+    "search": "faux yellow branches"
+   }
+  ]
+ },
+ {
+  "id": "c37",
+  "archetype": "quiet_tactile",
+  "style": "Scandinavian Modern",
+  "photo": "rooms/c37.jpg",
+  "alt": "A white living room with a low blue velvet sofa, checked cushions, a golden curtain, a round mirror and a steel coffee table under a plaster ceiling rose",
+  "scores": {
+   "density": -0.5,
+   "color": -0.1,
+   "depth": -0.6,
+   "era": -0.4,
+   "formality": 0,
+   "pattern": -0.3,
+   "finish": 0.5
+  },
+  "photographer": "Lisa Anna",
+  "sourcePage": "https://unsplash.com/photos/fMxQLvzYD_E",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "White walls",
+    "boxes": [
+     [
+      0,
+      32,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "depth": -0.8,
+     "density": -0.6
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "ceilingplain",
+    "name": "White ceiling",
+    "boxes": [
+     [
+      0,
+      0,
+      300,
+      78
+     ]
+    ],
+    "lean": {
+     "depth": -0.7
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "molding",
+    "name": "Plaster crown molding",
+    "boxes": [
+     [
+      0,
+      18,
+      300,
+      90
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "formality": 0.5
+    },
+    "search": "crown molding"
+   },
+   {
+    "id": "ceiling",
+    "name": "Plaster ceiling rose",
+    "boxes": [
+     [
+      140,
+      0,
+      268,
+      14
+     ]
+    ],
+    "lean": {
+     "era": 0.8,
+     "formality": 0.7
+    },
+    "search": "plaster ceiling medallion"
+   },
+   {
+    "id": "rug",
+    "name": "Pale ribbed rug",
+    "boxes": [
+     [
+      112,
+      342,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "color": -0.5,
+     "pattern": -0.4
+    },
+    "search": "ribbed wool rug ivory"
+   },
+   {
+    "id": "floor",
+    "name": "Pale wood floor",
+    "boxes": [
+     [
+      258,
+      334,
+      300,
+      356
+     ]
+    ],
+    "lean": {},
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "window",
+    "name": "Tall white window",
+    "boxes": [
+     [
+      199,
+      104,
+      274,
+      283
+     ]
+    ],
+    "lean": {
+     "depth": -0.6
+    },
+    "search": null
+   },
+   {
+    "id": "curtain",
+    "name": "Golden linen curtain",
+    "boxes": [
+     [
+      155,
+      83,
+      200,
+      308
+     ]
+    ],
+    "lean": {
+     "color": 0.3,
+     "depth": -0.2
+    },
+    "search": "ochre linen curtains"
+   },
+   {
+    "id": "flowers",
+    "name": "Vase of flowers",
+    "boxes": [
+     [
+      201,
+      226,
+      238,
+      273
+     ]
+    ],
+    "lean": {
+     "density": 0.1
+    },
+    "search": "glass bud vase"
+   },
+   {
+    "id": "books",
+    "name": "Books on the windowsill",
+    "boxes": [
+     [
+      251,
+      256,
+      270,
+      278
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "radiator",
+    "name": "White panel heater",
+    "boxes": [
+     [
+      204,
+      285,
+      252,
+      331
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "light",
+    "name": "Globe floor lamp",
+    "boxes": [
+     [
+      134,
+      204,
+      152,
+      300
+     ]
+    ],
+    "lean": {
+     "era": -0.6,
+     "finish": 0.4
+    },
+    "search": "globe floor lamp"
+   },
+   {
+    "id": "mirror",
+    "name": "Round wall mirror",
+    "boxes": [
+     [
+      20,
+      220,
+      60,
+      273
+     ]
+    ],
+    "lean": {
+     "era": -0.4,
+     "density": -0.2,
+     "finish": 0.4
+    },
+    "search": "round smoked mirror"
+   },
+   {
+    "id": "poster",
+    "name": "Framed poster",
+    "boxes": [
+     [
+      0,
+      201,
+      14,
+      282
+     ]
+    ],
+    "lean": {
+     "era": -0.4
+    },
+    "search": "framed poster black frame"
+   },
+   {
+    "id": "sofa",
+    "name": "Low blue velvet sofa",
+    "boxes": [
+     [
+      0,
+      293,
+      201,
+      420
+     ]
+    ],
+    "lean": {
+     "color": 0.4,
+     "era": -0.7,
+     "finish": 0.4
+    },
+    "search": "low velvet modular sofa blue"
+   },
+   {
+    "id": "green",
+    "name": "Pale green cushion",
+    "boxes": [
+     [
+      0,
+      310,
+      51,
+      357
+     ]
+    ],
+    "lean": {
+     "color": 0.1
+    },
+    "search": "sage green throw pillow"
+   },
+   {
+    "id": "pattern",
+    "name": "Patterned cushion",
+    "boxes": [
+     [
+      38,
+      300,
+      103,
+      354
+     ]
+    ],
+    "lean": {
+     "pattern": 0.6,
+     "era": -0.4
+    },
+    "search": "geometric woven throw pillow"
+   },
+   {
+    "id": "cushions",
+    "name": "Checkerboard cushion",
+    "boxes": [
+     [
+      103,
+      272,
+      152,
+      321
+     ]
+    ],
+    "lean": {
+     "pattern": 0.7,
+     "era": -0.5
+    },
+    "search": "checkerboard throw pillow"
+   },
+   {
+    "id": "table",
+    "name": "Polished steel coffee table",
+    "boxes": [
+     [
+      191,
+      322,
+      265,
+      384
+     ]
+    ],
+    "lean": {
+     "finish": 1.0,
+     "era": -0.9
+    },
+    "search": "stainless steel coffee table"
+   },
+   {
+    "id": "book",
+    "name": "Open book",
+    "boxes": [
+     [
+      192,
+      322,
+      250,
+      344
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "candle",
+    "name": "Candle holder",
+    "boxes": [
+     [
+      232,
+      287,
+      241,
+      330
+     ]
+    ],
+    "lean": {
+     "era": -0.4
+    },
+    "search": "wavy metal candle holder"
+   },
+   {
+    "id": "glass",
+    "name": "Drinking glass",
+    "boxes": [
+     [
+      244,
+      320,
+      256,
+      337
+     ]
+    ],
+    "lean": {},
+    "search": null
+   }
+  ]
+ },
+ {
+  "id": "c38",
+  "archetype": "classical_restored",
+  "style": "American Classical",
+  "photo": "rooms/c38.jpg",
+  "alt": "A pale blue paneled drawing room with a crystal chandelier, a white tufted sofa, a carved white fireplace and a pedestal table",
+  "scores": {
+   "density": 0.3,
+   "color": -0.3,
+   "depth": -0.7,
+   "era": 1,
+   "formality": 0.9,
+   "pattern": -0.1,
+   "finish": 0.6
+  },
+  "photographer": "Katie Puzatova",
+  "sourcePage": "https://unsplash.com/photos/F9WkNB0v0R8",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Pale blue paneling",
+    "boxes": [
+     [
+      0,
+      134,
+      300,
+      326
+     ]
+    ],
+    "lean": {
+     "formality": 0.7,
+     "era": 0.7,
+     "color": -0.1
+    },
+    "search": "picture frame wall molding kit",
+    "background": true
+   },
+   {
+    "id": "ceilingplain",
+    "name": "White ceiling",
+    "boxes": [
+     [
+      0,
+      0,
+      300,
+      134
+     ]
+    ],
+    "lean": {
+     "depth": -0.5
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "molding",
+    "name": "Carved crown molding",
+    "boxes": [
+     [
+      0,
+      120,
+      202,
+      146
+     ],
+     [
+      232,
+      128,
+      300,
+      146
+     ]
+    ],
+    "lean": {
+     "formality": 0.7,
+     "era": 0.8
+    },
+    "search": "dentil crown molding"
+   },
+   {
+    "id": "floor",
+    "name": "Wide plank floor",
+    "boxes": [
+     [
+      0,
+      290,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "era": 0.4
+    },
+    "search": "wide plank oak flooring",
+    "background": true
+   },
+   {
+    "id": "window",
+    "name": "Tall window",
+    "boxes": [
+     [
+      288,
+      150,
+      300,
+      272
+     ]
+    ],
+    "lean": {
+     "depth": -0.6
+    },
+    "search": null
+   },
+   {
+    "id": "heater",
+    "name": "Radiator cover",
+    "boxes": [
+     [
+      288,
+      272,
+      300,
+      308
+     ]
+    ],
+    "lean": {},
+    "search": "radiator cover"
+   },
+   {
+    "id": "doorway",
+    "name": "Open doorway with lamps",
+    "boxes": [
+     [
+      178,
+      185,
+      250,
+      282
+     ]
+    ],
+    "lean": {
+     "formality": 0.3
+    },
+    "search": null
+   },
+   {
+    "id": "pictures",
+    "name": "Small framed pictures",
+    "boxes": [
+     [
+      258,
+      194,
+      275,
+      227
+     ]
+    ],
+    "lean": {
+     "era": 0.5
+    },
+    "search": "small antique framed prints"
+   },
+   {
+    "id": "stand",
+    "name": "Tall wood stand",
+    "boxes": [
+     [
+      255,
+      219,
+      266,
+      262
+     ]
+    ],
+    "lean": {
+     "era": 0.6
+    },
+    "search": null
+   },
+   {
+    "id": "garland",
+    "name": "Plaster garland on the wall",
+    "boxes": [
+     [
+      54,
+      155,
+      138,
+      200
+     ]
+    ],
+    "lean": {
+     "era": 0.8,
+     "formality": 0.7
+    },
+    "search": "plaster wall ornament"
+   },
+   {
+    "id": "portrait",
+    "name": "Oval framed picture",
+    "boxes": [
+     [
+      84,
+      182,
+      112,
+      215
+     ]
+    ],
+    "lean": {
+     "era": 0.7,
+     "formality": 0.5
+    },
+    "search": "oval gold frame vintage"
+   },
+   {
+    "id": "fireplace",
+    "name": "Carved white fireplace",
+    "boxes": [
+     [
+      54,
+      222,
+      146,
+      290
+     ]
+    ],
+    "lean": {
+     "formality": 0.7,
+     "era": 0.8
+    },
+    "search": "carved white mantel surround"
+   },
+   {
+    "id": "candelabra",
+    "name": "Brass candelabras",
+    "boxes": [
+     [
+      54,
+      199,
+      68,
+      224
+     ],
+     [
+      129,
+      202,
+      141,
+      224
+     ]
+    ],
+    "lean": {
+     "formality": 0.6,
+     "era": 0.8
+    },
+    "search": "brass candelabra"
+   },
+   {
+    "id": "chest",
+    "name": "Small wood chest",
+    "boxes": [
+     [
+      155,
+      250,
+      178,
+      270
+     ]
+    ],
+    "lean": {
+     "era": 0.6
+    },
+    "search": "small antique chest of drawers"
+   },
+   {
+    "id": "paddle",
+    "name": "Fire tools",
+    "boxes": [
+     [
+      137,
+      245,
+      149,
+      289
+     ]
+    ],
+    "lean": {
+     "era": 0.5
+    },
+    "search": "fireplace tools brass"
+   },
+   {
+    "id": "rug",
+    "name": "Blue patterned rug",
+    "boxes": [
+     [
+      82,
+      306,
+      280,
+      366
+     ]
+    ],
+    "lean": {
+     "pattern": 0.4,
+     "color": 0.1
+    },
+    "search": "pale blue vintage rug"
+   },
+   {
+    "id": "striped",
+    "name": "White striped sofa",
+    "boxes": [
+     [
+      151,
+      262,
+      250,
+      300
+     ]
+    ],
+    "lean": {
+     "pattern": 0.3,
+     "formality": 0.2
+    },
+    "search": "ticking stripe sofa"
+   },
+   {
+    "id": "coffee",
+    "name": "Dark wood coffee table",
+    "boxes": [
+     [
+      100,
+      292,
+      125,
+      315
+     ]
+    ],
+    "lean": {
+     "era": 0.5
+    },
+    "search": "dark wood coffee table"
+   },
+   {
+    "id": "sofa",
+    "name": "White tufted sofa",
+    "boxes": [
+     [
+      106,
+      281,
+      252,
+      352
+     ]
+    ],
+    "lean": {
+     "formality": 0.5,
+     "era": 0.5,
+     "color": -0.5
+    },
+    "search": "white tufted chesterfield sofa"
+   },
+   {
+    "id": "armchair",
+    "name": "White striped armchair",
+    "boxes": [
+     [
+      0,
+      268,
+      92,
+      336
+     ]
+    ],
+    "lean": {
+     "pattern": 0.3,
+     "formality": 0.2
+    },
+    "search": "ticking stripe armchair"
+   },
+   {
+    "id": "candles",
+    "name": "Blue candle holders",
+    "boxes": [
+     [
+      46,
+      259,
+      63,
+      290
+     ]
+    ],
+    "lean": {
+     "color": 0.2
+    },
+    "search": "blue glass candle holders"
+   },
+   {
+    "id": "sidetable",
+    "name": "Dark wood side table",
+    "boxes": [
+     [
+      34,
+      285,
+      80,
+      322
+     ]
+    ],
+    "lean": {
+     "era": 0.6
+    },
+    "search": "antique side table dark wood"
+   },
+   {
+    "id": "chair",
+    "name": "Antique side chair",
+    "boxes": [
+     [
+      0,
+      300,
+      90,
+      414
+     ]
+    ],
+    "lean": {
+     "era": 0.9,
+     "formality": 0.4
+    },
+    "search": "antique dining chair upholstered"
+   },
+   {
+    "id": "dining",
+    "name": "Dark wood table",
+    "boxes": [
+     [
+      0,
+      310,
+      38,
+      345
+     ]
+    ],
+    "lean": {
+     "era": 0.6
+    },
+    "search": "dark wood pedestal table"
+   },
+   {
+    "id": "roundrug",
+    "name": "Round blue rug",
+    "boxes": [
+     [
+      178,
+      368,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": 0.2,
+     "color": 0.1
+    },
+    "search": "round pale blue rug"
+   },
+   {
+    "id": "table",
+    "name": "Carved pedestal table",
+    "boxes": [
+     [
+      215,
+      310,
+      300,
+      399
+     ]
+    ],
+    "lean": {
+     "era": 0.9,
+     "formality": 0.5,
+     "depth": 0.3
+    },
+    "search": "carved wood pedestal table"
+   },
+   {
+    "id": "urn",
+    "name": "White stone urn",
+    "boxes": [
+     [
+      241,
+      258,
+      282,
+      318
+     ]
+    ],
+    "lean": {
+     "formality": 0.6,
+     "era": 0.7
+    },
+    "search": "classical stone urn"
+   },
+   {
+    "id": "ceiling",
+    "name": "Plaster ceiling rose",
+    "boxes": [
+     [
+      162,
+      13,
+      277,
+      68
+     ]
+    ],
+    "lean": {
+     "formality": 0.7,
+     "era": 0.9
+    },
+    "search": "plaster ceiling medallion"
+   },
+   {
+    "id": "light",
+    "name": "Crystal chandelier",
+    "boxes": [
+     [
+      183,
+      45,
+      255,
+      181
+     ]
+    ],
+    "lean": {
+     "formality": 0.9,
+     "era": 0.8,
+     "finish": 0.7
+    },
+    "search": "antique crystal chandelier"
+   }
+  ]
+ },
+ {
+  "id": "c44",
+  "archetype": "classical_restored",
+  "style": "Gilded Traditional",
+  "photo": "rooms/c44.jpg",
+  "alt": "A pale room with painted plaster panels, a carved gilt round table, curved wood chairs, a bookcase and shaded windows",
+  "scores": {
+   "density": 0.3,
+   "color": -0.1,
+   "depth": -0.4,
+   "era": 1,
+   "formality": 0.7,
+   "pattern": 0.4,
+   "finish": 0.4
+  },
+  "photographer": "Fatih Beki",
+  "sourcePage": "https://unsplash.com/photos/_sPg4UjmQx8",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Painted plaster panels",
+    "boxes": [
+     [
+      0,
+      0,
+      300,
+      300
+     ]
+    ],
+    "lean": {
+     "formality": 0.7,
+     "era": 0.9,
+     "pattern": 0.3
+    },
+    "search": "picture frame wall molding kit",
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "Cream paneled ceiling",
+    "boxes": [
+     [
+      64,
+      0,
+      300,
+      32
+     ]
+    ],
+    "lean": {
+     "formality": 0.6
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "rug",
+    "name": "Pale swirled carpet",
+    "boxes": [
+     [
+      120,
+      256,
+      300,
+      420
+     ],
+     [
+      0,
+      294,
+      136,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": 0.5,
+     "color": -0.4
+    },
+    "search": "swirl pattern rug neutral",
+    "background": true
+   },
+   {
+    "id": "window",
+    "name": "Tall windows with shades",
+    "boxes": [
+     [
+      0,
+      22,
+      70,
+      250
+     ],
+     [
+      218,
+      44,
+      290,
+      220
+     ]
+    ],
+    "lean": {
+     "depth": -0.6,
+     "era": 0.4
+    },
+    "search": "scalloped roller shade"
+   },
+   {
+    "id": "radiator",
+    "name": "White radiator",
+    "boxes": [
+     [
+      238,
+      215,
+      293,
+      262
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "bookcase",
+    "name": "White open bookcase",
+    "boxes": [
+     [
+      65,
+      81,
+      193,
+      238
+     ]
+    ],
+    "lean": {
+     "density": 0.6,
+     "era": 0.2
+    },
+    "search": "white open bookcase"
+   },
+   {
+    "id": "books",
+    "name": "Rows of bound books",
+    "boxes": [
+     [
+      80,
+      90,
+      190,
+      226
+     ]
+    ],
+    "lean": {
+     "density": 0.8,
+     "era": 0.5
+    },
+    "search": "leather bound books decor"
+   },
+   {
+    "id": "office",
+    "name": "White office chair",
+    "boxes": [
+     [
+      200,
+      190,
+      268,
+      275
+     ]
+    ],
+    "lean": {
+     "era": -0.6
+    },
+    "search": "white leather office chair"
+   },
+   {
+    "id": "chairs",
+    "name": "Curved wood chairs",
+    "boxes": [
+     [
+      134,
+      218,
+      181,
+      312
+     ],
+     [
+      20,
+      229,
+      93,
+      352
+     ],
+     [
+      185,
+      235,
+      256,
+      375
+     ],
+     [
+      30,
+      309,
+      156,
+      420
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "formality": 0.3
+    },
+    "search": "curved back dining chair wood"
+   },
+   {
+    "id": "table",
+    "name": "Carved gilt table",
+    "boxes": [
+     [
+      58,
+      230,
+      230,
+      388
+     ]
+    ],
+    "lean": {
+     "era": 0.9,
+     "formality": 0.8,
+     "finish": 0.6
+    },
+    "search": "carved gold round table"
+   },
+   {
+    "id": "cushions",
+    "name": "Blue seat cushions",
+    "boxes": [
+     [
+      32,
+      276,
+      86,
+      300
+     ],
+     [
+      194,
+      286,
+      244,
+      312
+     ],
+     [
+      50,
+      360,
+      152,
+      420
+     ]
+    ],
+    "lean": {
+     "color": 0.2
+    },
+    "search": "round seat cushion velvet"
+   }
+  ]
+ },
+ {
+  "id": "c45",
+  "archetype": "classical_restored",
+  "style": "Romantic Traditional",
+  "photo": "rooms/c45.jpg",
+  "alt": "A tall window with a draped floral curtain between two shell-back chairs, a marble fireplace, a gilt mirror and faded painted walls",
+  "scores": {
+   "density": 0.3,
+   "color": 0.1,
+   "depth": 0.1,
+   "era": 1,
+   "formality": 0.6,
+   "pattern": 0.4,
+   "finish": -0.1
+  },
+  "photographer": "mk. s",
+  "sourcePage": "https://unsplash.com/photos/QipGDeKwoMo",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Aged painted walls",
+    "boxes": [
+     [
+      0,
+      0,
+      60,
+      248
+     ],
+     [
+      182,
+      0,
+      290,
+      358
+     ]
+    ],
+    "lean": {
+     "finish": -0.7,
+     "era": 0.8
+    },
+    "search": "limewash paint",
+    "background": true
+   },
+   {
+    "id": "floor",
+    "name": "Dark wood floor",
+    "boxes": [
+     [
+      0,
+      358,
+      288,
+      420
+     ]
+    ],
+    "lean": {
+     "era": 0.6
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "wainscot",
+    "name": "Wood paneling",
+    "boxes": [
+     [
+      80,
+      262,
+      176,
+      358
+     ],
+     [
+      242,
+      272,
+      288,
+      402
+     ]
+    ],
+    "lean": {
+     "era": 0.7,
+     "finish": -0.2
+    },
+    "search": "wood wainscoting"
+   },
+   {
+    "id": "frame",
+    "name": "Tall wood window frame",
+    "boxes": [
+     [
+      60,
+      0,
+      92,
+      262
+     ],
+     [
+      196,
+      0,
+      222,
+      294
+     ]
+    ],
+    "lean": {
+     "era": 0.8,
+     "finish": -0.3
+    },
+    "search": null
+   },
+   {
+    "id": "door",
+    "name": "Wood door frame at the right",
+    "boxes": [
+     [
+      288,
+      0,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "era": 0.5
+    },
+    "search": null
+   },
+   {
+    "id": "window",
+    "name": "Tall sash window",
+    "boxes": [
+     [
+      92,
+      26,
+      170,
+      260
+     ]
+    ],
+    "lean": {
+     "depth": -0.4,
+     "era": 0.7
+    },
+    "search": null
+   },
+   {
+    "id": "plant",
+    "name": "Plant outside the window",
+    "boxes": [
+     [
+      100,
+      226,
+      122,
+      250
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "curtain",
+    "name": "Draped floral curtain",
+    "boxes": [
+     [
+      88,
+      0,
+      207,
+      357
+     ]
+    ],
+    "lean": {
+     "pattern": 0.6,
+     "era": 0.7,
+     "formality": 0.5
+    },
+    "search": "floral drapes velvet lining"
+   },
+   {
+    "id": "mirror",
+    "name": "Gilt mirror",
+    "boxes": [
+     [
+      0,
+      54,
+      35,
+      249
+     ]
+    ],
+    "lean": {
+     "formality": 0.8,
+     "era": 0.9,
+     "finish": 0.5
+    },
+    "search": "ornate gold mirror"
+   },
+   {
+    "id": "fireplace",
+    "name": "Marble fireplace",
+    "boxes": [
+     [
+      0,
+      248,
+      62,
+      406
+     ]
+    ],
+    "lean": {
+     "formality": 0.6,
+     "era": 0.8,
+     "finish": 0.6
+    },
+    "search": "marble fireplace surround"
+   },
+   {
+    "id": "sconce",
+    "name": "Iron candle sconce",
+    "boxes": [
+     [
+      258,
+      186,
+      277,
+      226
+     ]
+    ],
+    "lean": {
+     "era": 0.9,
+     "finish": -0.4
+    },
+    "search": "iron candle wall sconce"
+   },
+   {
+    "id": "table",
+    "name": "Small wood side table",
+    "boxes": [
+     [
+      130,
+      297,
+      186,
+      396
+     ]
+    ],
+    "lean": {
+     "density": -0.2,
+     "era": 0.5
+    },
+    "search": "small wood side table"
+   },
+   {
+    "id": "light",
+    "name": "Small lamp with a pink shade",
+    "boxes": [
+     [
+      131,
+      258,
+      153,
+      297
+     ]
+    ],
+    "lean": {
+     "era": 0.4
+    },
+    "search": "small table lamp pink shade"
+   },
+   {
+    "id": "napkins",
+    "name": "Rolled napkins on plates",
+    "boxes": [
+     [
+      133,
+      295,
+      153,
+      309
+     ],
+     [
+      161,
+      295,
+      184,
+      309
+     ]
+    ],
+    "lean": {
+     "formality": 0.4
+    },
+    "search": "striped linen napkins"
+   },
+   {
+    "id": "glass",
+    "name": "Drinking glass",
+    "boxes": [
+     [
+      152,
+      288,
+      161,
+      310
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "chairs",
+    "name": "Shell-back carved chairs",
+    "boxes": [
+     [
+      52,
+      262,
+      129,
+      403
+     ],
+     [
+      198,
+      265,
+      272,
+      399
+     ]
+    ],
+    "lean": {
+     "era": 0.9,
+     "formality": 0.6,
+     "finish": -0.1
+    },
+    "search": "shell back accent chair"
+   }
+  ]
+ },
+ {
+  "id": "c46",
+  "archetype": "layered_colorful",
+  "style": "Bohemian",
+  "photo": "rooms/c46.jpg",
+  "alt": "A sunny room full of plants with a burgundy leather wing chair, a braided pouf, a yellow rug, dark prints and a blue velvet sofa",
+  "scores": {
+   "density": 0.8,
+   "color": 0.5,
+   "depth": -0.4,
+   "era": -0.1,
+   "formality": -0.8,
+   "pattern": 0,
+   "finish": -0.5
+  },
+  "photographer": "Lydia Mailloux",
+  "sourcePage": "https://unsplash.com/photos/t6zKMAnnmrY",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "White walls",
+    "boxes": [
+     [
+      0,
+      0,
+      300,
+      272
+     ]
+    ],
+    "lean": {
+     "depth": -0.7
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "Pale ceiling",
+    "boxes": [
+     [
+      2,
+      0,
+      130,
+      34
+     ]
+    ],
+    "lean": {},
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "backwall",
+    "name": "Yellow back room",
+    "boxes": [
+     [
+      112,
+      82,
+      222,
+      246
+     ]
+    ],
+    "lean": {
+     "color": 0.4
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "floor",
+    "name": "Honey wood floor",
+    "boxes": [
+     [
+      0,
+      246,
+      300,
+      394
+     ]
+    ],
+    "lean": {
+     "finish": -0.1
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "opening",
+    "name": "Wide doorway trim",
+    "boxes": [
+     [
+      104,
+      64,
+      230,
+      278
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "door",
+    "name": "Glass-paned door",
+    "boxes": [
+     [
+      190,
+      110,
+      222,
+      247
+     ]
+    ],
+    "lean": {
+     "era": 0.3
+    },
+    "search": "interior french door"
+   },
+   {
+    "id": "hall",
+    "name": "Doorway at the left",
+    "boxes": [
+     [
+      0,
+      76,
+      14,
+      218
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "rug",
+    "name": "Yellow woven rug",
+    "boxes": [
+     [
+      22,
+      270,
+      226,
+      370
+     ],
+     [
+      252,
+      334,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "color": 0.7,
+     "finish": -0.4,
+     "pattern": -0.3
+    },
+    "search": "mustard yellow rug"
+   },
+   {
+    "id": "stool",
+    "name": "Folding wood stool",
+    "boxes": [
+     [
+      110,
+      201,
+      127,
+      248
+     ]
+    ],
+    "lean": {
+     "finish": -0.4
+    },
+    "search": null
+   },
+   {
+    "id": "trunk",
+    "name": "Old dark trunk",
+    "boxes": [
+     [
+      117,
+      218,
+      150,
+      242
+     ]
+    ],
+    "lean": {
+     "era": 0.5
+    },
+    "search": "vintage trunk"
+   },
+   {
+    "id": "art",
+    "name": "Group of dark pictures",
+    "boxes": [
+     [
+      131,
+      90,
+      156,
+      125
+     ],
+     [
+      157,
+      83,
+      180,
+      120
+     ],
+     [
+      191,
+      72,
+      224,
+      107
+     ],
+     [
+      130,
+      127,
+      155,
+      154
+     ],
+     [
+      161,
+      121,
+      184,
+      155
+     ],
+     [
+      142,
+      158,
+      169,
+      184
+     ]
+    ],
+    "lean": {
+     "density": 0.6,
+     "era": -0.3
+    },
+    "search": "gallery wall frames black"
+   },
+   {
+    "id": "smallart",
+    "name": "Small framed picture",
+    "boxes": [
+     [
+      74,
+      129,
+      88,
+      152
+     ]
+    ],
+    "lean": {},
+    "search": "small framed print"
+   },
+   {
+    "id": "shelf",
+    "name": "Corner wall shelves",
+    "boxes": [
+     [
+      44,
+      90,
+      85,
+      98
+     ],
+     [
+      42,
+      151,
+      83,
+      157
+     ]
+    ],
+    "lean": {
+     "density": 0.2
+    },
+    "search": "small corner wall shelf"
+   },
+   {
+    "id": "shelfplants",
+    "name": "Small plants on wall shelves",
+    "boxes": [
+     [
+      60,
+      82,
+      74,
+      124
+     ],
+     [
+      28,
+      110,
+      78,
+      153
+     ]
+    ],
+    "lean": {
+     "density": 0.4,
+     "formality": -0.5
+    },
+    "search": "trailing plant small pot"
+   },
+   {
+    "id": "vine",
+    "name": "Trailing vine along the wall",
+    "boxes": [
+     [
+      86,
+      30,
+      300,
+      116
+     ]
+    ],
+    "lean": {
+     "density": 0.5,
+     "formality": -0.6
+    },
+    "search": "trailing pothos plant"
+   },
+   {
+    "id": "rightshelf",
+    "name": "Wood shelf with books",
+    "boxes": [
+     [
+      260,
+      48,
+      300,
+      98
+     ]
+    ],
+    "lean": {
+     "density": 0.3
+    },
+    "search": "floating wood shelf"
+   },
+   {
+    "id": "pot",
+    "name": "Terracotta pot plant",
+    "boxes": [
+     [
+      255,
+      55,
+      288,
+      94
+     ]
+    ],
+    "lean": {
+     "finish": -0.6
+    },
+    "search": "terracotta plant pot"
+   },
+   {
+    "id": "tv",
+    "name": "Television",
+    "boxes": [
+     [
+      266,
+      106,
+      300,
+      210
+     ]
+    ],
+    "lean": {
+     "era": -0.5
+    },
+    "search": null
+   },
+   {
+    "id": "media",
+    "name": "White shelf unit",
+    "boxes": [
+     [
+      268,
+      206,
+      300,
+      312
+     ]
+    ],
+    "lean": {
+     "era": -0.5
+    },
+    "search": "white wood shelf unit"
+   },
+   {
+    "id": "sconce",
+    "name": "Glass wall light",
+    "boxes": [
+     [
+      37,
+      98,
+      55,
+      119
+     ]
+    ],
+    "lean": {
+     "era": 0.4
+    },
+    "search": "glass wall sconce"
+   },
+   {
+    "id": "leftplant",
+    "name": "Cactus by the door",
+    "boxes": [
+     [
+      0,
+      155,
+      12,
+      235
+     ]
+    ],
+    "lean": {
+     "density": 0.3
+    },
+    "search": "tall cactus plant"
+   },
+   {
+    "id": "chair",
+    "name": "Burgundy leather wing chair",
+    "boxes": [
+     [
+      9,
+      169,
+      88,
+      272
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "finish": 0.2,
+     "color": 0.3
+    },
+    "search": "burgundy leather wingback chair"
+   },
+   {
+    "id": "cushion",
+    "name": "Yellow cushion",
+    "boxes": [
+     [
+      36,
+      188,
+      82,
+      224
+     ]
+    ],
+    "lean": {
+     "color": 0.8
+    },
+    "search": "mustard yellow throw pillow"
+   },
+   {
+    "id": "basket",
+    "name": "Woven plant basket",
+    "boxes": [
+     [
+      84,
+      229,
+      121,
+      265
+     ]
+    ],
+    "lean": {
+     "finish": -0.7
+    },
+    "search": "woven plant basket"
+   },
+   {
+    "id": "plant",
+    "name": "Leafy fig plant",
+    "boxes": [
+     [
+      79,
+      90,
+      150,
+      235
+     ]
+    ],
+    "lean": {
+     "density": 0.5,
+     "formality": -0.6,
+     "finish": -0.4
+    },
+    "search": "fiddle leaf fig tree"
+   },
+   {
+    "id": "cactus",
+    "name": "Tall cactus",
+    "boxes": [
+     [
+      216,
+      128,
+      272,
+      270
+     ]
+    ],
+    "lean": {
+     "density": 0.4,
+     "formality": -0.6,
+     "finish": -0.5
+    },
+    "search": "tall cactus plant"
+   },
+   {
+    "id": "cactuspot",
+    "name": "Wicker plant basket",
+    "boxes": [
+     [
+      217,
+      258,
+      269,
+      305
+     ]
+    ],
+    "lean": {
+     "finish": -0.7
+    },
+    "search": "wicker planter basket"
+   },
+   {
+    "id": "table",
+    "name": "Small white stool table",
+    "boxes": [
+     [
+      126,
+      249,
+      193,
+      324
+     ]
+    ],
+    "lean": {
+     "era": -0.4
+    },
+    "search": "small white side table wood legs"
+   },
+   {
+    "id": "books",
+    "name": "Stack of books",
+    "boxes": [
+     [
+      138,
+      236,
+      192,
+      262
+     ]
+    ],
+    "lean": {
+     "density": 0.2
+    },
+    "search": "coffee table book"
+   },
+   {
+    "id": "spider",
+    "name": "Spider plant in a white pot",
+    "boxes": [
+     [
+      134,
+      160,
+      206,
+      238
+     ]
+    ],
+    "lean": {
+     "density": 0.4,
+     "formality": -0.5
+    },
+    "search": "spider plant in white ceramic pot"
+   },
+   {
+    "id": "yellowpouf",
+    "name": "Yellow knitted pouf",
+    "boxes": [
+     [
+      0,
+      251,
+      21,
+      287
+     ]
+    ],
+    "lean": {
+     "color": 0.7,
+     "finish": -0.6
+    },
+    "search": "yellow knitted pouf"
+   },
+   {
+    "id": "cat",
+    "name": "Black cat",
+    "boxes": [
+     [
+      10,
+      275,
+      82,
+      311
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "pouf",
+    "name": "Braided jute pouf",
+    "boxes": [
+     [
+      135,
+      323,
+      285,
+      420
+     ]
+    ],
+    "lean": {
+     "finish": -0.9,
+     "formality": -0.7
+    },
+    "search": "braided jute pouf"
+   },
+   {
+    "id": "sofa",
+    "name": "Blue velvet sofa",
+    "boxes": [
+     [
+      0,
+      308,
+      200,
+      420
+     ]
+    ],
+    "lean": {
+     "color": 0.6,
+     "finish": 0.4
+    },
+    "search": "teal velvet sofa"
+   }
+  ]
+ },
+ {
+  "id": "c47",
+  "archetype": "layered_colorful",
+  "style": "Moroccan",
+  "photo": "rooms/c47.jpg",
+  "alt": "A tall room with green and white tiled walls, striped bench seating, bright cushions, a painted round table and carved wood ceiling panels",
+  "scores": {
+   "density": 0.6,
+   "color": 0.8,
+   "depth": 0.3,
+   "era": 0.5,
+   "formality": -0.4,
+   "pattern": 1,
+   "finish": -0.3
+  },
+  "photographer": "Toa Heftiba",
+  "sourcePage": "https://unsplash.com/photos/Ed-H6IrkrdM",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Patterned wall tile",
+    "boxes": [
+     [
+      60,
+      190,
+      300,
+      334
+     ]
+    ],
+    "lean": {
+     "pattern": 1.0,
+     "color": 0.5,
+     "era": 0.5
+    },
+    "search": "moroccan tile peel and stick",
+    "background": true
+   },
+   {
+    "id": "column",
+    "name": "White column and arch",
+    "boxes": [
+     [
+      0,
+      0,
+      68,
+      222
+     ]
+    ],
+    "lean": {},
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "tilecol",
+    "name": "Tiled column",
+    "boxes": [
+     [
+      0,
+      220,
+      64,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": 0.8,
+     "color": 0.4
+    },
+    "search": "moroccan tile peel and stick"
+   },
+   {
+    "id": "ceilingwhite",
+    "name": "White ceiling",
+    "boxes": [
+     [
+      56,
+      0,
+      286,
+      114
+     ]
+    ],
+    "lean": {
+     "depth": -0.3
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "Carved wood ceiling panels",
+    "boxes": [
+     [
+      83,
+      0,
+      248,
+      47
+     ],
+     [
+      82,
+      50,
+      199,
+      100
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "pattern": 0.3,
+     "formality": 0.4
+    },
+    "search": null
+   },
+   {
+    "id": "paint",
+    "name": "Deep green upper walls",
+    "boxes": [
+     [
+      64,
+      0,
+      300,
+      198
+     ]
+    ],
+    "lean": {
+     "color": 0.6,
+     "depth": 0.7
+    },
+    "search": "dark emerald green paint"
+   },
+   {
+    "id": "band",
+    "name": "White band above the tile",
+    "boxes": [
+     [
+      64,
+      174,
+      300,
+      208
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "niche",
+    "name": "Window recess",
+    "boxes": [
+     [
+      206,
+      61,
+      246,
+      190
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "door",
+    "name": "Carved wood cupboard door",
+    "boxes": [
+     [
+      109,
+      125,
+      151,
+      197
+     ]
+    ],
+    "lean": {
+     "era": 0.7,
+     "pattern": 0.4
+    },
+    "search": "moroccan carved wood door"
+   },
+   {
+    "id": "sconce",
+    "name": "Metal wall lantern",
+    "boxes": [
+     [
+      277,
+      117,
+      297,
+      169
+     ],
+     [
+      190,
+      170,
+      198,
+      192
+     ]
+    ],
+    "lean": {
+     "era": 0.7,
+     "pattern": 0.3
+    },
+    "search": "moroccan metal wall sconce"
+   },
+   {
+    "id": "floor",
+    "name": "Hexagon tile floor",
+    "boxes": [
+     [
+      24,
+      316,
+      236,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": 0.4,
+     "finish": -0.5
+    },
+    "search": "terracotta hexagon tile",
+    "background": true
+   },
+   {
+    "id": "sideboard",
+    "name": "Carved low sideboard",
+    "boxes": [
+     [
+      85,
+      264,
+      174,
+      309
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "pattern": 0.4
+    },
+    "search": "carved wood console moroccan"
+   },
+   {
+    "id": "photos",
+    "name": "Framed photos",
+    "boxes": [
+     [
+      87,
+      239,
+      110,
+      266
+     ],
+     [
+      138,
+      241,
+      164,
+      264
+     ]
+    ],
+    "lean": {
+     "era": 0.4
+    },
+    "search": "black framed vintage photo"
+   },
+   {
+    "id": "vase",
+    "name": "Blue and white vase",
+    "boxes": [
+     [
+      124,
+      249,
+      136,
+      266
+     ]
+    ],
+    "lean": {
+     "pattern": 0.5,
+     "era": 0.5
+    },
+    "search": "blue and white ceramic vase"
+   },
+   {
+    "id": "bluebowl",
+    "name": "Blue and white bowl",
+    "boxes": [
+     [
+      122,
+      282,
+      139,
+      292
+     ]
+    ],
+    "lean": {
+     "pattern": 0.5
+    },
+    "search": "blue and white ceramic bowl"
+   },
+   {
+    "id": "redseat",
+    "name": "Red patterned floor seat",
+    "boxes": [
+     [
+      54,
+      288,
+      116,
+      360
+     ]
+    ],
+    "lean": {
+     "pattern": 0.6,
+     "color": 0.7
+    },
+    "search": "red patterned floor cushion"
+   },
+   {
+    "id": "base",
+    "name": "Black bench base",
+    "boxes": [
+     [
+      164,
+      302,
+      294,
+      420
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "sofa",
+    "name": "Striped bench seating",
+    "boxes": [
+     [
+      160,
+      280,
+      250,
+      338
+     ],
+     [
+      193,
+      322,
+      300,
+      392
+     ]
+    ],
+    "lean": {
+     "pattern": 0.8,
+     "color": 0.6,
+     "formality": -0.7
+    },
+    "search": "striped floor cushion moroccan"
+   },
+   {
+    "id": "cushions",
+    "name": "Bright cushions",
+    "boxes": [
+     [
+      192,
+      262,
+      212,
+      291
+     ],
+     [
+      210,
+      276,
+      240,
+      311
+     ],
+     [
+      251,
+      309,
+      300,
+      360
+     ]
+    ],
+    "lean": {
+     "color": 1.0,
+     "formality": -0.5
+    },
+    "search": "bright yellow orange throw pillow"
+   },
+   {
+    "id": "red",
+    "name": "Dark red cushion",
+    "boxes": [
+     [
+      19,
+      384,
+      70,
+      420
+     ]
+    ],
+    "lean": {
+     "color": 0.6
+    },
+    "search": "burgundy throw pillow"
+   },
+   {
+    "id": "table",
+    "name": "Painted round table",
+    "boxes": [
+     [
+      89,
+      316,
+      184,
+      404
+     ]
+    ],
+    "lean": {
+     "pattern": 0.6,
+     "era": 0.5,
+     "finish": -0.4
+    },
+    "search": "moroccan painted coffee table"
+   },
+   {
+    "id": "dish",
+    "name": "Metal bowl on a plate",
+    "boxes": [
+     [
+      103,
+      314,
+      129,
+      328
+     ]
+    ],
+    "lean": {
+     "finish": 0.3
+    },
+    "search": "hammered metal bowl"
+   },
+   {
+    "id": "smallbox",
+    "name": "Small white box",
+    "boxes": [
+     [
+      130,
+      319,
+      144,
+      332
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "corner",
+    "name": "Edge of a wood table",
+    "boxes": [
+     [
+      290,
+      370,
+      300,
+      420
+     ]
+    ],
+    "lean": {},
+    "search": null
+   }
+  ]
+ },
+ {
+  "id": "c49",
+  "archetype": "layered_colorful",
+  "style": "Graphic Eclectic",
+  "photo": "rooms/c49.jpg",
+  "alt": "A light room with a zebra-print lounge chair, a blue framed print, white metal shelving, a cream rug and a red kilim by the door",
+  "scores": {
+   "density": 0.2,
+   "color": 0.4,
+   "depth": -0.6,
+   "era": -0.6,
+   "formality": -0.4,
+   "pattern": 0.6,
+   "finish": 0.1
+  },
+  "photographer": "Rochelle Lee",
+  "sourcePage": "https://unsplash.com/photos/YO9nlpi1zBA",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "White walls",
+    "boxes": [
+     [
+      86,
+      0,
+      300,
+      220
+     ]
+    ],
+    "lean": {
+     "depth": -0.8,
+     "pattern": -0.6
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "floor",
+    "name": "Warm wood floor",
+    "boxes": [
+     [
+      86,
+      228,
+      300,
+      378
+     ]
+    ],
+    "lean": {
+     "finish": -0.1
+    },
+    "search": "warm oak flooring",
+    "background": true
+   },
+   {
+    "id": "tile",
+    "name": "Stone tile floor",
+    "boxes": [
+     [
+      0,
+      350,
+      108,
+      420
+     ]
+    ],
+    "lean": {},
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "doorframe",
+    "name": "White door frame",
+    "boxes": [
+     [
+      0,
+      0,
+      86,
+      372
+     ]
+    ],
+    "lean": {},
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "vent",
+    "name": "Floor vent",
+    "boxes": [
+     [
+      0,
+      366,
+      56,
+      400
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "rug",
+    "name": "Cream wool rug",
+    "boxes": [
+     [
+      88,
+      240,
+      300,
+      362
+     ]
+    ],
+    "lean": {
+     "color": -0.5,
+     "pattern": -0.4
+    },
+    "search": "cream wool area rug"
+   },
+   {
+    "id": "art",
+    "name": "Blue framed print",
+    "boxes": [
+     [
+      220,
+      76,
+      292,
+      126
+     ]
+    ],
+    "lean": {
+     "color": 0.6,
+     "era": -0.6
+    },
+    "search": "blue abstract art print"
+   },
+   {
+    "id": "frame",
+    "name": "Gold-framed picture",
+    "boxes": [
+     [
+      244,
+      30,
+      300,
+      74
+     ]
+    ],
+    "lean": {
+     "era": 0.4
+    },
+    "search": "thin gold picture frame"
+   },
+   {
+    "id": "right",
+    "name": "Picture at the right edge",
+    "boxes": [
+     [
+      294,
+      88,
+      300,
+      137
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "shelving",
+    "name": "White metal shelving",
+    "boxes": [
+     [
+      192,
+      155,
+      300,
+      238
+     ]
+    ],
+    "lean": {
+     "era": -0.7,
+     "finish": 0.5
+    },
+    "search": "white metal media console"
+   },
+   {
+    "id": "books",
+    "name": "Row of books",
+    "boxes": [
+     [
+      273,
+      171,
+      300,
+      200
+     ]
+    ],
+    "lean": {
+     "density": 0.4
+    },
+    "search": null
+   },
+   {
+    "id": "smallplant",
+    "name": "Small potted plant",
+    "boxes": [
+     [
+      200,
+      126,
+      228,
+      148
+     ]
+    ],
+    "lean": {
+     "formality": -0.3
+    },
+    "search": "small potted ivy"
+   },
+   {
+    "id": "bookstack",
+    "name": "Stack of books",
+    "boxes": [
+     [
+      200,
+      146,
+      228,
+      155
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "speaker",
+    "name": "White speaker",
+    "boxes": [
+     [
+      258,
+      138,
+      275,
+      156
+     ]
+    ],
+    "lean": {
+     "era": -0.7
+    },
+    "search": "small white bookshelf speaker"
+   },
+   {
+    "id": "dish",
+    "name": "Small blue dish",
+    "boxes": [
+     [
+      236,
+      140,
+      247,
+      156
+     ]
+    ],
+    "lean": {},
+    "search": "small blue ceramic dish"
+   },
+   {
+    "id": "player",
+    "name": "Record player",
+    "boxes": [
+     [
+      294,
+      142,
+      300,
+      159
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "lamp",
+    "name": "Black swing-arm lamp",
+    "boxes": [
+     [
+      142,
+      0,
+      294,
+      120
+     ]
+    ],
+    "lean": {
+     "era": -0.6,
+     "density": -0.1
+    },
+    "search": "black swing arm wall lamp"
+   },
+   {
+    "id": "light",
+    "name": "White layered pendant",
+    "boxes": [
+     [
+      266,
+      0,
+      300,
+      88
+     ]
+    ],
+    "lean": {
+     "era": -0.5,
+     "pattern": 0.2
+    },
+    "search": "white modern pendant shade"
+   },
+   {
+    "id": "leaf",
+    "name": "Large plant leaf",
+    "boxes": [
+     [
+      85,
+      81,
+      138,
+      133
+     ]
+    ],
+    "lean": {
+     "density": 0.2,
+     "formality": -0.3
+    },
+    "search": "banana plant"
+   },
+   {
+    "id": "chair",
+    "name": "Zebra-print lounge chair",
+    "boxes": [
+     [
+      88,
+      142,
+      211,
+      257
+     ]
+    ],
+    "lean": {
+     "pattern": 1.0,
+     "era": -0.4,
+     "formality": -0.5
+    },
+    "search": "zebra print accent chair"
+   },
+   {
+    "id": "tv",
+    "name": "Television on a stand",
+    "boxes": [
+     [
+      85,
+      122,
+      146,
+      270
+     ]
+    ],
+    "lean": {
+     "era": -0.6
+    },
+    "search": null
+   },
+   {
+    "id": "table",
+    "name": "Bentwood table",
+    "boxes": [
+     [
+      235,
+      214,
+      300,
+      292
+     ]
+    ],
+    "lean": {
+     "era": -0.6,
+     "pattern": -0.4
+    },
+    "search": "bent plywood side table"
+   },
+   {
+    "id": "kilim",
+    "name": "Red kilim rug",
+    "boxes": [
+     [
+      16,
+      346,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": 0.9,
+     "color": 0.5,
+     "finish": -0.6
+    },
+    "search": "red kilim rug vintage"
+   }
+  ]
+ },
+ {
+  "id": "c50",
+  "archetype": "layered_colorful",
+  "style": "Retro Maximalism",
+  "photo": "rooms/c50.jpg",
+  "alt": "A packed room with a big red patterned rug, an old television, a record cabinet, golden curtains, a rocking chair and a teal sofa",
+  "scores": {
+   "density": 1,
+   "color": 0.8,
+   "depth": 0.1,
+   "era": 0.5,
+   "formality": -0.8,
+   "pattern": 0.9,
+   "finish": -0.2
+  },
+  "photographer": "Liosha Shyp",
+  "sourcePage": "https://unsplash.com/photos/MpEvYnbrn-k",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Patterned yellow wallpaper",
+    "boxes": [
+     [
+      268,
+      60,
+      300,
+      100
+     ],
+     [
+      0,
+      90,
+      82,
+      316
+     ],
+     [
+      220,
+      198,
+      254,
+      268
+     ]
+    ],
+    "lean": {
+     "pattern": 0.5,
+     "color": 0.3,
+     "era": 0.4
+    },
+    "search": "vintage yellow wallpaper",
+    "background": true
+   },
+   {
+    "id": "paint",
+    "name": "Mint green upper wall",
+    "boxes": [
+     [
+      156,
+      0,
+      300,
+      60
+     ]
+    ],
+    "lean": {
+     "color": 0.3
+    },
+    "search": "mint green paint",
+    "background": true
+   },
+   {
+    "id": "rug",
+    "name": "Red patterned rug",
+    "boxes": [
+     [
+      0,
+      268,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": 1.0,
+     "color": 0.8,
+     "era": 0.6
+    },
+    "search": "red persian style rug"
+   },
+   {
+    "id": "pelmet",
+    "name": "Carved wood curtain box",
+    "boxes": [
+     [
+      40,
+      50,
+      273,
+      65
+     ]
+    ],
+    "lean": {
+     "era": 0.7
+    },
+    "search": "carved wood curtain cornice"
+   },
+   {
+    "id": "window",
+    "name": "Window",
+    "boxes": [
+     [
+      80,
+      152,
+      220,
+      268
+     ]
+    ],
+    "lean": {
+     "depth": -0.5
+    },
+    "search": null
+   },
+   {
+    "id": "lace",
+    "name": "Lace curtain",
+    "boxes": [
+     [
+      82,
+      64,
+      220,
+      154
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "pattern": 0.3
+    },
+    "search": "vintage lace curtains"
+   },
+   {
+    "id": "curtains",
+    "name": "Golden curtains",
+    "boxes": [
+     [
+      46,
+      64,
+      83,
+      190
+     ],
+     [
+      217,
+      64,
+      270,
+      205
+     ]
+    ],
+    "lean": {
+     "color": 0.5,
+     "era": 0.4
+    },
+    "search": "gold curtains vintage"
+   },
+   {
+    "id": "wood",
+    "name": "Wood wardrobe edge",
+    "boxes": [
+     [
+      0,
+      224,
+      24,
+      262
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "cloth",
+    "name": "Orange patterned cloth",
+    "boxes": [
+     [
+      0,
+      115,
+      24,
+      226
+     ]
+    ],
+    "lean": {
+     "color": 0.7,
+     "pattern": 0.5
+    },
+    "search": null
+   },
+   {
+    "id": "plantshelf",
+    "name": "Plant on the bookshelf",
+    "boxes": [
+     [
+      269,
+      69,
+      300,
+      96
+     ]
+    ],
+    "lean": {
+     "density": 0.3
+    },
+    "search": "trailing house plant"
+   },
+   {
+    "id": "books",
+    "name": "Full wall bookshelf",
+    "boxes": [
+     [
+      270,
+      84,
+      300,
+      216
+     ]
+    ],
+    "lean": {
+     "density": 0.9,
+     "formality": -0.4
+    },
+    "search": "wall mounted bookshelf wood"
+   },
+   {
+    "id": "tvstand",
+    "name": "Wood television stand",
+    "boxes": [
+     [
+      38,
+      229,
+      94,
+      270
+     ]
+    ],
+    "lean": {
+     "era": 0.4
+    },
+    "search": "vintage wood tv stand"
+   },
+   {
+    "id": "tv",
+    "name": "Vintage television",
+    "boxes": [
+     [
+      33,
+      186,
+      101,
+      231
+     ]
+    ],
+    "lean": {
+     "era": 0.5,
+     "formality": -0.7
+    },
+    "search": "retro tv decor"
+   },
+   {
+    "id": "clock",
+    "name": "Small alarm clock",
+    "boxes": [
+     [
+      78,
+      175,
+      90,
+      187
+     ]
+    ],
+    "lean": {
+     "era": 0.5
+    },
+    "search": "vintage alarm clock"
+   },
+   {
+    "id": "radiotable",
+    "name": "Radio cabinet",
+    "boxes": [
+     [
+      107,
+      182,
+      165,
+      275
+     ]
+    ],
+    "lean": {
+     "era": 0.5,
+     "finish": 0.2
+    },
+    "search": "vintage record player cabinet"
+   },
+   {
+    "id": "radio",
+    "name": "Small black radio",
+    "boxes": [
+     [
+      126,
+      171,
+      145,
+      183
+     ]
+    ],
+    "lean": {
+     "era": 0.5
+    },
+    "search": "vintage transistor radio"
+   },
+   {
+    "id": "suitcase",
+    "name": "Portable record player",
+    "boxes": [
+     [
+      119,
+      249,
+      151,
+      275
+     ]
+    ],
+    "lean": {
+     "era": 0.6
+    },
+    "search": "vintage portable record player"
+   },
+   {
+    "id": "desk",
+    "name": "Small wood side table",
+    "boxes": [
+     [
+      148,
+      219,
+      212,
+      286
+     ]
+    ],
+    "lean": {
+     "era": 0.4,
+     "formality": -0.3
+    },
+    "search": "mid century side table wood"
+   },
+   {
+    "id": "bigbook",
+    "name": "Large book",
+    "boxes": [
+     [
+      168,
+      219,
+      201,
+      230
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "mirror",
+    "name": "Oval table mirror",
+    "boxes": [
+     [
+      172,
+      172,
+      208,
+      221
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "formality": 0.2
+    },
+    "search": "vintage oval vanity mirror"
+   },
+   {
+    "id": "greenchair",
+    "name": "Olive green armchair",
+    "boxes": [
+     [
+      213,
+      199,
+      275,
+      296
+     ]
+    ],
+    "lean": {
+     "era": 0.4,
+     "color": 0.3
+    },
+    "search": "olive green vintage armchair"
+   },
+   {
+    "id": "doll",
+    "name": "Doll in a striped dress",
+    "boxes": [
+     [
+      229,
+      208,
+      272,
+      240
+     ]
+    ],
+    "lean": {
+     "era": 0.4
+    },
+    "search": null
+   },
+   {
+    "id": "sofa",
+    "name": "Teal sofa",
+    "boxes": [
+     [
+      236,
+      250,
+      300,
+      350
+     ]
+    ],
+    "lean": {
+     "color": 0.8
+    },
+    "search": "teal velvet sofa"
+   },
+   {
+    "id": "cushion",
+    "name": "Teal cushion",
+    "boxes": [
+     [
+      249,
+      206,
+      300,
+      262
+     ]
+    ],
+    "lean": {
+     "color": 0.7
+    },
+    "search": "teal velvet throw pillow"
+   },
+   {
+    "id": "paper",
+    "name": "Folded newspaper",
+    "boxes": [
+     [
+      263,
+      246,
+      300,
+      269
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "chair",
+    "name": "Rocking chair",
+    "boxes": [
+     [
+      0,
+      237,
+      122,
+      355
+     ]
+    ],
+    "lean": {
+     "formality": -0.8,
+     "era": 0.5
+    },
+    "search": "vintage wood rocking chair"
+   },
+   {
+    "id": "seat",
+    "name": "Orange patterned cushion",
+    "boxes": [
+     [
+      14,
+      255,
+      76,
+      300
+     ]
+    ],
+    "lean": {
+     "color": 0.9,
+     "pattern": 0.7
+    },
+    "search": "orange patterned throw pillow"
+   },
+   {
+    "id": "leaves",
+    "name": "Large green leaves",
+    "boxes": [
+     [
+      0,
+      0,
+      204,
+      214
+     ]
+    ],
+    "lean": {
+     "density": 0.4,
+     "formality": -0.6,
+     "color": 0.3
+    },
+    "search": "large leaf house plant"
+   },
+   {
+    "id": "poster",
+    "name": "Dark framed picture",
+    "boxes": [
+     [
+      22,
+      90,
+      42,
+      116
+     ]
+    ],
+    "lean": {
+     "era": 0.4
+    },
+    "search": null
+   }
+  ]
+ },
+ {
+  "id": "c51",
+  "archetype": "layered_colorful",
+  "style": "French Modernism",
+  "photo": "rooms/c51.jpg",
+  "alt": "A tall soft green room with a curved wall, two cream armchairs on dark parquet and a window two stories high",
+  "scores": {
+   "density": -0.9,
+   "color": 0.4,
+   "depth": -0.4,
+   "era": -0.3,
+   "formality": 0.4,
+   "pattern": -0.9,
+   "finish": 0.5
+  },
+  "photographer": "Louis Colbee",
+  "sourcePage": "https://unsplash.com/photos/HC1K7e08He4",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Soft green walls",
+    "boxes": [
+     [
+      74,
+      30,
+      276,
+      364
+     ]
+    ],
+    "lean": {
+     "color": 0.6,
+     "pattern": -0.7
+    },
+    "search": "sage green paint",
+    "background": true
+   },
+   {
+    "id": "flat",
+    "name": "Cream ceiling",
+    "boxes": [
+     [
+      6,
+      0,
+      300,
+      34
+     ]
+    ],
+    "lean": {
+     "pattern": -0.6,
+     "depth": -0.5
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "Stepped cove ceiling",
+    "boxes": [
+     [
+      116,
+      26,
+      300,
+      74
+     ]
+    ],
+    "lean": {
+     "era": 0.2,
+     "formality": 0.5
+    },
+    "search": null
+   },
+   {
+    "id": "curve",
+    "name": "Curved green wall",
+    "boxes": [
+     [
+      0,
+      0,
+      84,
+      420
+     ]
+    ],
+    "lean": {
+     "era": -0.4,
+     "density": -0.4,
+     "pattern": -0.6
+    },
+    "search": "sage green paint"
+   },
+   {
+    "id": "floor",
+    "name": "Dark parquet floor",
+    "boxes": [
+     [
+      86,
+      302,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "finish": 0.6,
+     "era": 0.3,
+     "pattern": 0.1
+    },
+    "search": "dark parquet flooring",
+    "background": true
+   },
+   {
+    "id": "window",
+    "name": "Tall gridded window",
+    "boxes": [
+     [
+      202,
+      74,
+      300,
+      328
+     ]
+    ],
+    "lean": {
+     "depth": -0.8,
+     "density": -0.5
+    },
+    "search": null
+   },
+   {
+    "id": "shelf",
+    "name": "Small shelf by the window",
+    "boxes": [
+     [
+      150,
+      273,
+      157,
+      306
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "door",
+    "name": "Dark wood door",
+    "boxes": [
+     [
+      90,
+      246,
+      152,
+      362
+     ]
+    ],
+    "lean": {
+     "depth": 0.5,
+     "finish": 0.5
+    },
+    "search": "dark wood interior door"
+   },
+   {
+    "id": "steps",
+    "name": "Built-in wood steps",
+    "boxes": [
+     [
+      60,
+      332,
+      98,
+      420
+     ]
+    ],
+    "lean": {
+     "finish": 0.2
+    },
+    "search": null
+   },
+   {
+    "id": "chairs",
+    "name": "Cream armchairs",
+    "boxes": [
+     [
+      165,
+      273,
+      201,
+      333
+     ],
+     [
+      206,
+      283,
+      258,
+      356
+     ]
+    ],
+    "lean": {
+     "era": -0.1,
+     "formality": 0.2,
+     "pattern": -0.6
+    },
+    "search": "cream art deco armchair"
+   }
+  ]
+ },
+ {
+  "id": "c52",
+  "archetype": "layered_colorful",
+  "style": "Old World Mediterranean",
+  "photo": "rooms/c52.jpg",
+  "alt": "An old stone room with a striped armchair on a carved base, a cream sofa, black-framed pictures, terracotta pots of flowers and a woven rug",
+  "scores": {
+   "density": 0.7,
+   "color": 0.2,
+   "depth": -0.2,
+   "era": 0.7,
+   "formality": -0.6,
+   "pattern": 0.4,
+   "finish": -0.8
+  },
+  "photographer": "Aysegul Aytören",
+  "sourcePage": "https://unsplash.com/photos/024BLQrNmnM",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Old stone wall",
+    "boxes": [
+     [
+      66,
+      0,
+      112,
+      196
+     ],
+     [
+      108,
+      0,
+      300,
+      320
+     ]
+    ],
+    "lean": {
+     "finish": -1.0,
+     "era": 0.7
+    },
+    "search": "stone veneer wall panel",
+    "background": true
+   },
+   {
+    "id": "outside",
+    "name": "Terrace outside",
+    "boxes": [
+     [
+      0,
+      0,
+      66,
+      178
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "ledge",
+    "name": "Stone ledge",
+    "boxes": [
+     [
+      0,
+      226,
+      122,
+      310
+     ]
+    ],
+    "lean": {
+     "finish": -0.8
+    },
+    "search": null
+   },
+   {
+    "id": "floor",
+    "name": "Patterned tile floor",
+    "boxes": [
+     [
+      214,
+      320,
+      286,
+      346
+     ]
+    ],
+    "lean": {
+     "pattern": 0.4,
+     "era": 0.4
+    },
+    "search": "patterned floor tile"
+   },
+   {
+    "id": "rug",
+    "name": "Woven kilim rug",
+    "boxes": [
+     [
+      180,
+      344,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": 0.7,
+     "finish": -0.6
+    },
+    "search": "flatweave kilim rug"
+   },
+   {
+    "id": "beam",
+    "name": "Dark wood beams",
+    "boxes": [
+     [
+      66,
+      0,
+      208,
+      226
+     ],
+     [
+      142,
+      210,
+      300,
+      222
+     ]
+    ],
+    "lean": {
+     "finish": -0.6,
+     "era": 0.6
+    },
+    "search": "dark wood wall beams"
+   },
+   {
+    "id": "vine",
+    "name": "Climbing vine",
+    "boxes": [
+     [
+      25,
+      0,
+      68,
+      158
+     ]
+    ],
+    "lean": {
+     "color": 0.3,
+     "formality": -0.5
+    },
+    "search": "climbing vine plant"
+   },
+   {
+    "id": "window",
+    "name": "Black-framed window",
+    "boxes": [
+     [
+      208,
+      82,
+      300,
+      220
+     ]
+    ],
+    "lean": {
+     "era": 0.3,
+     "depth": 0.2
+    },
+    "search": null
+   },
+   {
+    "id": "sill",
+    "name": "Objects on the windowsill",
+    "boxes": [
+     [
+      220,
+      180,
+      298,
+      208
+     ]
+    ],
+    "lean": {
+     "density": 0.4
+    },
+    "search": null
+   },
+   {
+    "id": "driedflowers",
+    "name": "Dried flowers in a vase",
+    "boxes": [
+     [
+      220,
+      149,
+      247,
+      192
+     ]
+    ],
+    "lean": {
+     "finish": -0.4
+    },
+    "search": "dried flower arrangement"
+   },
+   {
+    "id": "portraits",
+    "name": "Black-framed pictures",
+    "boxes": [
+     [
+      133,
+      0,
+      208,
+      77
+     ],
+     [
+      132,
+      108,
+      205,
+      206
+     ]
+    ],
+    "lean": {
+     "era": 0.7,
+     "density": 0.4
+    },
+    "search": "black vintage picture frame"
+   },
+   {
+    "id": "clock",
+    "name": "Standing clock",
+    "boxes": [
+     [
+      124,
+      176,
+      155,
+      277
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "density": 0.2
+    },
+    "search": "vintage floor clock"
+   },
+   {
+    "id": "pots",
+    "name": "Terracotta pots of flowers",
+    "boxes": [
+     [
+      0,
+      168,
+      46,
+      249
+     ],
+     [
+      30,
+      152,
+      86,
+      242
+     ],
+     [
+      84,
+      162,
+      120,
+      233
+     ]
+    ],
+    "lean": {
+     "color": 0.6,
+     "finish": -0.8,
+     "formality": -0.6
+    },
+    "search": "terracotta plant pots"
+   },
+   {
+    "id": "sofa",
+    "name": "Cream carved sofa",
+    "boxes": [
+     [
+      191,
+      227,
+      300,
+      330
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "color": -0.3
+    },
+    "search": "vintage cream sofa carved wood"
+   },
+   {
+    "id": "sofacushion",
+    "name": "Cream cushions",
+    "boxes": [
+     [
+      224,
+      229,
+      277,
+      278
+     ],
+     [
+      290,
+      228,
+      300,
+      276
+     ]
+    ],
+    "lean": {
+     "color": -0.3
+    },
+    "search": "cream textured throw pillow"
+   },
+   {
+    "id": "marble",
+    "name": "Marble-top carved table",
+    "boxes": [
+     [
+      279,
+      287,
+      300,
+      392
+     ]
+    ],
+    "lean": {
+     "era": 0.8,
+     "formality": 0.4
+    },
+    "search": "carved marble top table antique"
+   },
+   {
+    "id": "chair",
+    "name": "Striped armchair on a carved base",
+    "boxes": [
+     [
+      33,
+      245,
+      224,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": 0.5,
+     "era": 0.8,
+     "formality": -0.2
+    },
+    "search": "striped antique armchair"
+   },
+   {
+    "id": "woodchair",
+    "name": "Dark wood chair",
+    "boxes": [
+     [
+      0,
+      281,
+      55,
+      420
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "depth": 0.3
+    },
+    "search": "antique dark wood chair"
+   }
+  ]
+ },
+ {
+  "id": "c53",
+  "archetype": "collected_modern",
+  "style": "Retro Cabin",
+  "photo": "rooms/c53.jpg",
+  "alt": "A long wood-ceilinged lounge with a large wall hanging, a teal sofa, woven stools, a rope light and patterned rugs",
+  "scores": {
+   "density": 0.6,
+   "color": 0.5,
+   "depth": 0.1,
+   "era": -0.1,
+   "formality": -0.8,
+   "pattern": 0.5,
+   "finish": -0.5
+  },
+  "photographer": "Manvendra Pandey",
+  "sourcePage": "https://unsplash.com/photos/YkcHBYjizxo",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "White wall and trim",
+    "boxes": [
+     [
+      72,
+      86,
+      300,
+      390
+     ]
+    ],
+    "lean": {},
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "Knotty pine ceiling",
+    "boxes": [
+     [
+      0,
+      0,
+      300,
+      178
+     ]
+    ],
+    "lean": {
+     "finish": -0.8,
+     "formality": -0.6
+    },
+    "search": "tongue and groove pine boards",
+    "background": true
+   },
+   {
+    "id": "panel",
+    "name": "Knotty pine wall panels",
+    "boxes": [
+     [
+      198,
+      32,
+      300,
+      180
+     ]
+    ],
+    "lean": {
+     "finish": -0.7
+    },
+    "search": "knotty pine wall panel"
+   },
+   {
+    "id": "floor",
+    "name": "Dark red floor",
+    "boxes": [
+     [
+      2,
+      316,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "color": 0.5,
+     "depth": 0.4
+    },
+    "search": "dark red carpet",
+    "background": true
+   },
+   {
+    "id": "clock",
+    "name": "Black wall clock",
+    "boxes": [
+     [
+      276,
+      0,
+      300,
+      36
+     ]
+    ],
+    "lean": {
+     "era": 0.3
+    },
+    "search": "black roman numeral wall clock"
+   },
+   {
+    "id": "spots",
+    "name": "Recessed ceiling lights",
+    "boxes": [
+     [
+      60,
+      68,
+      74,
+      82
+     ],
+     [
+      155,
+      42,
+      173,
+      56
+     ],
+     [
+      157,
+      141,
+      165,
+      147
+     ],
+     [
+      108,
+      153,
+      115,
+      159
+     ]
+    ],
+    "lean": {
+     "era": -0.4
+    },
+    "search": null
+   },
+   {
+    "id": "vent",
+    "name": "Small wall fan",
+    "boxes": [
+     [
+      183,
+      160,
+      196,
+      172
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "curtains",
+    "name": "Printed white curtains",
+    "boxes": [
+     [
+      0,
+      88,
+      92,
+      276
+     ]
+    ],
+    "lean": {
+     "pattern": 0.4,
+     "depth": -0.4
+    },
+    "search": "printed cotton curtains white"
+   },
+   {
+    "id": "backcurtains",
+    "name": "Plain white curtains",
+    "boxes": [
+     [
+      90,
+      177,
+      120,
+      250
+     ],
+     [
+      173,
+      177,
+      194,
+      249
+     ]
+    ],
+    "lean": {
+     "depth": -0.4
+    },
+    "search": "white cotton curtains"
+   },
+   {
+    "id": "hanging",
+    "name": "Large wall hanging",
+    "boxes": [
+     [
+      118,
+      176,
+      175,
+      243
+     ]
+    ],
+    "lean": {
+     "color": 0.4,
+     "formality": -0.7,
+     "pattern": 0.4
+    },
+    "search": "large fabric wall hanging"
+   },
+   {
+    "id": "strip",
+    "name": "Black patterned wall strip",
+    "boxes": [
+     [
+      98,
+      240,
+      198,
+      262
+     ]
+    ],
+    "lean": {
+     "pattern": 0.4
+    },
+    "search": null
+   },
+   {
+    "id": "glassdoors",
+    "name": "Wood-framed glass doors",
+    "boxes": [
+     [
+      198,
+      112,
+      282,
+      372
+     ]
+    ],
+    "lean": {
+     "finish": -0.4,
+     "depth": -0.3
+    },
+    "search": null
+   },
+   {
+    "id": "doorcurtain",
+    "name": "Cream curtain in the doorway",
+    "boxes": [
+     [
+      282,
+      100,
+      300,
+      360
+     ]
+    ],
+    "lean": {
+     "depth": -0.4
+    },
+    "search": "cream linen curtains"
+   },
+   {
+    "id": "switch",
+    "name": "Wall light switch",
+    "boxes": [
+     [
+      215,
+      187,
+      224,
+      202
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "brick",
+    "name": "Red brick panel",
+    "boxes": [
+     [
+      226,
+      280,
+      264,
+      352
+     ]
+    ],
+    "lean": {
+     "finish": -0.7,
+     "color": 0.4
+    },
+    "search": "red brick veneer"
+   },
+   {
+    "id": "flowers",
+    "name": "Dried flowers",
+    "boxes": [
+     [
+      89,
+      238,
+      107,
+      260
+     ]
+    ],
+    "lean": {
+     "density": 0.2
+    },
+    "search": "dried flower bunch"
+   },
+   {
+    "id": "daybed",
+    "name": "Checked daybed",
+    "boxes": [
+     [
+      104,
+      248,
+      206,
+      283
+     ]
+    ],
+    "lean": {
+     "pattern": 0.5
+    },
+    "search": "checkerboard quilt"
+   },
+   {
+    "id": "orangethrow",
+    "name": "Orange throw blanket",
+    "boxes": [
+     [
+      136,
+      248,
+      176,
+      265
+     ]
+    ],
+    "lean": {
+     "color": 0.7
+    },
+    "search": "orange knit throw blanket"
+   },
+   {
+    "id": "daycushions",
+    "name": "Patterned cushions",
+    "boxes": [
+     [
+      179,
+      252,
+      203,
+      268
+     ],
+     [
+      116,
+      251,
+      140,
+      264
+     ]
+    ],
+    "lean": {
+     "pattern": 0.6
+    },
+    "search": "geometric throw pillow"
+   },
+   {
+    "id": "redchair",
+    "name": "Orange-red armchair",
+    "boxes": [
+     [
+      83,
+      261,
+      120,
+      282
+     ]
+    ],
+    "lean": {
+     "color": 0.6
+    },
+    "search": null
+   },
+   {
+    "id": "softrug",
+    "name": "Small cream rug",
+    "boxes": [
+     [
+      150,
+      293,
+      191,
+      318
+     ]
+    ],
+    "lean": {},
+    "search": "small cream shag rug"
+   },
+   {
+    "id": "wiretable",
+    "name": "White wire side table",
+    "boxes": [
+     [
+      149,
+      276,
+      168,
+      307
+     ]
+    ],
+    "lean": {
+     "era": -0.5
+    },
+    "search": "white wire basket side table"
+   },
+   {
+    "id": "stools",
+    "name": "Woven stools",
+    "boxes": [
+     [
+      182,
+      271,
+      206,
+      300
+     ],
+     [
+      191,
+      289,
+      230,
+      328
+     ]
+    ],
+    "lean": {
+     "finish": -0.8,
+     "pattern": 0.3,
+     "formality": -0.6
+    },
+    "search": "woven fringe stool"
+   },
+   {
+    "id": "console",
+    "name": "Game controller on the stool",
+    "boxes": [
+     [
+      195,
+      278,
+      226,
+      291
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "rug",
+    "name": "Faded patterned rug",
+    "boxes": [
+     [
+      0,
+      350,
+      164,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": 0.7,
+     "era": 0.4,
+     "finish": -0.4
+    },
+    "search": "faded vintage area rug"
+   },
+   {
+    "id": "sofa",
+    "name": "Teal sofa",
+    "boxes": [
+     [
+      88,
+      274,
+      155,
+      345
+     ]
+    ],
+    "lean": {
+     "color": 0.7,
+     "era": -0.3
+    },
+    "search": "teal sofa mid century"
+   },
+   {
+    "id": "bag",
+    "name": "Green tote bag and cushion",
+    "boxes": [
+     [
+      44,
+      252,
+      84,
+      282
+     ]
+    ],
+    "lean": {},
+    "search": "green canvas tote bag"
+   },
+   {
+    "id": "furthrow",
+    "name": "Cream fluffy throw",
+    "boxes": [
+     [
+      76,
+      253,
+      104,
+      274
+     ]
+    ],
+    "lean": {
+     "formality": -0.5
+    },
+    "search": "cream faux fur throw"
+   },
+   {
+    "id": "table",
+    "name": "Dark dining table",
+    "boxes": [
+     [
+      0,
+      282,
+      90,
+      370
+     ]
+    ],
+    "lean": {
+     "depth": 0.5,
+     "pattern": -0.4
+    },
+    "search": "black dining table"
+   },
+   {
+    "id": "chairs",
+    "name": "Orange-red metal chairs",
+    "boxes": [
+     [
+      22,
+      287,
+      90,
+      420
+     ],
+     [
+      0,
+      318,
+      36,
+      420
+     ]
+    ],
+    "lean": {
+     "color": 0.7,
+     "era": -0.4
+    },
+    "search": "orange metal dining chair"
+   },
+   {
+    "id": "bottles",
+    "name": "Green glass bottles",
+    "boxes": [
+     [
+      15,
+      257,
+      27,
+      300
+     ],
+     [
+      25,
+      257,
+      35,
+      297
+     ],
+     [
+      34,
+      254,
+      46,
+      295
+     ]
+    ],
+    "lean": {
+     "color": 0.1
+    },
+    "search": "green glass bottle vase"
+   },
+   {
+    "id": "magazines",
+    "name": "Magazines",
+    "boxes": [
+     [
+      44,
+      282,
+      77,
+      292
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "striped",
+    "name": "Striped cloth",
+    "boxes": [
+     [
+      0,
+      274,
+      16,
+      288
+     ]
+    ],
+    "lean": {
+     "color": 0.5
+    },
+    "search": null
+   },
+   {
+    "id": "napkinbox",
+    "name": "Small wood box",
+    "boxes": [
+     [
+      0,
+      286,
+      14,
+      308
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "light",
+    "name": "Rope pendant light",
+    "boxes": [
+     [
+      105,
+      35,
+      135,
+      158
+     ]
+    ],
+    "lean": {
+     "finish": -0.8,
+     "formality": -0.6
+    },
+    "search": "rope pendant light macrame"
+   }
+  ]
+ },
+ {
+  "id": "c54",
+  "archetype": "collected_modern",
+  "style": "Moody Cabin",
+  "photo": "rooms/c54.jpg",
+  "alt": "A dark wood room with a leather shell chair, a round tiled coffee table, a river stone fireplace and a stained glass window",
+  "scores": {
+   "density": 0.4,
+   "color": -0.1,
+   "depth": 1,
+   "era": -0.1,
+   "formality": -0.5,
+   "pattern": 0,
+   "finish": -0.4
+  },
+  "photographer": "Nathaniel Spence",
+  "sourcePage": "https://unsplash.com/photos/UJE96zOEhPE",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Dark wood walls",
+    "boxes": [
+     [
+      0,
+      0,
+      300,
+      292
+     ]
+    ],
+    "lean": {
+     "depth": 0.9,
+     "finish": -0.6
+    },
+    "search": "dark wood wall paneling",
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "Dark beamed ceiling",
+    "boxes": [
+     [
+      0,
+      0,
+      270,
+      38
+     ]
+    ],
+    "lean": {
+     "depth": 0.8
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "floor",
+    "name": "Wood floor",
+    "boxes": [
+     [
+      0,
+      226,
+      104,
+      298
+     ]
+    ],
+    "lean": {
+     "depth": 0.3
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "rug",
+    "name": "Dark blue rug",
+    "boxes": [
+     [
+      4,
+      282,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "depth": 0.7,
+     "color": 0.3
+    },
+    "search": "dark blue wool rug"
+   },
+   {
+    "id": "hallway",
+    "name": "Wood-paneled hallway",
+    "boxes": [
+     [
+      6,
+      70,
+      106,
+      254
+     ]
+    ],
+    "lean": {
+     "depth": 0.7
+    },
+    "search": null
+   },
+   {
+    "id": "halllight",
+    "name": "Glowing hall light",
+    "boxes": [
+     [
+      15,
+      68,
+      42,
+      96
+     ]
+    ],
+    "lean": {
+     "depth": 0.4
+    },
+    "search": "small globe ceiling light"
+   },
+   {
+    "id": "switch",
+    "name": "Light switch",
+    "boxes": [
+     [
+      113,
+      150,
+      121,
+      163
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "shutter",
+    "name": "Paper-paneled shutter",
+    "boxes": [
+     [
+      173,
+      21,
+      233,
+      113
+     ]
+    ],
+    "lean": {
+     "finish": -0.3,
+     "era": 0.2
+    },
+    "search": "rice paper window panel"
+   },
+   {
+    "id": "window",
+    "name": "Stained glass window",
+    "boxes": [
+     [
+      236,
+      9,
+      277,
+      110
+     ]
+    ],
+    "lean": {
+     "era": 0.7,
+     "pattern": 0.4
+    },
+    "search": "stained glass window panel"
+   },
+   {
+    "id": "globe",
+    "name": "Vintage globe",
+    "boxes": [
+     [
+      255,
+      72,
+      275,
+      117
+     ]
+    ],
+    "lean": {
+     "era": 0.6
+    },
+    "search": "vintage globe on stand"
+   },
+   {
+    "id": "art",
+    "name": "Tall blue canvas",
+    "boxes": [
+     [
+      136,
+      94,
+      189,
+      212
+     ]
+    ],
+    "lean": {
+     "color": 0.4,
+     "era": -0.5
+    },
+    "search": "blue abstract canvas vertical"
+   },
+   {
+    "id": "bookshelf",
+    "name": "Built-in bookshelf",
+    "boxes": [
+     [
+      200,
+      126,
+      270,
+      278
+     ]
+    ],
+    "lean": {
+     "density": 0.4
+    },
+    "search": "wood built in bookcase"
+   },
+   {
+    "id": "books",
+    "name": "Books",
+    "boxes": [
+     [
+      204,
+      136,
+      259,
+      190
+     ]
+    ],
+    "lean": {
+     "density": 0.5
+    },
+    "search": null
+   },
+   {
+    "id": "lamp",
+    "name": "Orange reading lamp",
+    "boxes": [
+     [
+      189,
+      168,
+      203,
+      275
+     ]
+    ],
+    "lean": {
+     "era": -0.3,
+     "color": 0.2
+    },
+    "search": "orange mid century floor lamp"
+   },
+   {
+    "id": "fireplace",
+    "name": "River stone fireplace",
+    "boxes": [
+     [
+      258,
+      160,
+      300,
+      292
+     ]
+    ],
+    "lean": {
+     "finish": -0.9,
+     "era": 0.2
+    },
+    "search": "stacked stone fireplace panels"
+   },
+   {
+    "id": "screen",
+    "name": "Black fire screen",
+    "boxes": [
+     [
+      266,
+      206,
+      300,
+      320
+     ]
+    ],
+    "lean": {
+     "depth": 0.4
+    },
+    "search": "black fireplace screen"
+   },
+   {
+    "id": "stool",
+    "name": "Plaid drum stool",
+    "boxes": [
+     [
+      202,
+      235,
+      250,
+      292
+     ]
+    ],
+    "lean": {
+     "depth": 0.4,
+     "pattern": 0.3
+    },
+    "search": "plaid upholstered ottoman round"
+   },
+   {
+    "id": "chair",
+    "name": "Leather shell chair",
+    "boxes": [
+     [
+      105,
+      197,
+      199,
+      290
+     ]
+    ],
+    "lean": {
+     "era": -0.6,
+     "finish": -0.1,
+     "formality": -0.3
+    },
+    "search": "leather swivel shell chair"
+   },
+   {
+    "id": "table",
+    "name": "Round tiled coffee table",
+    "boxes": [
+     [
+      56,
+      282,
+      233,
+      392
+     ]
+    ],
+    "lean": {
+     "finish": -0.5,
+     "pattern": 0.3,
+     "era": -0.2
+    },
+    "search": "round tile coffee table vintage"
+   },
+   {
+    "id": "vase",
+    "name": "Blue stoneware vase",
+    "boxes": [
+     [
+      122,
+      284,
+      161,
+      326
+     ]
+    ],
+    "lean": {
+     "finish": -0.6,
+     "color": 0.3
+    },
+    "search": "blue stoneware vase"
+   },
+   {
+    "id": "candle",
+    "name": "Small candle",
+    "boxes": [
+     [
+      148,
+      313,
+      163,
+      335
+     ]
+    ],
+    "lean": {
+     "depth": 0.4
+    },
+    "search": "amber glass candle"
+   },
+   {
+    "id": "brownseats",
+    "name": "Edge of a brown sofa",
+    "boxes": [
+     [
+      0,
+      328,
+      22,
+      420
+     ],
+     [
+      216,
+      406,
+      300,
+      420
+     ]
+    ],
+    "lean": {},
+    "search": null
+   }
+  ]
+ },
+ {
+  "id": "c55",
+  "archetype": "collected_modern",
+  "style": "Organic Modern",
+  "photo": "rooms/c55.jpg",
+  "alt": "A plain concrete room with a cream sofa, an old rug hung on the wall, two woven wood stools and a tall plant",
+  "scores": {
+   "density": -0.2,
+   "color": -0.2,
+   "depth": -0.3,
+   "era": -0.4,
+   "formality": -0.6,
+   "pattern": 0.3,
+   "finish": -0.7
+  },
+  "photographer": "Cemrecan Yurtman",
+  "sourcePage": "https://unsplash.com/photos/1obAi-PFmM8",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Bare concrete wall",
+    "boxes": [
+     [
+      152,
+      0,
+      248,
+      222
+     ]
+    ],
+    "lean": {
+     "finish": -0.8,
+     "era": -0.5
+    },
+    "search": "concrete effect paint",
+    "background": true
+   },
+   {
+    "id": "floor",
+    "name": "Large stone tiles",
+    "boxes": [
+     [
+      0,
+      218,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": -0.6,
+     "density": -0.4
+    },
+    "search": "large format stone tile",
+    "background": true
+   },
+   {
+    "id": "window",
+    "name": "Large black-framed window",
+    "boxes": [
+     [
+      248,
+      0,
+      300,
+      228
+     ]
+    ],
+    "lean": {
+     "depth": -0.5,
+     "era": -0.4
+    },
+    "search": null
+   },
+   {
+    "id": "hanging",
+    "name": "Old rug on the wall",
+    "boxes": [
+     [
+      0,
+      0,
+      202,
+      168
+     ]
+    ],
+    "lean": {
+     "pattern": 0.5,
+     "finish": -0.8,
+     "era": 0.5
+    },
+    "search": "vintage rug wall hanging"
+   },
+   {
+    "id": "rug",
+    "name": "Small faded rug",
+    "boxes": [
+     [
+      76,
+      310,
+      212,
+      394
+     ]
+    ],
+    "lean": {
+     "pattern": 0.3,
+     "finish": -0.6
+    },
+    "search": "small faded kilim rug"
+   },
+   {
+    "id": "sofa",
+    "name": "Cream sofa",
+    "boxes": [
+     [
+      0,
+      140,
+      212,
+      328
+     ]
+    ],
+    "lean": {
+     "color": -0.5,
+     "formality": -0.4,
+     "pattern": -0.5
+    },
+    "search": "cream slipcovered sofa"
+   },
+   {
+    "id": "cushion",
+    "name": "Striped cushion",
+    "boxes": [
+     [
+      98,
+      163,
+      154,
+      215
+     ]
+    ],
+    "lean": {
+     "pattern": 0.4,
+     "finish": -0.5
+    },
+    "search": "striped kilim pillow"
+   },
+   {
+    "id": "plant",
+    "name": "Tall potted plant",
+    "boxes": [
+     [
+      204,
+      98,
+      272,
+      225
+     ]
+    ],
+    "lean": {
+     "formality": -0.4,
+     "density": 0.1
+    },
+    "search": "dracaena floor plant"
+   },
+   {
+    "id": "stools",
+    "name": "Woven wood stools",
+    "boxes": [
+     [
+      13,
+      269,
+      141,
+      401
+     ],
+     [
+      150,
+      236,
+      256,
+      342
+     ]
+    ],
+    "lean": {
+     "finish": -0.8,
+     "formality": -0.6
+    },
+    "search": "woven leather stool wood"
+   }
+  ]
+ },
+ {
+  "id": "c56",
+  "archetype": "collected_modern",
+  "style": "Industrial Loft",
+  "photo": "rooms/c56.jpg",
+  "alt": "A loft with exposed ducts, black steel windows, a dark green sofa, a long wood coffee table, a paper lamp and a patterned red rug",
+  "scores": {
+   "density": 0.5,
+   "color": 0.2,
+   "depth": 0.2,
+   "era": -0.2,
+   "formality": -0.7,
+   "pattern": 0.4,
+   "finish": -0.2
+  },
+  "photographer": "Evan Wise",
+  "sourcePage": "https://unsplash.com/photos/v7MuTvQZkQU",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Plain white walls",
+    "boxes": [
+     [
+      150,
+      70,
+      300,
+      284
+     ],
+     [
+      0,
+      126,
+      140,
+      262
+     ]
+    ],
+    "lean": {
+     "pattern": -0.6
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "Dark ceiling",
+    "boxes": [
+     [
+      0,
+      0,
+      300,
+      150
+     ]
+    ],
+    "lean": {
+     "depth": 0.5
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "floor",
+    "name": "Dark wood floor",
+    "boxes": [
+     [
+      0,
+      256,
+      300,
+      418
+     ]
+    ],
+    "lean": {
+     "depth": 0.4,
+     "finish": -0.4
+    },
+    "search": "dark wood flooring",
+    "background": true
+   },
+   {
+    "id": "rug",
+    "name": "Patterned red rug",
+    "boxes": [
+     [
+      0,
+      318,
+      234,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": 0.8,
+     "era": 0.6,
+     "color": 0.4
+    },
+    "search": "red persian rug"
+   },
+   {
+    "id": "duct",
+    "name": "Exposed ceiling duct",
+    "boxes": [
+     [
+      40,
+      0,
+      204,
+      142
+     ]
+    ],
+    "lean": {
+     "finish": -0.6,
+     "era": -0.6,
+     "formality": -0.7
+    },
+    "search": null
+   },
+   {
+    "id": "window",
+    "name": "Black steel windows",
+    "boxes": [
+     [
+      232,
+      88,
+      300,
+      264
+     ],
+     [
+      134,
+      124,
+      188,
+      240
+     ],
+     [
+      88,
+      146,
+      112,
+      234
+     ]
+    ],
+    "lean": {
+     "era": -0.4,
+     "finish": -0.2,
+     "depth": -0.4
+    },
+    "search": "black grid window mirror"
+   },
+   {
+    "id": "blinds",
+    "name": "White window blinds",
+    "boxes": [
+     [
+      138,
+      117,
+      186,
+      169
+     ],
+     [
+      235,
+      82,
+      300,
+      117
+     ],
+     [
+      89,
+      146,
+      110,
+      157
+     ]
+    ],
+    "lean": {
+     "depth": -0.3
+    },
+    "search": "white horizontal blinds"
+   },
+   {
+    "id": "cabinets",
+    "name": "Dark wood cabinets",
+    "boxes": [
+     [
+      0,
+      148,
+      46,
+      212
+     ]
+    ],
+    "lean": {
+     "finish": -0.2,
+     "depth": 0.4
+    },
+    "search": "dark wood kitchen cabinets"
+   },
+   {
+    "id": "microwave",
+    "name": "Black microwave",
+    "boxes": [
+     [
+      0,
+      211,
+      45,
+      236
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "counter",
+    "name": "Kitchen counter",
+    "boxes": [
+     [
+      0,
+      232,
+      54,
+      242
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "fridge",
+    "name": "Black refrigerator",
+    "boxes": [
+     [
+      0,
+      240,
+      54,
+      318
+     ]
+    ],
+    "lean": {
+     "era": -0.4
+    },
+    "search": null
+   },
+   {
+    "id": "farshelf",
+    "name": "Small shelf with a plant",
+    "boxes": [
+     [
+      55,
+      166,
+      82,
+      183
+     ]
+    ],
+    "lean": {
+     "density": 0.2
+    },
+    "search": "small floating shelf wood"
+   },
+   {
+    "id": "thermostat",
+    "name": "Thermostat",
+    "boxes": [
+     [
+      57,
+      197,
+      69,
+      212
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "snake",
+    "name": "Snake plant in a basket",
+    "boxes": [
+     [
+      83,
+      190,
+      97,
+      233
+     ]
+    ],
+    "lean": {
+     "formality": -0.4
+    },
+    "search": "snake plant basket"
+   },
+   {
+    "id": "sillbooks",
+    "name": "Books on the windowsill",
+    "boxes": [
+     [
+      88,
+      228,
+      112,
+      242
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "greenchair",
+    "name": "Green tufted leather chair",
+    "boxes": [
+     [
+      55,
+      221,
+      93,
+      262
+     ]
+    ],
+    "lean": {
+     "era": 0.3,
+     "color": 0.3
+    },
+    "search": "green tufted leather chair"
+   },
+   {
+    "id": "trunk",
+    "name": "Wood trunk",
+    "boxes": [
+     [
+      95,
+      247,
+      125,
+      279
+     ]
+    ],
+    "lean": {
+     "era": 0.5,
+     "finish": -0.5
+    },
+    "search": "wood storage trunk"
+   },
+   {
+    "id": "calendar",
+    "name": "Small colorful print",
+    "boxes": [
+     [
+      113,
+      175,
+      122,
+      190
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "light",
+    "name": "Paper floor lamp",
+    "boxes": [
+     [
+      115,
+      184,
+      138,
+      262
+     ]
+    ],
+    "lean": {
+     "era": -0.4,
+     "depth": 0.3
+    },
+    "search": "paper floor lamp"
+   },
+   {
+    "id": "sillplant",
+    "name": "Small grassy plant",
+    "boxes": [
+     [
+      142,
+      220,
+      163,
+      237
+     ]
+    ],
+    "lean": {
+     "formality": -0.3
+    },
+    "search": "small potted grass plant"
+   },
+   {
+    "id": "shelves",
+    "name": "Floating wood shelves",
+    "boxes": [
+     [
+      184,
+      150,
+      223,
+      162
+     ],
+     [
+      184,
+      181,
+      223,
+      187
+     ]
+    ],
+    "lean": {
+     "finish": -0.3
+    },
+    "search": "floating wood shelves"
+   },
+   {
+    "id": "record",
+    "name": "Red record cover",
+    "boxes": [
+     [
+      188,
+      132,
+      216,
+      158
+     ]
+    ],
+    "lean": {
+     "color": 0.4
+    },
+    "search": "framed vinyl record cover"
+   },
+   {
+    "id": "shelfthings",
+    "name": "Clock and small objects on the shelf",
+    "boxes": [
+     [
+      188,
+      173,
+      221,
+      184
+     ]
+    ],
+    "lean": {
+     "density": 0.2
+    },
+    "search": "small desk clock"
+   },
+   {
+    "id": "plant",
+    "name": "Banana leaf plant",
+    "boxes": [
+     [
+      158,
+      150,
+      204,
+      250
+     ]
+    ],
+    "lean": {
+     "density": 0.4,
+     "formality": -0.5
+    },
+    "search": "bird of paradise plant"
+   },
+   {
+    "id": "plantpot",
+    "name": "Brass plant pot",
+    "boxes": [
+     [
+      174,
+      235,
+      187,
+      255
+     ]
+    ],
+    "lean": {
+     "finish": 0.5
+    },
+    "search": "brass planter"
+   },
+   {
+    "id": "chair",
+    "name": "Cream wood-framed armchair",
+    "boxes": [
+     [
+      106,
+      236,
+      167,
+      299
+     ]
+    ],
+    "lean": {
+     "era": -0.6,
+     "formality": -0.3
+    },
+    "search": "wood frame lounge chair cream"
+   },
+   {
+    "id": "sofa",
+    "name": "Dark green sofa",
+    "boxes": [
+     [
+      143,
+      252,
+      300,
+      378
+     ]
+    ],
+    "lean": {
+     "color": 0.3,
+     "era": -0.5
+    },
+    "search": "dark green sofa mid century"
+   },
+   {
+    "id": "tray",
+    "name": "Round wood tray with flowers and glass",
+    "boxes": [
+     [
+      165,
+      248,
+      213,
+      283
+     ]
+    ],
+    "lean": {
+     "density": 0.3
+    },
+    "search": "round wood serving tray"
+   },
+   {
+    "id": "table",
+    "name": "Long wood coffee table",
+    "boxes": [
+     [
+      100,
+      300,
+      294,
+      420
+     ]
+    ],
+    "lean": {
+     "era": -0.4,
+     "finish": 0.2
+    },
+    "search": "long walnut coffee table"
+   },
+   {
+    "id": "tablebooks",
+    "name": "Books on the coffee table",
+    "boxes": [
+     [
+      137,
+      313,
+      169,
+      338
+     ],
+     [
+      229,
+      353,
+      254,
+      368
+     ],
+     [
+      253,
+      368,
+      277,
+      385
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "flowers",
+    "name": "Vase of flowers",
+    "boxes": [
+     [
+      163,
+      296,
+      200,
+      350
+     ]
+    ],
+    "lean": {
+     "density": 0.2
+    },
+    "search": "small bouquet white vase"
+   },
+   {
+    "id": "candle",
+    "name": "Amber glass candle",
+    "boxes": [
+     [
+      197,
+      331,
+      215,
+      352
+     ]
+    ],
+    "lean": {
+     "depth": 0.2
+    },
+    "search": "amber glass candle"
+   },
+   {
+    "id": "dish",
+    "name": "Small glass dish",
+    "boxes": [
+     [
+      205,
+      349,
+      219,
+      361
+     ]
+    ],
+    "lean": {},
+    "search": "small glass trinket dish"
+   }
+  ]
+ },
+ {
+  "id": "c57",
+  "archetype": "collected_modern",
+  "style": "Modern Eclectic",
+  "photo": "rooms/c57.jpg",
+  "alt": "A white room with a cone-shaped fireplace, rough wood beams, a fluted glass chandelier, a painted cabinet, a mirrored table and a blue floral rug",
+  "scores": {
+   "density": 0.1,
+   "color": -0.1,
+   "depth": -0.6,
+   "era": -0.1,
+   "formality": -0.1,
+   "pattern": 0.1,
+   "finish": 0.2
+  },
+  "photographer": "Clay Banks",
+  "sourcePage": "https://unsplash.com/photos/CqAkN-dg_-s",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "White walls",
+    "boxes": [
+     [
+      0,
+      138,
+      196,
+      334
+     ],
+     [
+      212,
+      138,
+      300,
+      326
+     ]
+    ],
+    "lean": {
+     "depth": -0.8,
+     "pattern": -0.7
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "White vaulted ceiling",
+    "boxes": [
+     [
+      0,
+      0,
+      300,
+      110
+     ]
+    ],
+    "lean": {
+     "depth": -0.6
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "floor",
+    "name": "Wood floor",
+    "boxes": [
+     [
+      50,
+      324,
+      300,
+      372
+     ]
+    ],
+    "lean": {
+     "finish": -0.1
+    },
+    "search": "oak flooring",
+    "background": true
+   },
+   {
+    "id": "window",
+    "name": "White-framed windows",
+    "boxes": [
+     [
+      64,
+      178,
+      118,
+      277
+     ],
+     [
+      233,
+      178,
+      289,
+      278
+     ]
+    ],
+    "lean": {
+     "depth": -0.6
+    },
+    "search": null
+   },
+   {
+    "id": "curtains",
+    "name": "White linen curtains",
+    "boxes": [
+     [
+      48,
+      170,
+      68,
+      326
+     ],
+     [
+      286,
+      172,
+      300,
+      300
+     ]
+    ],
+    "lean": {
+     "depth": -0.6
+    },
+    "search": "white linen curtains"
+   },
+   {
+    "id": "rod",
+    "name": "Black curtain rods",
+    "boxes": [
+     [
+      47,
+      167,
+      129,
+      174
+     ],
+     [
+      222,
+      167,
+      300,
+      174
+     ]
+    ],
+    "lean": {},
+    "search": "black curtain rod"
+   },
+   {
+    "id": "radiator",
+    "name": "White radiator",
+    "boxes": [
+     [
+      240,
+      282,
+      283,
+      320
+     ]
+    ],
+    "lean": {},
+    "search": "white radiator cover"
+   },
+   {
+    "id": "rug",
+    "name": "Blue floral rug",
+    "boxes": [
+     [
+      126,
+      370,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": 0.8,
+     "color": 0.3
+    },
+    "search": "blue floral area rug"
+   },
+   {
+    "id": "light",
+    "name": "Fluted glass chandelier",
+    "boxes": [
+     [
+      143,
+      0,
+      207,
+      61
+     ]
+    ],
+    "lean": {
+     "formality": 0.5,
+     "finish": 0.8,
+     "era": -0.1
+    },
+    "search": "fluted glass chandelier"
+   },
+   {
+    "id": "flue",
+    "name": "White fireplace chimney",
+    "boxes": [
+     [
+      196,
+      76,
+      212,
+      110
+     ],
+     [
+      196,
+      138,
+      212,
+      278
+     ]
+    ],
+    "lean": {
+     "era": -0.5
+    },
+    "search": null
+   },
+   {
+    "id": "hearth",
+    "name": "Black stone hearth",
+    "boxes": [
+     [
+      150,
+      335,
+      268,
+      360
+     ]
+    ],
+    "lean": {
+     "depth": 0.3
+    },
+    "search": "black granite hearth slab"
+   },
+   {
+    "id": "fireplace",
+    "name": "White cone fireplace",
+    "boxes": [
+     [
+      166,
+      274,
+      240,
+      346
+     ]
+    ],
+    "lean": {
+     "era": -0.6,
+     "formality": -0.2,
+     "finish": 0.2
+    },
+    "search": "freestanding cone fireplace"
+   },
+   {
+    "id": "beam",
+    "name": "Rough wood beam",
+    "boxes": [
+     [
+      0,
+      108,
+      300,
+      138
+     ]
+    ],
+    "lean": {
+     "finish": -0.9,
+     "era": 0.4,
+     "formality": -0.4
+    },
+    "search": "faux wood ceiling beam"
+   },
+   {
+    "id": "tools",
+    "name": "Black fire tools",
+    "boxes": [
+     [
+      134,
+      278,
+      155,
+      336
+     ]
+    ],
+    "lean": {
+     "depth": 0.2
+    },
+    "search": "black fireplace tool set"
+   },
+   {
+    "id": "chest",
+    "name": "Painted cabinet on legs",
+    "boxes": [
+     [
+      66,
+      276,
+      116,
+      331
+     ]
+    ],
+    "lean": {
+     "era": 0.8,
+     "pattern": 0.4,
+     "formality": 0.3
+    },
+    "search": "painted french side cabinet"
+   },
+   {
+    "id": "flowers",
+    "name": "Yellow flowers in a vase",
+    "boxes": [
+     [
+      78,
+      256,
+      103,
+      278
+     ]
+    ],
+    "lean": {
+     "color": 0.3
+    },
+    "search": "yellow flower arrangement"
+   },
+   {
+    "id": "lamptable",
+    "name": "Round metal side table",
+    "boxes": [
+     [
+      0,
+      293,
+      62,
+      318
+     ]
+    ],
+    "lean": {
+     "finish": 0.3
+    },
+    "search": "round metal side table"
+   },
+   {
+    "id": "lamp",
+    "name": "Crystal lamp with a black shade",
+    "boxes": [
+     [
+      1,
+      234,
+      51,
+      302
+     ]
+    ],
+    "lean": {
+     "formality": 0.5,
+     "finish": 0.6
+    },
+    "search": "crystal table lamp black shade"
+   },
+   {
+    "id": "tree",
+    "name": "Potted tree",
+    "boxes": [
+     [
+      263,
+      232,
+      300,
+      337
+     ]
+    ],
+    "lean": {
+     "density": 0.2,
+     "formality": -0.3
+    },
+    "search": "potted citrus tree"
+   },
+   {
+    "id": "sofa",
+    "name": "White sofa",
+    "boxes": [
+     [
+      0,
+      316,
+      68,
+      420
+     ]
+    ],
+    "lean": {
+     "color": -0.6,
+     "depth": -0.6,
+     "pattern": -0.5
+    },
+    "search": "white slipcovered sofa"
+   },
+   {
+    "id": "table",
+    "name": "Mirrored coffee table",
+    "boxes": [
+     [
+      53,
+      358,
+      170,
+      420
+     ]
+    ],
+    "lean": {
+     "finish": 0.9,
+     "formality": 0.4
+    },
+    "search": "mirrored coffee table round"
+   },
+   {
+    "id": "books",
+    "name": "Stack of books",
+    "boxes": [
+     [
+      79,
+      359,
+      148,
+      395
+     ]
+    ],
+    "lean": {},
+    "search": "coffee table book"
+   }
+  ]
+ },
+ {
+  "id": "c58",
+  "archetype": "layered_colorful",
+  "style": "Coastal Mid-Century",
+  "photo": "rooms/c58.jpg",
+  "alt": "A sunny dining room with teal velvet chairs around a white oval table, a chrome starburst light, a brown cowhide rug and an orange surfboard over the window",
+  "scores": {
+   "density": 0.3,
+   "color": 0.6,
+   "depth": -0.6,
+   "era": -0.1,
+   "formality": -0.2,
+   "pattern": 0.1,
+   "finish": 0.3
+  },
+  "photographer": "Ashley Endemano",
+  "sourcePage": "https://unsplash.com/photos/5jQIwmpqEZ8",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Cream walls",
+    "boxes": [
+     [
+      0,
+      88,
+      300,
+      318
+     ]
+    ],
+    "lean": {
+     "pattern": -0.7,
+     "depth": -0.5
+    },
+    "search": "warm cream paint",
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "Cream ceiling",
+    "boxes": [
+     [
+      0,
+      0,
+      300,
+      140
+     ]
+    ],
+    "lean": {
+     "depth": -0.5
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "floor",
+    "name": "Warm wood floor",
+    "boxes": [
+     [
+      0,
+      296,
+      120,
+      350
+     ],
+     [
+      276,
+      390,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "finish": -0.1
+    },
+    "search": "warm oak flooring",
+    "background": true
+   },
+   {
+    "id": "rug",
+    "name": "Brown cowhide rug",
+    "boxes": [
+     [
+      0,
+      300,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "finish": -0.6,
+     "pattern": 0.4,
+     "color": 0.2
+    },
+    "search": "brown cowhide rug"
+   },
+   {
+    "id": "windows",
+    "name": "Wide low windows",
+    "boxes": [
+     [
+      168,
+      134,
+      300,
+      196
+     ],
+     [
+      0,
+      142,
+      92,
+      216
+     ]
+    ],
+    "lean": {
+     "depth": -0.6,
+     "era": -0.3
+    },
+    "search": null
+   },
+   {
+    "id": "shades",
+    "name": "Rolled window shades",
+    "boxes": [
+     [
+      174,
+      126,
+      300,
+      148
+     ],
+     [
+      0,
+      134,
+      94,
+      156
+     ]
+    ],
+    "lean": {},
+    "search": "woven roller shades"
+   },
+   {
+    "id": "surfboard",
+    "name": "Orange surfboard on the wall",
+    "boxes": [
+     [
+      0,
+      93,
+      98,
+      143
+     ]
+    ],
+    "lean": {
+     "color": 0.8,
+     "formality": -0.9
+    },
+    "search": "decorative surfboard wall art"
+   },
+   {
+    "id": "picture",
+    "name": "Framed print",
+    "boxes": [
+     [
+      115,
+      153,
+      149,
+      200
+     ]
+    ],
+    "lean": {
+     "pattern": 0.2
+    },
+    "search": "vintage thin wood picture frame"
+   },
+   {
+    "id": "painting",
+    "name": "Wide canvas over the sideboard",
+    "boxes": [
+     [
+      212,
+      196,
+      286,
+      230
+     ]
+    ],
+    "lean": {
+     "color": 0.2
+    },
+    "search": "wide horizontal canvas wall art"
+   },
+   {
+    "id": "lamp",
+    "name": "Floor lamp with a cream shade",
+    "boxes": [
+     [
+      154,
+      178,
+      183,
+      235
+     ]
+    ],
+    "lean": {
+     "era": 0.3,
+     "finish": -0.1
+    },
+    "search": "bamboo floor lamp cream shade"
+   },
+   {
+    "id": "sideboard",
+    "name": "Yellow faux-bamboo dressers",
+    "boxes": [
+     [
+      95,
+      232,
+      126,
+      256
+     ],
+     [
+      185,
+      237,
+      300,
+      290
+     ]
+    ],
+    "lean": {
+     "color": 0.6,
+     "era": 0.4
+    },
+    "search": "vintage faux bamboo dresser yellow"
+   },
+   {
+    "id": "smallplant",
+    "name": "Small grassy plant",
+    "boxes": [
+     [
+      101,
+      203,
+      130,
+      233
+     ]
+    ],
+    "lean": {
+     "formality": -0.3
+    },
+    "search": "small potted grass plant"
+   },
+   {
+    "id": "vases",
+    "name": "Orange ceramic vases",
+    "boxes": [
+     [
+      201,
+      226,
+      211,
+      238
+     ],
+     [
+      214,
+      228,
+      224,
+      238
+     ],
+     [
+      284,
+      222,
+      300,
+      243
+     ]
+    ],
+    "lean": {
+     "color": 0.7,
+     "era": 0.1
+    },
+    "search": "orange mid century ceramic vase"
+   },
+   {
+    "id": "light",
+    "name": "Chrome starburst chandelier",
+    "boxes": [
+     [
+      108,
+      44,
+      184,
+      178
+     ]
+    ],
+    "lean": {
+     "era": -0.2,
+     "finish": 0.9,
+     "color": 0.1
+    },
+    "search": "chrome sputnik chandelier"
+   },
+   {
+    "id": "chairs",
+    "name": "Teal velvet dining chairs",
+    "boxes": [
+     [
+      188,
+      236,
+      242,
+      270
+     ],
+     [
+      24,
+      254,
+      106,
+      364
+     ],
+     [
+      168,
+      278,
+      280,
+      420
+     ]
+    ],
+    "lean": {
+     "color": 0.8,
+     "era": -0.4,
+     "formality": 0.1
+    },
+    "search": "teal velvet dining chair"
+   },
+   {
+    "id": "throws",
+    "name": "White fluffy throws",
+    "boxes": [
+     [
+      13,
+      232,
+      74,
+      293
+     ],
+     [
+      222,
+      250,
+      300,
+      360
+     ]
+    ],
+    "lean": {
+     "formality": -0.4,
+     "pattern": -0.2
+    },
+    "search": "white faux fur throw"
+   },
+   {
+    "id": "table",
+    "name": "White tulip table",
+    "boxes": [
+     [
+      34,
+      254,
+      252,
+      394
+     ]
+    ],
+    "lean": {
+     "era": -0.4,
+     "finish": 0.6,
+     "pattern": -0.8
+    },
+    "search": "white oval tulip dining table"
+   },
+   {
+    "id": "planter",
+    "name": "Succulent in a grey-blue pot",
+    "boxes": [
+     [
+      113,
+      224,
+      151,
+      272
+     ]
+    ],
+    "lean": {
+     "formality": -0.3
+    },
+    "search": "succulent arrangement square pot"
+   }
+  ]
+ },
+ {
+  "id": "c59",
+  "archetype": "collected_modern",
+  "style": "Blush Bohemian",
+  "photo": "rooms/c59.jpg",
+  "alt": "A pink living room with a grey corner sofa, velvet cushions, a brass floor lamp, small wall shelves of books, a trailing plant and ukuleles in a basket",
+  "scores": {
+   "density": 0.3,
+   "color": 0.6,
+   "depth": -0.1,
+   "era": -0.1,
+   "formality": -0.7,
+   "pattern": 0,
+   "finish": -0.3
+  },
+  "photographer": "Julia",
+  "sourcePage": "https://unsplash.com/photos/m5fS2jbE8ZE",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Dusty pink walls",
+    "boxes": [
+     [
+      0,
+      0,
+      300,
+      386
+     ]
+    ],
+    "lean": {
+     "color": 0.6,
+     "pattern": -0.7
+    },
+    "search": "dusty pink paint",
+    "background": true
+   },
+   {
+    "id": "floor",
+    "name": "Wood floor",
+    "boxes": [
+     [
+      96,
+      386,
+      170,
+      420
+     ],
+     [
+      12,
+      400,
+      28,
+      420
+     ]
+    ],
+    "lean": {},
+    "search": "warm oak flooring",
+    "background": true
+   },
+   {
+    "id": "rug",
+    "name": "Dark patterned rug",
+    "boxes": [
+     [
+      180,
+      392,
+      264,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": 0.7,
+     "era": 0.6
+    },
+    "search": "dark red persian rug"
+   },
+   {
+    "id": "shelves",
+    "name": "Slim wood wall shelves",
+    "boxes": [
+     [
+      118,
+      70,
+      232,
+      86
+     ],
+     [
+      166,
+      140,
+      228,
+      148
+     ]
+    ],
+    "lean": {
+     "era": -0.3,
+     "finish": -0.2
+    },
+    "search": "floating wood shelf metal bracket"
+   },
+   {
+    "id": "books",
+    "name": "Books",
+    "boxes": [
+     [
+      119,
+      16,
+      181,
+      75
+     ],
+     [
+      167,
+      91,
+      222,
+      143
+     ]
+    ],
+    "lean": {
+     "density": 0.4,
+     "formality": -0.2
+    },
+    "search": null
+   },
+   {
+    "id": "stems",
+    "name": "Dried stems in a glass vase",
+    "boxes": [
+     [
+      166,
+      0,
+      214,
+      78
+     ]
+    ],
+    "lean": {
+     "formality": -0.2,
+     "finish": -0.2
+    },
+    "search": "dried flower stems glass vase"
+   },
+   {
+    "id": "potplant",
+    "name": "Small plant in a red pot",
+    "boxes": [
+     [
+      200,
+      48,
+      217,
+      80
+     ]
+    ],
+    "lean": {},
+    "search": "small red ceramic planter"
+   },
+   {
+    "id": "plant",
+    "name": "Spider plant",
+    "boxes": [
+     [
+      224,
+      94,
+      287,
+      184
+     ]
+    ],
+    "lean": {
+     "formality": -0.5,
+     "density": 0.2
+    },
+    "search": "spider plant"
+   },
+   {
+    "id": "lamp",
+    "name": "Brass floor lamp",
+    "boxes": [
+     [
+      2,
+      98,
+      118,
+      346
+     ]
+    ],
+    "lean": {
+     "era": 0.4,
+     "finish": 0.5
+    },
+    "search": "brass swing arm floor lamp"
+   },
+   {
+    "id": "sofa",
+    "name": "Grey corner sofa",
+    "boxes": [
+     [
+      44,
+      226,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "color": -0.6,
+     "era": -0.4,
+     "formality": -0.3
+    },
+    "search": "grey fabric corner sofa"
+   },
+   {
+    "id": "greencushion",
+    "name": "Dark green velvet cushion",
+    "boxes": [
+     [
+      183,
+      244,
+      261,
+      312
+     ]
+    ],
+    "lean": {
+     "color": 0.4,
+     "depth": 0.3
+    },
+    "search": "dark green velvet throw pillow"
+   },
+   {
+    "id": "yellowcushion",
+    "name": "Mustard cushion",
+    "boxes": [
+     [
+      109,
+      257,
+      175,
+      337
+     ]
+    ],
+    "lean": {
+     "color": 0.5
+    },
+    "search": "mustard yellow throw pillow"
+   },
+   {
+    "id": "redcushion",
+    "name": "Embroidered red cushion",
+    "boxes": [
+     [
+      153,
+      250,
+      224,
+      328
+     ]
+    ],
+    "lean": {
+     "color": 0.7,
+     "pattern": 0.5,
+     "era": 0.4
+    },
+    "search": "red embroidered velvet pillow"
+   },
+   {
+    "id": "edgecushion",
+    "name": "Beige cushion",
+    "boxes": [
+     [
+      283,
+      267,
+      300,
+      288
+     ]
+    ],
+    "lean": {},
+    "search": "beige throw pillow"
+   },
+   {
+    "id": "guitar",
+    "name": "Acoustic guitar",
+    "boxes": [
+     [
+      0,
+      303,
+      28,
+      420
+     ]
+    ],
+    "lean": {
+     "formality": -0.7
+    },
+    "search": null
+   },
+   {
+    "id": "ukuleles",
+    "name": "Two ukuleles",
+    "boxes": [
+     [
+      36,
+      282,
+      80,
+      384
+     ]
+    ],
+    "lean": {
+     "formality": -0.8
+    },
+    "search": null
+   },
+   {
+    "id": "basket",
+    "name": "Woven basket with pom-poms",
+    "boxes": [
+     [
+      26,
+      372,
+      106,
+      420
+     ]
+    ],
+    "lean": {
+     "finish": -0.7,
+     "formality": -0.6
+    },
+    "search": "woven storage basket pom pom"
+   },
+   {
+    "id": "rattan",
+    "name": "Rattan chair",
+    "boxes": [
+     [
+      258,
+      338,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "finish": -0.6,
+     "formality": -0.5
+    },
+    "search": "rattan accent chair"
+   }
+  ]
+ },
+ {
+  "id": "c60",
+  "archetype": "classical_restored",
+  "style": "French Country House",
+  "photo": "rooms/c60.jpg",
+  "alt": "A stone-walled dining room with green velvet chairs around a round wood table, a carved stone fireplace, a brass oil-lamp chandelier and a red Persian rug",
+  "scores": {
+   "density": 0.6,
+   "color": 0.6,
+   "depth": 0.3,
+   "era": 1,
+   "formality": 0.7,
+   "pattern": 0.7,
+   "finish": 0.3
+  },
+  "photographer": "Eder Pozo Pérez",
+  "sourcePage": "https://unsplash.com/photos/5cJsirCOyis",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Stone block walls",
+    "boxes": [
+     [
+      0,
+      90,
+      102,
+      272
+     ],
+     [
+      188,
+      90,
+      300,
+      282
+     ]
+    ],
+    "lean": {
+     "finish": -0.4,
+     "era": 0.7
+    },
+    "search": "limestone block wall tile",
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "Dark beamed ceiling",
+    "boxes": [
+     [
+      0,
+      0,
+      300,
+      90
+     ]
+    ],
+    "lean": {
+     "depth": 0.7,
+     "era": 0.6
+    },
+    "search": "dark wood ceiling beams",
+    "background": true
+   },
+   {
+    "id": "floor",
+    "name": "Red tile floor",
+    "boxes": [
+     [
+      226,
+      280,
+      300,
+      374
+     ],
+     [
+      0,
+      284,
+      46,
+      350
+     ]
+    ],
+    "lean": {
+     "color": 0.6,
+     "finish": -0.4,
+     "era": 0.4
+    },
+    "search": "terracotta hexagon floor tile",
+    "background": true
+   },
+   {
+    "id": "rug",
+    "name": "Red Persian rug",
+    "boxes": [
+     [
+      0,
+      302,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": 1.0,
+     "color": 0.6,
+     "era": 0.8
+    },
+    "search": "red heriz persian rug"
+   },
+   {
+    "id": "fireplace",
+    "name": "Carved stone fireplace",
+    "boxes": [
+     [
+      88,
+      78,
+      202,
+      268
+     ]
+    ],
+    "lean": {
+     "era": 1.0,
+     "formality": 0.8
+    },
+    "search": "carved stone fireplace mantel"
+   },
+   {
+    "id": "light",
+    "name": "Oil-lamp chandelier",
+    "boxes": [
+     [
+      116,
+      4,
+      172,
+      168
+     ]
+    ],
+    "lean": {
+     "era": 0.9,
+     "finish": 0.5,
+     "formality": 0.5
+    },
+    "search": "antique brass oil lamp chandelier green shade"
+   },
+   {
+    "id": "picleft",
+    "name": "Gold-framed picture",
+    "boxes": [
+     [
+      26,
+      151,
+      63,
+      190
+     ]
+    ],
+    "lean": {
+     "era": 0.8,
+     "formality": 0.5
+    },
+    "search": "ornate gold picture frame"
+   },
+   {
+    "id": "picright",
+    "name": "Dark-framed picture",
+    "boxes": [
+     [
+      220,
+      153,
+      267,
+      192
+     ]
+    ],
+    "lean": {
+     "era": 0.7
+    },
+    "search": "antique dark wood picture frame"
+   },
+   {
+    "id": "cabinet",
+    "name": "Carved wood cabinet",
+    "boxes": [
+     [
+      1,
+      224,
+      82,
+      286
+     ]
+    ],
+    "lean": {
+     "era": 0.8,
+     "finish": -0.2
+    },
+    "search": "antique carved oak sideboard"
+   },
+   {
+    "id": "lamps",
+    "name": "Glass oil lamps",
+    "boxes": [
+     [
+      54,
+      182,
+      68,
+      225
+     ],
+     [
+      234,
+      198,
+      248,
+      236
+     ]
+    ],
+    "lean": {
+     "era": 0.9
+    },
+    "search": "vintage glass oil lamp"
+   },
+   {
+    "id": "flowers",
+    "name": "Large dried flower arrangement",
+    "boxes": [
+     [
+      0,
+      178,
+      52,
+      226
+     ]
+    ],
+    "lean": {
+     "density": 0.5,
+     "color": 0.3
+    },
+    "search": "large dried hydrangea arrangement"
+   },
+   {
+    "id": "books",
+    "name": "Stack of old books",
+    "boxes": [
+     [
+      37,
+      216,
+      56,
+      225
+     ]
+    ],
+    "lean": {
+     "era": 0.5
+    },
+    "search": null
+   },
+   {
+    "id": "jugs",
+    "name": "White china jugs",
+    "boxes": [
+     [
+      106,
+      168,
+      115,
+      187
+     ],
+     [
+      176,
+      168,
+      188,
+      187
+     ]
+    ],
+    "lean": {
+     "era": 0.6
+    },
+    "search": "white porcelain pitcher"
+   },
+   {
+    "id": "tiles",
+    "name": "Small tiles on the mantel",
+    "boxes": [
+     [
+      117,
+      177,
+      125,
+      187
+     ],
+     [
+      166,
+      177,
+      174,
+      187
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "sidetable",
+    "name": "Antique side table",
+    "boxes": [
+     [
+      191,
+      235,
+      245,
+      275
+     ]
+    ],
+    "lean": {
+     "era": 0.8,
+     "finish": 0.2
+    },
+    "search": "antique half moon table"
+   },
+   {
+    "id": "plate",
+    "name": "Plate on a stand",
+    "boxes": [
+     [
+      207,
+      224,
+      222,
+      238
+     ]
+    ],
+    "lean": {
+     "era": 0.4
+    },
+    "search": "decorative plate stand"
+   },
+   {
+    "id": "stool",
+    "name": "Floral stool",
+    "boxes": [
+     [
+      198,
+      251,
+      214,
+      276
+     ]
+    ],
+    "lean": {
+     "pattern": 0.5
+    },
+    "search": null
+   },
+   {
+    "id": "woodchair",
+    "name": "Rush-seat wood chair",
+    "boxes": [
+     [
+      240,
+      217,
+      262,
+      290
+     ]
+    ],
+    "lean": {
+     "era": 0.7,
+     "finish": -0.4
+    },
+    "search": "ladder back rush seat chair"
+   },
+   {
+    "id": "chairs",
+    "name": "Green velvet dining chairs",
+    "boxes": [
+     [
+      192,
+      250,
+      250,
+      404
+     ],
+     [
+      34,
+      254,
+      114,
+      402
+     ]
+    ],
+    "lean": {
+     "color": 0.8,
+     "era": 0.8,
+     "formality": 0.5
+    },
+    "search": "green velvet balloon back dining chair"
+   },
+   {
+    "id": "table",
+    "name": "Round wood dining table",
+    "boxes": [
+     [
+      62,
+      266,
+      230,
+      414
+     ]
+    ],
+    "lean": {
+     "era": 0.7,
+     "finish": 0.2,
+     "formality": 0.5
+    },
+    "search": "antique round extending dining table"
+   },
+   {
+    "id": "runner",
+    "name": "White table runner",
+    "boxes": [
+     [
+      62,
+      276,
+      226,
+      294
+     ]
+    ],
+    "lean": {
+     "color": -0.4,
+     "formality": 0.3
+    },
+    "search": "white linen table runner"
+   },
+   {
+    "id": "glasses",
+    "name": "Folded eyeglasses",
+    "boxes": [
+     [
+      184,
+      289,
+      202,
+      297
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "bowl",
+    "name": "White footed fruit bowl",
+    "boxes": [
+     [
+      144,
+      249,
+      172,
+      286
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "formality": 0.4
+    },
+    "search": "white footed ceramic bowl"
+   }
+  ]
+ },
+ {
+  "id": "c61",
+  "archetype": "classical_restored",
+  "style": "Romantic Cottage",
+  "photo": "rooms/c61.jpg",
+  "alt": "A cream living room with a pink tufted sofa, a large wall tapestry, a grey-washed pedestal table, a white lantern and a painted cabinet",
+  "scores": {
+   "density": 0.4,
+   "color": 0.4,
+   "depth": -0.4,
+   "era": 0.7,
+   "formality": 0.4,
+   "pattern": 0.4,
+   "finish": 0.1
+  },
+  "photographer": "Sophia Kunkel",
+  "sourcePage": "https://unsplash.com/photos/qCkDbguFQTs",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Cream walls",
+    "boxes": [
+     [
+      0,
+      70,
+      300,
+      352
+     ]
+    ],
+    "lean": {
+     "pattern": -0.7,
+     "depth": -0.4
+    },
+    "search": "warm cream paint",
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "White textured ceiling",
+    "boxes": [
+     [
+      0,
+      0,
+      300,
+      72
+     ]
+    ],
+    "lean": {
+     "depth": -0.6
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "floor",
+    "name": "Grey wood-look floor",
+    "boxes": [
+     [
+      0,
+      352,
+      104,
+      420
+     ],
+     [
+      206,
+      352,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "color": -0.4,
+     "finish": -0.3
+    },
+    "search": "grey wood look vinyl plank",
+    "background": true
+   },
+   {
+    "id": "rod",
+    "name": "Wood hanging rod",
+    "boxes": [
+     [
+      58,
+      74,
+      72,
+      82
+     ],
+     [
+      212,
+      74,
+      228,
+      84
+     ]
+    ],
+    "lean": {
+     "era": 0.5
+    },
+    "search": "wood curtain rod finials"
+   },
+   {
+    "id": "tapestry",
+    "name": "Large wall tapestry",
+    "boxes": [
+     [
+      72,
+      72,
+      212,
+      270
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "density": 0.4,
+     "pattern": 0.5
+    },
+    "search": "large wall tapestry"
+   },
+   {
+    "id": "panels",
+    "name": "Arched iron wall panels",
+    "boxes": [
+     [
+      34,
+      146,
+      66,
+      231
+     ],
+     [
+      221,
+      146,
+      253,
+      229
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "finish": -0.4,
+     "formality": 0.2
+    },
+    "search": "arched wood iron wall decor"
+   },
+   {
+    "id": "thermostat",
+    "name": "Thermostat",
+    "boxes": [
+     [
+      286,
+      189,
+      300,
+      200
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "endtable",
+    "name": "Round live-edge side table",
+    "boxes": [
+     [
+      0,
+      308,
+      25,
+      373
+     ]
+    ],
+    "lean": {
+     "finish": -0.7
+    },
+    "search": "live edge side table"
+   },
+   {
+    "id": "cabinet",
+    "name": "Painted round cabinet",
+    "boxes": [
+     [
+      261,
+      277,
+      300,
+      361
+     ]
+    ],
+    "lean": {
+     "era": 0.7,
+     "pattern": 0.3,
+     "formality": 0.4
+    },
+    "search": "painted demilune cabinet"
+   },
+   {
+    "id": "lamp",
+    "name": "Burgundy table lamp",
+    "boxes": [
+     [
+      260,
+      200,
+      294,
+      280
+     ]
+    ],
+    "lean": {
+     "color": 0.6,
+     "era": 0.6,
+     "formality": 0.4
+    },
+    "search": "burgundy shade table lamp"
+   },
+   {
+    "id": "sofa",
+    "name": "Pink tufted sofa",
+    "boxes": [
+     [
+      18,
+      271,
+      266,
+      383
+     ]
+    ],
+    "lean": {
+     "color": 0.6,
+     "era": 0.7,
+     "formality": 0.6
+    },
+    "search": "pink velvet chesterfield sofa"
+   },
+   {
+    "id": "cushions",
+    "name": "Tapestry cushions",
+    "boxes": [
+     [
+      42,
+      284,
+      75,
+      325
+     ],
+     [
+      75,
+      289,
+      119,
+      324
+     ],
+     [
+      174,
+      287,
+      216,
+      321
+     ],
+     [
+      203,
+      281,
+      239,
+      319
+     ]
+    ],
+    "lean": {
+     "pattern": 0.8,
+     "era": 0.7,
+     "color": 0.4
+    },
+    "search": "tapestry throw pillow"
+   },
+   {
+    "id": "table",
+    "name": "Grey-washed pedestal table",
+    "boxes": [
+     [
+      60,
+      332,
+      236,
+      420
+     ]
+    ],
+    "lean": {
+     "era": 0.4,
+     "finish": -0.4,
+     "formality": 0.1
+    },
+    "search": "oval pedestal coffee table grey wash"
+   },
+   {
+    "id": "lantern",
+    "name": "White candle lantern",
+    "boxes": [
+     [
+      134,
+      298,
+      167,
+      348
+     ]
+    ],
+    "lean": {
+     "era": 0.5,
+     "finish": -0.2
+    },
+    "search": "white decorative candle lantern"
+   }
+  ]
+ },
+ {
+  "id": "c62",
+  "archetype": "collected_modern",
+  "style": "Vintage Eclectic",
+  "photo": "rooms/c62.jpg",
+  "alt": "A dark green living room with a worn leather armchair, a red wood table, a retro sideboard full of plants, a patterned rug and bright windows",
+  "scores": {
+   "density": 0.8,
+   "color": 0.4,
+   "depth": 0.4,
+   "era": 0.1,
+   "formality": -0.7,
+   "pattern": 0.5,
+   "finish": -0.3
+  },
+  "photographer": "Clay Banks",
+  "sourcePage": "https://unsplash.com/photos/BZ5tmF2Gg3M",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Dark green walls",
+    "boxes": [
+     [
+      0,
+      10,
+      300,
+      250
+     ]
+    ],
+    "lean": {
+     "depth": 0.7,
+     "color": 0.4
+    },
+    "search": "dark green paint",
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "White ceiling",
+    "boxes": [
+     [
+      0,
+      0,
+      300,
+      58
+     ]
+    ],
+    "lean": {
+     "depth": -0.4
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "floor",
+    "name": "Wood floor",
+    "boxes": [
+     [
+      120,
+      280,
+      252,
+      330
+     ]
+    ],
+    "lean": {
+     "finish": -0.1
+    },
+    "search": "warm oak flooring",
+    "background": true
+   },
+   {
+    "id": "trim",
+    "name": "White baseboard",
+    "boxes": [
+     [
+      0,
+      268,
+      18,
+      300
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "rug",
+    "name": "Grey patterned rug",
+    "boxes": [
+     [
+      64,
+      300,
+      240,
+      420
+     ],
+     [
+      0,
+      376,
+      52,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": 0.8,
+     "era": 0.1,
+     "color": -0.2
+    },
+    "search": "grey geometric flatweave rug"
+   },
+   {
+    "id": "leftwindow",
+    "name": "Window on the left",
+    "boxes": [
+     [
+      0,
+      56,
+      36,
+      240
+     ]
+    ],
+    "lean": {
+     "depth": -0.4
+    },
+    "search": null
+   },
+   {
+    "id": "window",
+    "name": "White-framed window",
+    "boxes": [
+     [
+      156,
+      62,
+      286,
+      224
+     ]
+    ],
+    "lean": {
+     "depth": -0.5,
+     "era": 0.3
+    },
+    "search": null
+   },
+   {
+    "id": "rod",
+    "name": "White curtain rod",
+    "boxes": [
+     [
+      0,
+      40,
+      64,
+      56
+     ]
+    ],
+    "lean": {},
+    "search": "white curtain rod"
+   },
+   {
+    "id": "curtain",
+    "name": "Grey curtain",
+    "boxes": [
+     [
+      17,
+      43,
+      52,
+      205
+     ]
+    ],
+    "lean": {
+     "color": -0.5
+    },
+    "search": "grey linen curtains"
+   },
+   {
+    "id": "sign",
+    "name": "Vintage painted sign",
+    "boxes": [
+     [
+      62,
+      67,
+      93,
+      177
+     ]
+    ],
+    "lean": {
+     "era": 0.5,
+     "formality": -0.8
+    },
+    "search": "vintage metal wall sign"
+   },
+   {
+    "id": "goat",
+    "name": "Mounted goat head",
+    "boxes": [
+     [
+      102,
+      56,
+      142,
+      100
+     ]
+    ],
+    "lean": {
+     "formality": -0.6,
+     "era": 0.3
+    },
+    "search": "faux goat head wall mount"
+   },
+   {
+    "id": "picture",
+    "name": "Black-framed picture",
+    "boxes": [
+     [
+      115,
+      102,
+      155,
+      174
+     ]
+    ],
+    "lean": {
+     "era": -0.1
+    },
+    "search": "black picture frame white mat"
+   },
+   {
+    "id": "cornerplant",
+    "name": "Small plant in the corner",
+    "boxes": [
+     [
+      100,
+      141,
+      118,
+      167
+     ]
+    ],
+    "lean": {},
+    "search": "small trailing house plant"
+   },
+   {
+    "id": "radiator",
+    "name": "Radiator",
+    "boxes": [
+     [
+      126,
+      234,
+      148,
+      280
+     ]
+    ],
+    "lean": {
+     "era": 0.3
+    },
+    "search": null
+   },
+   {
+    "id": "standplant",
+    "name": "Leafy plant on a stand",
+    "boxes": [
+     [
+      138,
+      176,
+      161,
+      212
+     ]
+    ],
+    "lean": {
+     "formality": -0.3
+    },
+    "search": "small leafy house plant"
+   },
+   {
+    "id": "lowcrate",
+    "name": "Wood crate",
+    "boxes": [
+     [
+      121,
+      263,
+      143,
+      296
+     ]
+    ],
+    "lean": {
+     "finish": -0.7
+    },
+    "search": "rustic wood crate"
+   },
+   {
+    "id": "lamp",
+    "name": "White jointed floor lamp",
+    "boxes": [
+     [
+      70,
+      130,
+      126,
+      184
+     ]
+    ],
+    "lean": {
+     "era": -0.1,
+     "formality": -0.3
+    },
+    "search": "white adjustable floor lamp"
+   },
+   {
+    "id": "plant",
+    "name": "Large arching plant",
+    "boxes": [
+     [
+      100,
+      180,
+      152,
+      250
+     ]
+    ],
+    "lean": {
+     "formality": -0.5,
+     "density": 0.3
+    },
+    "search": "large dracaena house plant"
+   },
+   {
+    "id": "crate",
+    "name": "Wood crate of magazines",
+    "boxes": [
+     [
+      147,
+      206,
+      193,
+      254
+     ]
+    ],
+    "lean": {
+     "finish": -0.7,
+     "formality": -0.4
+    },
+    "search": "vintage wood crate"
+   },
+   {
+    "id": "sideboard",
+    "name": "Retro walnut sideboard",
+    "boxes": [
+     [
+      148,
+      248,
+      250,
+      298
+     ]
+    ],
+    "lean": {
+     "era": 0.1,
+     "finish": 0.1
+    },
+    "search": "mid century walnut sideboard"
+   },
+   {
+    "id": "sideplants",
+    "name": "Potted plants on the sideboard",
+    "boxes": [
+     [
+      179,
+      226,
+      214,
+      259
+     ],
+     [
+      199,
+      202,
+      240,
+      262
+     ]
+    ],
+    "lean": {
+     "density": 0.4,
+     "formality": -0.5
+    },
+    "search": "potted philodendron"
+   },
+   {
+    "id": "speaker",
+    "name": "Black speaker",
+    "boxes": [
+     [
+      229,
+      223,
+      255,
+      267
+     ]
+    ],
+    "lean": {
+     "era": -0.3
+    },
+    "search": "bookshelf speakers black"
+   },
+   {
+    "id": "stand",
+    "name": "Black stereo stand",
+    "boxes": [
+     [
+      250,
+      240,
+      300,
+      276
+     ]
+    ],
+    "lean": {
+     "depth": 0.3
+    },
+    "search": null
+   },
+   {
+    "id": "stereo",
+    "name": "Silver stereo",
+    "boxes": [
+     [
+      256,
+      218,
+      300,
+      242
+     ]
+    ],
+    "lean": {
+     "era": 0.2
+    },
+    "search": "vintage silver stereo receiver"
+   },
+   {
+    "id": "whiteplant",
+    "name": "Small plant in a white pot",
+    "boxes": [
+     [
+      234,
+      171,
+      263,
+      224
+     ]
+    ],
+    "lean": {
+     "formality": -0.3
+    },
+    "search": "parlor palm white pot"
+   },
+   {
+    "id": "tv",
+    "name": "Wall-mounted television",
+    "boxes": [
+     [
+      232,
+      44,
+      300,
+      138
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "chair",
+    "name": "Worn leather armchair",
+    "boxes": [
+     [
+      6,
+      208,
+      128,
+      318
+     ]
+    ],
+    "lean": {
+     "era": 0.4,
+     "finish": -0.5,
+     "formality": -0.4
+    },
+    "search": "distressed leather club chair"
+   },
+   {
+    "id": "blanket",
+    "name": "Striped wool blanket",
+    "boxes": [
+     [
+      35,
+      204,
+      75,
+      247
+     ]
+    ],
+    "lean": {
+     "pattern": 0.6,
+     "color": 0.6
+    },
+    "search": "striped wool throw blanket"
+   },
+   {
+    "id": "rocker",
+    "name": "Upholstered rocking chair",
+    "boxes": [
+     [
+      216,
+      274,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "pattern": 0.4,
+     "formality": -0.3
+    },
+    "search": "antique upholstered rocking chair"
+   },
+   {
+    "id": "stripecushion",
+    "name": "Striped cushion",
+    "boxes": [
+     [
+      268,
+      266,
+      300,
+      308
+     ]
+    ],
+    "lean": {
+     "pattern": 0.6,
+     "color": 0.6
+    },
+    "search": "blue yellow striped pillow"
+   },
+   {
+    "id": "table",
+    "name": "Red painted wood table",
+    "boxes": [
+     [
+      0,
+      300,
+      150,
+      420
+     ]
+    ],
+    "lean": {
+     "color": 0.7,
+     "finish": -0.5,
+     "era": 0.5
+    },
+    "search": "red painted drop leaf coffee table"
+   },
+   {
+    "id": "magazines",
+    "name": "Magazines on the table",
+    "boxes": [
+     [
+      24,
+      319,
+      102,
+      350
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "candle",
+    "name": "Candle in a glass jar",
+    "boxes": [
+     [
+      69,
+      313,
+      79,
+      328
+     ]
+    ],
+    "lean": {},
+    "search": "small glass jar candle"
+   }
+  ]
+ },
+ {
+  "id": "c63",
+  "archetype": "layered_colorful",
+  "style": "Moroccan Modern",
+  "photo": "rooms/c63.jpg",
+  "alt": "A small kitchen with an orange swivel chair, a dark green painted table, wood chairs, open shelves of colored glass, red floor tile and a skylight in a white beamed ceiling",
+  "scores": {
+   "density": 0.3,
+   "color": 0.6,
+   "depth": 0.1,
+   "era": 0,
+   "formality": -0.6,
+   "pattern": 0.3,
+   "finish": -0.3
+  },
+  "photographer": "Mraya film",
+  "sourcePage": "https://unsplash.com/photos/IMy49FBZk3k",
+  "rights": "cleared",
+  "approvedBy": null,
+  "items": [
+   {
+    "id": "walls",
+    "name": "Pale green plaster walls",
+    "boxes": [
+     [
+      0,
+      0,
+      70,
+      346
+     ],
+     [
+      180,
+      0,
+      282,
+      338
+     ]
+    ],
+    "lean": {
+     "depth": -0.2,
+     "finish": -0.5,
+     "pattern": -0.7
+    },
+    "search": "pale green limewash paint",
+    "background": true
+   },
+   {
+    "id": "ceiling",
+    "name": "White beamed ceiling",
+    "boxes": [
+     [
+      34,
+      0,
+      240,
+      94
+     ]
+    ],
+    "lean": {
+     "era": 0.4,
+     "finish": -0.2
+    },
+    "search": "faux wood ceiling beams white"
+   },
+   {
+    "id": "floor",
+    "name": "Red floor tile",
+    "boxes": [
+     [
+      0,
+      290,
+      282,
+      382
+     ]
+    ],
+    "lean": {
+     "color": 0.7,
+     "finish": -0.4,
+     "era": 0.4
+    },
+    "search": "terracotta red floor tile",
+    "background": true
+   },
+   {
+    "id": "skylight",
+    "name": "Skylight",
+    "boxes": [
+     [
+      104,
+      46,
+      170,
+      80
+     ]
+    ],
+    "lean": {
+     "depth": -0.8
+    },
+    "search": null
+   },
+   {
+    "id": "backwall",
+    "name": "White plaster back wall",
+    "boxes": [
+     [
+      68,
+      88,
+      190,
+      148
+     ]
+    ],
+    "lean": {
+     "depth": -0.5
+    },
+    "search": "white limewash paint",
+    "background": true
+   },
+   {
+    "id": "doorframe",
+    "name": "Dark door frame",
+    "boxes": [
+     [
+      270,
+      0,
+      300,
+      420
+     ]
+    ],
+    "lean": {
+     "depth": 0.3
+    },
+    "search": null,
+    "background": true
+   },
+   {
+    "id": "rug",
+    "name": "Grey woven rug",
+    "boxes": [
+     [
+      16,
+      312,
+      282,
+      372
+     ]
+    ],
+    "lean": {
+     "color": -0.4,
+     "finish": -0.6
+    },
+    "search": "grey flatweave cotton rug"
+   },
+   {
+    "id": "frontrug",
+    "name": "Black and white zigzag rug",
+    "boxes": [
+     [
+      0,
+      380,
+      282,
+      420
+     ]
+    ],
+    "lean": {
+     "pattern": 0.8,
+     "era": -0.3
+    },
+    "search": "black white chevron rug"
+   },
+   {
+    "id": "cabinets",
+    "name": "White lower cabinets",
+    "boxes": [
+     [
+      56,
+      220,
+      184,
+      300
+     ]
+    ],
+    "lean": {
+     "era": 0.2,
+     "depth": -0.4
+    },
+    "search": null
+   },
+   {
+    "id": "floorglass",
+    "name": "Glass panels in the floor",
+    "boxes": [
+     [
+      120,
+      300,
+      140,
+      310
+     ],
+     [
+      154,
+      300,
+      192,
+      310
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "dishwasher",
+    "name": "Black dishwasher",
+    "boxes": [
+     [
+      70,
+      224,
+      112,
+      268
+     ],
+     [
+      56,
+      272,
+      78,
+      290
+     ],
+     [
+      88,
+      280,
+      112,
+      290
+     ]
+    ],
+    "lean": {
+     "depth": 0.3
+    },
+    "search": null
+   },
+   {
+    "id": "shelves",
+    "name": "White built-in shelves",
+    "boxes": [
+     [
+      62,
+      146,
+      198,
+      210
+     ]
+    ],
+    "lean": {
+     "formality": -0.5,
+     "density": 0.3
+    },
+    "search": "floating kitchen shelves white"
+   },
+   {
+    "id": "splash",
+    "name": "White backsplash",
+    "boxes": [
+     [
+      70,
+      184,
+      192,
+      212
+     ]
+    ],
+    "lean": {
+     "depth": -0.4
+    },
+    "search": null
+   },
+   {
+    "id": "glasses",
+    "name": "Colored glasses",
+    "boxes": [
+     [
+      86,
+      132,
+      130,
+      148
+     ],
+     [
+      68,
+      158,
+      134,
+      170
+     ]
+    ],
+    "lean": {
+     "color": 0.6,
+     "density": 0.4
+    },
+    "search": "colored drinking glasses set"
+   },
+   {
+    "id": "clear",
+    "name": "Clear glasses",
+    "boxes": [
+     [
+      70,
+      132,
+      86,
+      146
+     ],
+     [
+      150,
+      164,
+      164,
+      172
+     ]
+    ],
+    "lean": {},
+    "search": "clear drinking glasses"
+   },
+   {
+    "id": "tray",
+    "name": "Dark red serving tray",
+    "boxes": [
+     [
+      146,
+      134,
+      176,
+      146
+     ]
+    ],
+    "lean": {
+     "color": 0.2,
+     "finish": -0.2
+    },
+    "search": "dark wood serving tray"
+   },
+   {
+    "id": "plates",
+    "name": "Stacked plates",
+    "boxes": [
+     [
+      130,
+      136,
+      152,
+      148
+     ]
+    ],
+    "lean": {
+     "density": 0.3
+    },
+    "search": "stoneware dinner plates"
+   },
+   {
+    "id": "bowls",
+    "name": "White bowls and teapot",
+    "boxes": [
+     [
+      152,
+      140,
+      198,
+      150
+     ]
+    ],
+    "lean": {},
+    "search": "white serving bowls"
+   },
+   {
+    "id": "mugs",
+    "name": "Mugs",
+    "boxes": [
+     [
+      134,
+      164,
+      150,
+      172
+     ],
+     [
+      164,
+      166,
+      186,
+      172
+     ]
+    ],
+    "lean": {},
+    "search": "copper mugs"
+   },
+   {
+    "id": "jug",
+    "name": "Red jug",
+    "boxes": [
+     [
+      184,
+      164,
+      198,
+      172
+     ]
+    ],
+    "lean": {
+     "color": 0.6
+    },
+    "search": "red ceramic pitcher"
+   },
+   {
+    "id": "cliplamp",
+    "name": "Orange clip lamp",
+    "boxes": [
+     [
+      74,
+      170,
+      82,
+      184
+     ]
+    ],
+    "lean": {
+     "color": 0.5,
+     "formality": -0.4
+    },
+    "search": "small clip on lamp orange"
+   },
+   {
+    "id": "outlets",
+    "name": "Wall outlets",
+    "boxes": [
+     [
+      96,
+      186,
+      111,
+      193
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "tap",
+    "name": "Wall-mounted tap",
+    "boxes": [
+     [
+      158,
+      174,
+      176,
+      198
+     ]
+    ],
+    "lean": {
+     "era": 0.3,
+     "finish": 0.4
+    },
+    "search": "wall mounted kitchen faucet"
+   },
+   {
+    "id": "stovetop",
+    "name": "Gas stovetop",
+    "boxes": [
+     [
+      80,
+      208,
+      112,
+      212
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "standtray",
+    "name": "Pale tray on the counter",
+    "boxes": [
+     [
+      112,
+      194,
+      142,
+      212
+     ]
+    ],
+    "lean": {},
+    "search": "woven serving tray"
+   },
+   {
+    "id": "bottles",
+    "name": "Red and green bottles",
+    "boxes": [
+     [
+      176,
+      192,
+      194,
+      212
+     ]
+    ],
+    "lean": {
+     "color": 0.6
+    },
+    "search": "colored glass bottles"
+   },
+   {
+    "id": "jars",
+    "name": "Small jars",
+    "boxes": [
+     [
+      194,
+      202,
+      202,
+      212
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "utensils",
+    "name": "Utensil holder and knife block",
+    "boxes": [
+     [
+      66,
+      192,
+      80,
+      212
+     ]
+    ],
+    "lean": {
+     "formality": -0.4
+    },
+    "search": "wood utensil holder"
+   },
+   {
+    "id": "counter",
+    "name": "Wood countertop",
+    "boxes": [
+     [
+      56,
+      208,
+      208,
+      220
+     ]
+    ],
+    "lean": {
+     "finish": -0.4,
+     "color": 0.1
+    },
+    "search": "butcher block countertop"
+   },
+   {
+    "id": "niche",
+    "name": "Niche in the wall",
+    "boxes": [
+     [
+      34,
+      130,
+      58,
+      200
+     ]
+    ],
+    "lean": {
+     "era": 0.4,
+     "finish": -0.5
+    },
+    "search": null
+   },
+   {
+    "id": "nicheitems",
+    "name": "Glass jar and clay dish",
+    "boxes": [
+     [
+      34,
+      178,
+      54,
+      200
+     ]
+    ],
+    "lean": {},
+    "search": null
+   },
+   {
+    "id": "picture",
+    "name": "Large picture on the left wall",
+    "boxes": [
+     [
+      6,
+      100,
+      34,
+      180
+     ]
+    ],
+    "lean": {},
+    "search": "large unframed canvas"
+   },
+   {
+    "id": "sconce",
+    "name": "Red wall sconce",
+    "boxes": [
+     [
+      194,
+      120,
+      214,
+      132
+     ]
+    ],
+    "lean": {
+     "color": 0.6,
+     "era": 0.2
+    },
+    "search": "red metal wall sconce"
+   },
+   {
+    "id": "whiteframe",
+    "name": "White-framed wall mirror",
+    "boxes": [
+     [
+      224,
+      82,
+      238,
+      152
+     ]
+    ],
+    "lean": {
+     "era": 0.4
+    },
+    "search": "small white framed mirror"
+   },
+   {
+    "id": "smallframe",
+    "name": "Small red-framed picture",
+    "boxes": [
+     [
+      222,
+      152,
+      238,
+      186
+     ]
+    ],
+    "lean": {
+     "color": 0.3
+    },
+    "search": "red picture frame"
+   },
+   {
+    "id": "mirror",
+    "name": "Tall weathered green mirror",
+    "boxes": [
+     [
+      238,
+      68,
+      270,
+      222
+     ]
+    ],
+    "lean": {
+     "era": 0.6,
+     "finish": -0.8,
+     "color": 0.4
+    },
+    "search": "distressed green wood mirror"
+   },
+   {
+    "id": "orange",
+    "name": "Orange swivel chair",
+    "boxes": [
+     [
+      50,
+      224,
+      118,
+      344
+     ]
+    ],
+    "lean": {
+     "color": 0.9,
+     "era": -0.8,
+     "finish": 0.6,
+     "depth": -0.1
+    },
+    "search": "orange tulip swivel chair"
+   },
+   {
+    "id": "backchair",
+    "name": "Wood chair at the back",
+    "boxes": [
+     [
+      158,
+      220,
+      186,
+      234
+     ],
+     [
+      160,
+      256,
+      192,
+      332
+     ]
+    ],
+    "lean": {
+     "era": 0.5,
+     "finish": -0.3
+    },
+    "search": "bentwood cafe chair"
+   },
+   {
+    "id": "table",
+    "name": "Dark green painted table",
+    "boxes": [
+     [
+      138,
+      234,
+      190,
+      354
+     ],
+     [
+      252,
+      236,
+      266,
+      340
+     ]
+    ],
+    "lean": {
+     "color": 0.5,
+     "era": 0.5,
+     "depth": 0.4
+    },
+    "search": "green painted farmhouse table"
+   },
+   {
+    "id": "chair",
+    "name": "Dark wood chair",
+    "boxes": [
+     [
+      176,
+      218,
+      256,
+      368
+     ]
+    ],
+    "lean": {
+     "era": 0.5,
+     "finish": -0.3,
+     "depth": 0.3
+    },
+    "search": "vintage bentwood dining chair"
+   }
+  ]
+ }
+]

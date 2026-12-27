@@ -1,68 +1,51 @@
-import { useState } from 'react';
-import { AppProvider, useApp } from './context/AppContext';
-import { AuthProvider, useAuth } from './context/AuthContext';
-import DiscoveryFeed from './pages/DiscoveryFeed';
-import VibeCheck from './pages/VibeCheck';
-import DeepDive from './pages/DeepDive';
-import DesignPersona from './pages/DesignPersona';
-import InspirationBoard from './pages/InspirationBoard';
-import Profile from './pages/Profile';
-import AuthModal from './components/AuthModal';
-import ProfileDisplay from './components/ProfileDisplay';
-import './index.css';
+import { useEffect, useMemo, useReducer, useRef, useState } from 'react';
+import deck from './data/deck.json';
+import { fromShareHash, load, reducer, save } from './lib/session';
+import Cover from './screens/Cover';
+import Plate from './screens/Plate';
+import Feature from './screens/Feature';
+import Invite from './screens/Invite';
+import Mark from './screens/Mark';
+import Clippings from './screens/Clippings';
 
-function AppContent() {
-  const { stage } = useApp();
-  const { isAuthenticated } = useAuth();
-  const [showAuthModal, setShowAuthModal] = useState(!isAuthenticated);
+const update = reducer(deck);
+const NO_MARKS = [];
 
-  // Show auth modal if not authenticated
-  if (!isAuthenticated && showAuthModal) {
-    return (
-      <div className="min-h-screen bg-[#F2E6DF] flex items-center justify-center">
-        <AuthModal isOpen={true} onClose={() => setShowAuthModal(false)} />
-      </div>
-    );
-  }
+export default function App() {
+  const [session, send] = useReducer(update, deck, load);
+  const [shared, setShared] = useState(() => fromShareHash(window.location.hash, deck));
+  const screen = shared ? 'shared' : session.screen;
+  const main = useRef(null);
+  const firstRender = useRef(true);
 
-  const renderPage = () => {
-    switch (stage) {
-      case 'discovery':
-        return <DiscoveryFeed />;
-      case 'vibeCheck':
-        return <VibeCheck />;
-      case 'deepDive':
-        return <DeepDive />;
-      case 'persona':
-        return <DesignPersona />;
-      case 'inspiration':
-        return <InspirationBoard />;
-      case 'profile':
-        return <Profile />;
-      default:
-        return <DiscoveryFeed />;
+  useEffect(() => save(session), [session]);
+
+  // Changing screen is like turning a page: start at the top, and tell screen
+  // readers by moving focus to the new heading.
+  useEffect(() => {
+    if (firstRender.current) {
+      firstRender.current = false;
+      return;
     }
+    window.scrollTo(0, 0);
+    main.current?.querySelector('h1')?.focus({ preventScroll: true });
+  }, [screen, session.at]);
+
+  const leaveShared = () => {
+    window.history.replaceState(null, '', window.location.pathname);
+    setShared(null);
   };
 
+  const props = useMemo(() => ({ deck, session, send }), [session]);
   return (
-    <div className="relative">
-      <ProfileDisplay onLoginClick={() => setShowAuthModal(true)} />
-      {renderPage()}
-      <AuthModal isOpen={showAuthModal && !isAuthenticated} onClose={() => setShowAuthModal(false)} />
-    </div>
+    <main ref={main} className={`page page-${screen}`}>
+      {screen === 'cover' && <Cover {...props} />}
+      {screen === 'plate' && <Plate {...props} />}
+      {screen === 'invite' && <Invite {...props} />}
+      {screen === 'mark' && <Mark key={session.revisit[session.at]} {...props} />}
+      {screen === 'clippings' && <Clippings {...props} />}
+      {screen === 'feature' && <Feature {...props} history={session.history} marks={session.marks} />}
+      {screen === 'shared' && <Feature {...props} history={shared} marks={NO_MARKS} onLeave={leaveShared} />}
+    </main>
   );
 }
-
-function App() {
-  return (
-    <AuthProvider>
-      <AppProvider>
-        <div className="min-h-screen bg-[#F2E6DF]">
-          <AppContent />
-        </div>
-      </AppProvider>
-    </AuthProvider>
-  );
-}
-
-export default App;

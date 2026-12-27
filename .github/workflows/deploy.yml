@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: ['main', 'claude/design-style-onboarding-4GtPu']
+    branches: ['main']
   workflow_dispatch:
 
 permissions:
@@ -30,7 +30,15 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Test
+        run: npm run test:run
+
+      - name: Check photos are ready to show
+        run: npm run check:deck
+
       - name: Build
+        # No AI server on purpose: the site uses its standard notes, so visitors
+        # never cost the owner anything. server/README.md says how to change that.
         run: npm run build
 
       - name: Setup Pages
