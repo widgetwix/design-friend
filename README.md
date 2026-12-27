@@ -60,6 +60,7 @@ A failed test or an unready photo stops the release.
 | `src/data/outlines.json` | Which object fills each small square of each photo. Made by `tools/outlines/` |
 | `tools/outlines/` | Traces and names the objects in a photo, and blurs any art |
 | `public/rooms/` | The room photos |
+| `public/demo/` | The shareable demo video and its page, at `/design-friend/demo/` |
 | `src/test/plannedDeck.json` | The original 30 planned rooms, kept only for tests |
 | `src/data/guidance.js` | All the advice text |
 | `src/index.css` | The Cobalt design; colors are at the top |
