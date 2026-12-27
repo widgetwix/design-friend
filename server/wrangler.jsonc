@@ -1,0 +1,16 @@
+{
+  // Settings for the Cloudflare Worker that writes the read. See README.md.
+  "name": "design-friend-read",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "vars": {
+    // The sites allowed to ask for reads, separated by commas. No trailing slash.
+    "ALLOWED_ORIGINS": "https://YOUR-GITHUB-NAME.github.io",
+    "MODEL": "claude-sonnet-5-6"
+  },
+  // At most 5 reads a minute from one visitor.
+  "ratelimits": [
+    { "name": "READS_PER_MINUTE", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }
+  ]
+  // The API key is not kept here. Add it with: npx wrangler secret put ANTHROPIC_API_KEY
+}

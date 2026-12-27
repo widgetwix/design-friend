@@ -1,0 +1,115 @@
+@c44
+walls;Painted plaster panels;P 0,0 300,0 300,420 0,420;f.7 e.9 t.3;picture frame wall molding kit;bg
+ceiling;Cream paneled ceiling;P 60,0 300,0 300,14 219,32;f.6;;bg
+rug;Pale swirled carpet;P 0,300 60,288 200,250 300,272 300,420 0,420;t.5 c-.4;swirl pattern rug neutral;bg
+window;Tall windows with shades;P 0,22 60,28 70,240 0,250 / P 217,55 290,44 281,220 220,205;p-.6 e.4;scalloped roller shade
+radiator;White radiator;238,215,293,262;;
+bookcase;White open bookcase;65,81,193,238;d.6 e.2;white open bookcase
+books;Rows of bound books;P 80,90 137,96 137,226 84,226 / P 142,96 189,100 187,222 143,226;d.8 e.5;leather bound books decor
+office;White office chair;200,190,268,275;e-.6;white leather office chair
+chairs;Curved wood chairs;134,218,181,312/20,229,93,352/185,235,256,375;e.6 f.3;curved back dining chair wood
+table;Carved gilt table;58,230,230,388;e.9 f.8 n.6;carved gold round table;+145,340 +180,375
+chairs;Curved wood chairs;30,309,156,420;e.6 f.3;curved back dining chair wood;-140,300
+cushions;Blue seat cushions;P 36,280 60,275 78,290 88,298 40,300 32,290 / P 194,300 225,286 243,302 240,309 205,311 / P 50,392 120,360 152,372 150,385 120,412 75,420;c.2;round seat cushion velvet
+@c45
+walls;Aged painted walls;P 0,0 300,0 300,420 0,420;n-.7 e.8;limewash paint;bg
+floor;Dark wood floor;P 40,360 60,355 300,360 300,420 0,420 0,405;e.6;;bg
+wainscot;Wood paneling;P 55,263 180,263 180,358 55,358 / P 220,262 255,262 290,285 290,405 262,370 220,350;e.7 n-.2;wood wainscoting
+frame;Tall wood window frame;P 60,0 92,0 92,262 60,262 / P 197,0 222,0 220,262 205,300 197,262;e.8 n-.3;
+door;Wood door frame at the right;P 289,0 300,0 300,420 288,420;e.5;
+window;Tall sash window;P 92,20 192,20 192,260 92,260;p-.4 e.7;
+plant;Plant outside the window;100,226,122,250;;
+curtain;Draped floral curtain;88,0,207,357;t.6 e.7 f.5;floral drapes velvet lining;+150,60 +180,240 +198,290
+mirror;Gilt mirror;0,54,35,249;f.8 e.9 n.5;ornate gold mirror
+fireplace;Marble fireplace;P 0,248 62,247 56,365 35,405 0,405;f.6 e.8 n.6;marble fireplace surround
+sconce;Iron candle sconce;258,186,277,226;e.9 n-.4;iron candle wall sconce
+table;Small wood side table;130,297,186,396;d-.2 e.5;small wood side table
+light;Small lamp with a pink shade;131,258,153,297;e.4;small table lamp pink shade
+napkins;Rolled napkins on plates;133,295,153,309/161,295,184,309;f.4;striped linen napkins
+glass;Drinking glass;152,288,161,310;;
+chairs;Shell-back carved chairs;52,262,129,403/198,265,272,399;e.9 f.6 n-.1;shell back accent chair
+@c46
+walls;White walls;P 0,0 300,0 300,420 0,420;p-.7;;bg
+ceiling;Pale ceiling;P 0,0 130,0 68,35 0,0;;;bg
+backwall;Yellow back room;P 112,95 225,70 225,245 112,245;c.4;;bg
+floor;Honey wood floor;P 0,275 80,262 225,245 300,300 300,420 0,300;n-.1;;bg
+opening;Wide doorway trim;P 100,92 224,62 224,72 118,102 118,170 110,170 110,98 / P 222,65 230,60 230,260 218,285 218,240;;
+door;Glass-paned door;190,110,222,247;e.3;interior french door
+hall;Doorway at the left;P 0,75 14,85 14,220 0,215;;
+rug;Yellow woven rug;P 0,300 80,270 130,282 290,350 300,400 300,420 230,420;c.7 n-.4 t-.3;mustard yellow rug
+stool;Folding wood stool;110,201,127,248;n-.4;
+trunk;Old dark trunk;117,218,150,242;e.5;vintage trunk
+art;Group of dark pictures;131,90,156,125/157,83,180,120/191,72,224,107/130,127,155,154/161,121,184,155/142,158,169,184;d.6 e-.3;gallery wall frames black
+smallart;Small framed picture;74,129,88,152;;small framed print
+shelf;Corner wall shelves;44,90,85,98/42,151,83,157;d.2;small corner wall shelf
+shelfplants;Small plants on wall shelves;60,82,74,124/28,110,78,153;d.4 f-.5;trailing plant small pot
+vine;Trailing vine along the wall;P 86,85 110,62 150,58 180,42 215,30 247,35 250,65 262,80 300,95 290,112 262,115 235,90 226,68 200,60 160,78 130,92 105,82 92,100;d.5 f-.6;trailing pothos plant
+rightshelf;Wood shelf with books;P 259,90 300,86 300,96 259,98 / P 282,55 300,48 300,90 282,90;d.3;floating wood shelf
+pot;Terracotta pot plant;255,55,288,94;n-.6;terracotta plant pot
+tv;Television;266,106,300,210;e-.5;
+media;White shelf unit;268,206,300,312;e-.5;white wood shelf unit
+sconce;Glass wall light;37,98,55,119;e.4;glass wall sconce
+leftplant;Cactus by the door;0,155,12,235;d.3;tall cactus plant
+chair;Burgundy leather wing chair;9,169,88,272;e.6 n.2 c.3;burgundy leather wingback chair
+cushion;Yellow cushion;36,188,82,224;c.8;mustard yellow throw pillow
+basket;Woven plant basket;84,229,121,265;n-.7;woven plant basket
+plant;Leafy fig plant;79,90,150,235;d.5 f-.6 n-.4;fiddle leaf fig tree
+cactus;Tall cactus;216,128,272,270;d.4 f-.6 n-.5;tall cactus plant
+cactuspot;Wicker plant basket;217,258,269,305;n-.7;wicker planter basket
+table;Small white stool table;126,249,193,324;e-.4;small white side table wood legs
+books;Stack of books;138,236,192,262;d.2;coffee table book
+spider;Spider plant in a white pot;148,203,190,246;d.4 f-.5;spider plant in white ceramic pot
+spider;Spider plant in a white pot;134,160,206,238;d.4 f-.5;spider plant
+yellowpouf;Yellow knitted pouf;0,251,21,287;c.7 n-.6;yellow knitted pouf
+cat;Black cat;10,275,82,311;;
+pouf;Braided jute pouf;135,323,285,420;n-.9 f-.7;braided jute pouf
+sofa;Blue velvet sofa;P 0,308 90,352 150,382 200,420 0,420;c.6 n.4;teal velvet sofa
+@c47
+walls;Patterned wall tile;P 0,0 300,0 300,420 0,420;t1 c.5 e.5;moroccan tile peel and stick;bg
+column;White column and arch;P 0,0 58,0 68,75 63,220 0,225;;;bg
+tilecol;Tiled column;P 0,222 28,222 63,220 55,365 24,365 24,420 0,420;t.8 c.4;moroccan tile peel and stick
+ceilingwhite;White ceiling;P 56,0 290,0 187,115 68,97;p-.3;;bg
+ceiling;Carved wood ceiling panels;83,0,248,47/82,50,199,100;e.6 t.3 f.4;
+paint;Deep green upper walls;P 66,102 187,115 287,0 300,0 300,176 187,200 64,196;c.6 p.7;dark emerald green paint
+band;White band above the tile;P 64,196 187,198 300,174 300,190 187,208 64,205;;
+niche;Window recess;206,61,246,190;;
+door;Carved wood cupboard door;109,125,151,197;e.7 t.4;moroccan carved wood door
+sconce;Metal wall lantern;277,117,297,169/190,170,198,192;e.7 t.3;moroccan metal wall sconce
+floor;Hexagon tile floor;P 60,310 160,300 200,330 240,420 24,420 24,370;t.4 n-.5;terracotta hexagon tile;bg
+sideboard;Carved low sideboard;85,264,174,309;e.6 t.4;carved wood console moroccan
+photos;Framed photos;87,239,110,266/138,241,164,264;e.4;black framed vintage photo
+vase;Blue and white vase;124,249,136,266;t.5 e.5;blue and white ceramic vase
+bluebowl;Blue and white bowl;122,282,139,292;t.5;blue and white ceramic bowl
+redseat;Red patterned floor seat;54,288,116,360;t.6 c.7;red patterned floor cushion
+base;Black bench base;P 163,300 196,335 300,392 300,420 236,420 196,362 164,310;;
+sofa;Striped bench seating;160,280,250,338/193,322,300,392;t.8 c.6 f-.7;striped floor cushion moroccan
+cushions;Bright cushions;192,262,212,291/210,276,240,311/251,309,300,360;c1 f-.5;bright yellow orange throw pillow
+red;Dark red cushion;19,384,70,420;c.6;burgundy throw pillow
+table;Painted round table;89,316,184,404;t.6 e.5 n-.4;moroccan painted coffee table
+dish;Metal bowl on a plate;103,314,129,328;n.3;hammered metal bowl
+smallbox;Small white box;130,319,144,332;;
+corner;Edge of a wood table;P 290,369 300,371 300,420 294,420;;
+@c49
+walls;White walls;P 0,0 300,0 300,420 0,420;p-.8 t-.6;;bg
+floor;Warm wood floor;P 85,225 240,235 300,300 300,378 85,352;n-.1;warm oak flooring;bg
+tile;Stone tile floor;P 0,375 62,360 85,350 112,352 15,420 0,420;;;bg
+doorframe;White door frame;P 0,0 85,0 85,352 62,363 28,340 0,372;;;bg
+vent;Floor vent;0,366,56,400;;
+rug;Cream wool rug;P 85,318 222,240 300,246 300,361 170,335;c-.5 t-.4;cream wool area rug
+art;Blue framed print;220,76,292,126;c.6 e-.6;blue abstract art print
+frame;Gold-framed picture;244,30,300,74;e.4;thin gold picture frame
+right;Picture at the right edge;294,88,300,137;;
+shelving;White metal shelving;192,155,300,238;e-.7 n.5;white metal media console
+books;Row of books;273,171,300,200;d.4;
+smallplant;Small potted plant;200,126,228,148;f-.3;small potted ivy
+bookstack;Stack of books;200,146,228,155;;
+speaker;White speaker;258,138,275,156;e-.7;small white bookshelf speaker
+dish;Small blue dish;236,140,247,156;;small blue ceramic dish
+player;Record player;294,142,300,159;;
+lamp;Black swing-arm lamp;P 142,34 146,34 150,48 285,0 296,0 152,60 146,62 146,102 162,115 160,120 142,108;e-.6 d-.1;black swing arm wall lamp
+light;White layered pendant;266,0,300,88;e-.5 t.2;white modern pendant shade
+leaf;Large plant leaf;85,81,138,133;d.2 f-.3;banana plant
+chair;Zebra-print lounge chair;88,142,211,257;t1 e-.4 f-.5;zebra print accent chair;+195,190 +170,220 +140,240
+tv;Television on a stand;85,122,146,270;e-.6;;+105,165 +120,235
+table;Bentwood table;235,214,300,292;e-.6 t-.4;bent plywood side table;+240,260 +263,250
+kilim;Red kilim rug;P 15,420 118,345 300,384 300,420;t.9 c.5 n-.6;red kilim rug vintage

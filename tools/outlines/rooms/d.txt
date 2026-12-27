@@ -1,0 +1,111 @@
+@c58
+walls;Cream walls;P 0,0 300,0 300,420 0,420;t-.7 p-.5;warm cream paint;bg
+ceiling;Cream ceiling;P 0,0 300,0 300,124 200,142 108,125 0,88;p-.5;;bg
+floor;Warm wood floor;P 0,318 100,296 300,325 300,420 0,420;n-.1;warm oak flooring;bg
+rug;Brown cowhide rug;P 0,350 74,342 85,306 110,300 185,303 300,352 300,390 278,392 276,420 33,420 0,402;n-.6 t.4 c.2;brown cowhide rug
+windows;Wide low windows;P 0,142 90,153 92,211 0,216 / P 167,150 298,132 299,192 170,196;p-.6 e-.3;
+shades;Rolled window shades;P 0,134 93,149 93,156 0,142 / P 165,142 300,126 300,133 165,149;;woven roller shades
+surfboard;Orange surfboard on the wall;0,93,98,143;c.8 f-.9;decorative surfboard wall art
+picture;Framed print;115,153,149,200;t.2;vintage thin wood picture frame
+painting;Wide canvas over the sideboard;212,196,286,230;c.2;wide horizontal canvas wall art
+lamp;Floor lamp with a cream shade;154,178,183,235;e.3 n-.1;bamboo floor lamp cream shade
+sideboard;Yellow faux-bamboo dressers;95,232,126,256/185,237,300,290;c.6 e.4;vintage faux bamboo dresser yellow
+smallplant;Small grassy plant;101,203,130,233;f-.3;small potted grass plant
+vases;Orange ceramic vases;201,226,211,238/214,228,224,238/284,222,300,243;c.7 e.1;orange mid century ceramic vase
+light;Chrome starburst chandelier;P 140,43 158,43 158,53 140,53 / P 144,53 151,53 151,100 144,100 / P 140,96 147,96 150,112 163,108 167,114 158,126 170,124 172,131 163,136 183,132 184,142 171,143 178,150 177,158 168,156 160,159 152,162 159,173 158,178 153,177 148,161 138,156 128,153 126,148 131,142 124,136 108,135 109,129 125,130 128,122 140,124;e-.2 n.9 c.1;chrome sputnik chandelier
+chairs;Teal velvet dining chairs;26,240,110,365/104,232,176,352/166,237,243,375/164,276,281,418 / P 174,354 186,354 171,415 163,415 / P 237,371 246,371 248,420 240,420 / P 262,357 270,357 280,405 274,406 / P 168,300 234,297 224,311 205,312 168,308;c.8 e-.4 f.1;teal velvet dining chair
+throws;White fluffy throws;13,232,74,293/222,250,300,360;f-.4 t-.2;white faux fur throw
+table;White tulip table;33,253,251,393 / P 92,366 100,352 122,349 130,340 125,298 143,298 139,340 148,350 166,355 163,390 150,393 118,388 98,378 / P 168,357 176,360 182,372 178,382 166,388;e-.4 n.6 t-.8;white oval tulip dining table
+planter;Succulent in a grey-blue pot;113,224,151,272;f-.3;succulent arrangement square pot
+@c59
+walls;Dusty pink walls;P 0,0 300,0 300,420 0,420;c.6 t-.7;dusty pink paint;bg
+floor;Wood floor;P 0,418 20,400 100,385 175,405 230,400 262,395 262,420 0,420;;warm oak flooring;bg
+rug;Dark patterned rug;P 176,420 206,410 228,398 262,392 264,420;t.7 e.6;dark red persian rug
+shelves;Slim wood wall shelves;P 118,69 145,70 231,79 231,86 150,82 118,78 / P 166,140 230,144 256,146 256,150 166,146;e-.3 n-.2;floating wood shelf metal bracket
+books;Books;119,16,181,75/167,91,222,143;d.4 f-.2;
+stems;Dried stems in a glass vase;P 178,55 183,50 172,20 166,2 180,0 212,0 214,18 196,45 188,52 196,70 193,77 180,76 178,66;f-.2 n-.2;dried flower stems glass vase
+potplant;Small plant in a red pot;200,48,217,80;;small red ceramic planter
+plant;Spider plant;224,94,287,184;f-.5 d.2;spider plant
+lamp;Brass floor lamp;P 43,97 78,98 118,159 112,161 6,159 2,157 / P 56,161 64,161 64,189 45,191 45,345 39,345 39,192 12,194 12,182 56,183;e.4 n.5;brass swing arm floor lamp
+sofa;Grey corner sofa;44,226,300,420 / P 56,250 172,233 186,245 205,232 282,231 290,226 300,226 300,352 262,380 257,395 175,420 148,408 142,300 44,268;c-.6 e-.4 f-.3;grey fabric corner sofa
+greencushion;Dark green velvet cushion;183,244,261,312;c.4 p.3;dark green velvet throw pillow
+yellowcushion;Mustard cushion;109,257,175,337;c.5;mustard yellow throw pillow
+redcushion;Embroidered red cushion;153,250,224,328;c.7 t.5 e.4;red embroidered velvet pillow
+edgecushion;Beige cushion;283,267,300,288;;beige throw pillow
+guitar;Acoustic guitar;0,303,28,420;f-.7;
+ukuleles;Two ukuleles;34,281,62,384/50,292,81,386/P 37,352 48,344 60,348 60,384 35,382 / P 52,362 60,358 76,359 80,368 78,384 52,384;f-.8;
+basket;Woven basket with pom-poms;P 26,376 40,384 70,384 92,372 98,374 97,390 106,392 106,402 100,406 96,420 27,420 25,395;n-.7 f-.6;woven storage basket pom pom
+rattan;Rattan chair;P 262,338 278,338 292,365 300,380 300,420 272,420 257,405 262,385 / P 291,312 300,304 300,333 292,328;n-.6 f-.5;rattan accent chair
+@c60
+walls;Stone block walls;P 0,0 300,0 300,420 0,420;n-.4 e.7;limestone block wall tile;bg
+ceiling;Dark beamed ceiling;P 0,0 300,0 300,89 0,89;p.7 e.6;dark wood ceiling beams;bg
+floor;Red tile floor;P 0,284 300,280 300,420 0,420;c.6 n-.4 e.4;terracotta hexagon floor tile;bg
+rug;Red Persian rug;P 47,307 240,302 300,376 300,420 0,420 0,350;t1 c.6 e.8;red heriz persian rug
+fireplace;Carved stone fireplace;P 87,79 202,77 202,90 188,100 188,184 192,186 190,212 188,268 102,268 102,212 99,186 100,184 100,100 88,90;e1 f.8;carved stone fireplace mantel
+light;Oil-lamp chandelier;P 139,4 156,4 156,16 139,16 / P 136,15 140,15 134,90 130,90 / P 154,15 158,15 167,95 164,95 / P 139,50 156,50 156,80 139,80 / P 146,78 151,78 151,92 146,92 / P 130,100 139,89 156,89 167,96 167,116 172,124 171,143 158,156 152,168 146,166 142,156 130,150 127,132 117,126 116,105 121,105 124,118 130,114;e.9 n.5 f.5;antique brass oil lamp chandelier green shade
+picleft;Gold-framed picture;26,151,63,190;e.8 f.5;ornate gold picture frame
+picright;Dark-framed picture;220,153,267,192;e.7;antique dark wood picture frame
+cabinet;Carved wood cabinet;1,224,82,286;e.8 n-.2;antique carved oak sideboard
+lamps;Glass oil lamps;54,182,68,225/234,198,248,236;e.9;vintage glass oil lamp
+flowers;Large dried flower arrangement;P 0,178 14,178 22,186 40,190 50,197 52,205 48,214 40,216 36,224 4,225 0,220;d.5 c.3;large dried hydrangea arrangement
+books;Stack of old books;37,216,56,225;e.5;
+jugs;White china jugs;106,168,115,187/176,168,188,187;e.6;white porcelain pitcher
+tiles;Small tiles on the mantel;117,177,125,187/166,177,174,187;;
+sidetable;Antique side table;191,235,245,275;e.8 n.2;antique half moon table
+plate;Plate on a stand;207,224,222,238;e.4;decorative plate stand
+stool;Floral stool;198,251,214,276;t.5;
+woodchair;Rush-seat wood chair;240,217,262,290;e.7 n-.4;ladder back rush seat chair
+chairs;Green velvet dining chairs;32,265,115,405/49,252,75,290/202,250,229,290/174,265,256,405 / P 176,330 232,325 238,335 236,350 205,357 178,350;c.8 e.8 f.5;green velvet balloon back dining chair
+table;Round wood dining table;P 62,295 66,277 100,268 146,265 200,268 224,276 229,292 226,308 215,320 192,331 191,360 189,408 185,414 182,408 182,335 155,334 155,365 150,384 141,384 134,334 122,334 123,405 119,413 115,405 116,333 90,328 72,318 64,306;e.7 n.2 f.5;antique round extending dining table
+runner;White table runner;P 66,277 145,276 223,276 226,288 190,291 62,294;c-.4 f.3;white linen table runner
+glasses;Folded eyeglasses;184,289,202,297;;
+bowl;White footed fruit bowl;144,249,172,286;e.6 f.4;white footed ceramic bowl
+@c61
+walls;Cream walls;P 0,0 300,0 300,420 0,420;t-.7 p-.4;warm cream paint;bg
+ceiling;White textured ceiling;P 0,0 300,0 300,71 0,69;p-.6;;bg
+floor;Grey wood-look floor;P 0,352 300,352 300,420 0,420;c-.4 n-.3;grey wood look vinyl plank;bg
+rod;Wood hanging rod;P 57,73 72,73 72,81 57,81 / P 211,74 228,75 228,83 211,83;e.5;wood curtain rod finials
+tapestry;Large wall tapestry;P 73,74 104,72 212,75 212,268 74,269;e.6 d.4 t.5;large wall tapestry
+panels;Arched iron wall panels;34,146,66,231/221,146,253,229;e.6 n-.4 f.2;arched wood iron wall decor
+thermostat;Thermostat;286,189,300,200;;
+endtable;Round live-edge side table;0,308,25,373;n-.7;live edge side table
+cabinet;Painted round cabinet;261,277,300,361;e.7 t.3 f.4;painted demilune cabinet
+lamp;Burgundy table lamp;P 270,204 279,199 287,204 294,227 282,229 283,262 287,276 286,280 272,280 273,262 277,250 276,230 264,233 260,226 262,218 270,218;c.6 e.6 f.4;burgundy shade table lamp
+sofa;Pink tufted sofa;18,271,266,383;c.6 e.7 f.6;pink velvet chesterfield sofa
+cushions;Tapestry cushions;42,284,75,325/75,289,119,324/174,287,216,321/203,281,239,319;t.8 e.7 c.4;tapestry throw pillow
+table;Grey-washed pedestal table;P 60,346 85,335 130,332 180,333 220,338 236,348 232,360 222,366 224,390 230,400 229,418 165,420 68,418 70,402 78,392 76,364 62,354;e.4 n-.4 f.1;oval pedestal coffee table grey wash
+lantern;White candle lantern;134,298,167,348;e.5 n-.2;white decorative candle lantern
+@c62
+walls;Dark green walls;P 0,0 300,0 300,420 0,420;p.7 c.4;dark green paint;bg
+ceiling;White ceiling;P 0,0 300,0 300,9 105,57 0,34;p-.4;;bg
+floor;Wood floor;P 100,285 160,275 250,295 300,310 300,420 0,420 0,300;n-.1;warm oak flooring;bg
+trim;White baseboard;P 0,268 18,272 18,296 0,300;;
+rug;Grey patterned rug;P 105,305 125,299 233,330 300,352 300,420 0,420 0,380;t.8 e.1 c-.2;grey geometric flatweave rug
+leftwindow;Window on the left;P 0,56 22,64 27,130 34,200 40,212 20,212 8,230 0,240;p-.4;
+window;White-framed window;P 155,75 234,61 238,136 285,135 285,222 262,222 230,224 160,222;p-.5 e.3;
+rod;White curtain rod;P 0,39 62,50 63,56 0,45;;white curtain rod
+curtain;Grey curtain;17,43,52,205;c-.5;grey linen curtains
+sign;Vintage painted sign;62,67,93,177;e.5 f-.8;vintage metal wall sign
+goat;Mounted goat head;102,56,142,100;f-.6 e.3;faux goat head wall mount
+picture;Black-framed picture;115,102,155,174;e-.1;black picture frame white mat
+cornerplant;Small plant in the corner;100,141,118,167;;small trailing house plant
+radiator;Radiator;P 126,235 150,235 150,280 140,280 138,262 128,262;e.3;
+standplant;Leafy plant on a stand;138,176,161,212;f-.3;small leafy house plant
+lowcrate;Wood crate;121,263,143,296;n-.7;rustic wood crate
+lamp;White jointed floor lamp;P 70,129 78,130 88,140 86,144 71,143 / P 76,144 112,166 126,179 124,183 108,172 74,148 / P 107,168 112,168 112,243 107,243 / P 148,205 158,222 155,224 146,210;e-.1 f-.3;white adjustable floor lamp
+plant;Large arching plant;P 99,232 100,195 110,182 122,180 138,182 146,200 152,215 148,225 140,215 134,235 131,250 124,240 116,235 106,234;f-.5 d.3;large dracaena house plant
+crate;Wood crate of magazines;147,206,193,254;n-.7 f-.4;vintage wood crate
+sideboard;Retro walnut sideboard;P 148,249 250,267 250,299 158,284 148,283;e.1 n.1;mid century walnut sideboard
+sideplants;Potted plants on the sideboard;179,226,214,259/199,202,240,262;d.4 f-.5;potted philodendron
+speaker;Black speaker;229,223,255,267;e-.3;bookshelf speakers black
+stand;Black stereo stand;P 250,240 300,247 300,290 256,275 254,262 250,262;p.3;
+stereo;Silver stereo;256,218,300,242;e.2;vintage silver stereo receiver
+whiteplant;Small plant in a white pot;234,171,263,224;f-.3;parlor palm white pot
+tv;Wall-mounted television;P 233,58 300,43 300,134 237,137;;
+chair;Worn leather armchair;4,207,129,320 / P 5,250 15,244 34,246 42,258 42,290 20,282 8,268;e.4 n-.5 f-.4;distressed leather club chair
+blanket;Striped wool blanket;35,204,75,247;t.6 c.6;striped wool throw blanket
+rocker;Upholstered rocking chair;P 249,280 262,273 300,276 300,418 232,420 232,408 240,384 216,374 217,369 232,366 236,345 232,325 232,308 240,299 252,298;e.6 t.4 f-.3;antique upholstered rocking chair
+stripecushion;Striped cushion;P 267,304 268,296 286,284 300,265 300,308 277,306;t.6 c.6;blue yellow striped pillow
+table;Red painted wood table;P 0,302 30,300 70,302 120,322 148,338 150,345 120,360 122,380 130,412 126,418 118,412 111,372 100,363 88,375 64,380 65,420 52,420 52,388 0,375;c.7 n-.5 e.5;red painted drop leaf coffee table
+magazines;Magazines on the table;24,319,102,350;;
+candle;Candle in a glass jar;69,313,79,328;;small glass jar candle
